@@ -576,7 +576,14 @@ def event_posts(site, ev, n_kaimawari):
         if a <= now <= b:
             out.append({"key": "flash:%s" % f["id"],
                         "title": f["title"], "lead": f["lead"],
-                        "url": f.get("url", "")})
+                        "url": f.get("url", ""),
+                        # 文面指定つきの速報（2026-11-29、ヒオリエの
+                        # 値上げ告知が初例）。parent / reply があれば、
+                        # compose_page の「title＋lead／返信はURLだけ」
+                        # では作れない形（親は一言だけ、返信に商品情報と
+                        # ※PR を入れるツリー型）をそのまま出す。
+                        "parent": f.get("parent"),
+                        "reply": f.get("reply")})
     return out
 
 
@@ -1446,7 +1453,16 @@ def pick(cfg, posted, want, slot_hour=None, live_heads=None, burst=False):
             pools["event"].append((x["key"], compose_plain(x, site)))
     for e in event_posts(site, ev, n_km):
         if e["key"] not in done:
-            pools["event"].append((e["key"], compose_page(e, site, pr, reply_link)))
+            if e.get("parent") is not None:
+                # 文面指定つきの速報は、親と返信を指定どおりに出す。
+                # リンク（url）は返信の最後の行に足す。
+                rep = e.get("reply") or ""
+                if e.get("url"):
+                    rep = (rep + "\n" + e["url"]) if rep else e["url"]
+                pools["event"].append((e["key"], (e["parent"], rep)))
+            else:
+                pools["event"].append(
+                    (e["key"], compose_page(e, site, pr, reply_link)))
     # 特集とガイド。リンクは付くが、中身は読み物。
     pools["feature"] = feature_posts(
         site, posted, reply_link,
