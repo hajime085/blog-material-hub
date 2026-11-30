@@ -1059,18 +1059,10 @@
     "product:rd429b31ad",
     "tip:23",
     "product:r841f65348",
-    "product:rb482690c5"
+    "product:rb482690c5",
+    "flash:towel-hiorie-20261130"
   ],
   "log": [
-    {
-      "key": "skip:17",
-      "id": null,
-      "at": "2026-10-24 17:20",
-      "kind": "skip",
-      "slot": 17,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:18",
       "id": null,
@@ -5775,12 +5767,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "flash:towel-hiorie-20261130",
+      "id": "17918707857490508",
+      "at": "2026-11-30 17:20",
+      "kind": "page",
+      "slot": 17,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-11-30",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rb482690c5"
+    "form_key": "product:rb1b29fab5"
   }
 }
