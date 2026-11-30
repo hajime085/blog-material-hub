@@ -1061,18 +1061,10 @@
     "product:r841f65348",
     "product:rb482690c5",
     "flash:towel-hiorie-20261130",
-    "schedule:2026-W48-1"
+    "schedule:2026-W48-1",
+    "product:rb1b29fab5"
   ],
   "log": [
-    {
-      "key": "skip:19",
-      "id": null,
-      "at": "2026-10-24 19:20",
-      "kind": "skip",
-      "slot": 19,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:20",
       "id": null,
@@ -5792,6 +5784,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rb1b29fab5",
+      "id": "17955800919048753",
+      "at": "2026-11-30 20:00",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
