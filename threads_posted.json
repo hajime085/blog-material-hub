@@ -1064,18 +1064,10 @@
     "schedule:2026-W48-1",
     "product:rb1b29fab5",
     "tip:41",
-    "feature:osechi:2026-12-10"
+    "feature:osechi:2026-12-10",
+    "schedule:2026-W48-2"
   ],
   "log": [
-    {
-      "key": "skip:0",
-      "id": null,
-      "at": "2026-10-25 00:00",
-      "kind": "skip",
-      "slot": 0,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:1",
       "id": null,
@@ -5812,6 +5804,23 @@
       "at": "2026-12-01 17:21",
       "kind": "feature",
       "slot": 17,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "schedule:2026-W48-2",
+      "id": "18084429575741544",
+      "at": "2026-12-01 19:21",
+      "kind": "schedule",
+      "slot": 19,
       "catchup": false,
       "cap": null,
       "hook_type": null,
