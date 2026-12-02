@@ -1066,18 +1066,10 @@
     "tip:41",
     "feature:osechi:2026-12-10",
     "schedule:2026-W48-2",
-    "product:r71c7ccfbe"
+    "product:r71c7ccfbe",
+    "product:r4a1673064"
   ],
   "log": [
-    {
-      "key": "skip:13",
-      "id": null,
-      "at": "2026-10-25 13:00",
-      "kind": "skip",
-      "slot": 13,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:14",
       "id": null,
@@ -5843,12 +5835,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r4a1673064",
+      "id": "18106364489545763",
+      "at": "2026-12-02 17:21",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-02",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r71c7ccfbe"
+    "form_key": "product:r4a1673064"
   }
 }
