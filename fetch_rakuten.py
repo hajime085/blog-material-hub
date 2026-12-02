@@ -955,6 +955,92 @@ def auto_caption(metrics):
     return ""
 
 
+def auto_point_caption(state):
+    """ポイント軸の機械生成キャプション（auto_caption の対）。
+
+    倍率・獲得目安・期間という、ポイントの事実だけを1行にする。
+    価格が安いという主張は入れない（価格の安さとポイント還元を
+    混同しない、という絶対ルール。2026-11-16）。
+    state は select_strict.point_state() の戻り値。
+    """
+    rate = state.get("rate")
+    pts = state.get("pts")
+    if not rate or pts is None:
+        return ""
+    rate_s = "%g" % rate
+    end = state.get("end")
+    if state.get("permanent") or end is None:
+        return (f"ショップポイント{rate_s}倍。"
+                f"獲得目安は約{pts:,}ptです。")
+    return (f"{end.month}月{end.day}日までの期間限定で"
+            f"ショップポイント{rate_s}倍。獲得目安は約{pts:,}ptです。")
+
+
+def fill_auto_captions(products, history):
+    """ゲートを通ったのにキャプションが無くて掲載に回らない商品へ、
+    実測の定型文を入れる（恒常対策・2026-12-02）。
+
+    選定のゲート6（キャプション有り）は、品質ではなく文面の有無を
+    見ている。文面が無いだけで、ゲート1〜5（価格軸）やポイント軸の
+    条件を全部通った商品が caption_needed に滞留し、掲載にも
+    投稿にも回らなかった（2026-11-25 に25件を手書きで解消したが、
+    同じ滞留がまた起きた）。
+
+    そこで巡回の保存前に、条件を通った商品の空キャプションを
+    実測メトリクスからの定型文で埋める。価格軸は auto_caption、
+    ポイント軸は auto_point_caption。数字はすべて観測の事実で、
+    捏造は無い。人が書いたキャプションには触らない（空のものだけ）。
+
+    投稿の材料（marketing / mk2）はここでは作らない。あちらは
+    pitch.py の決まりで「誰に・どんな悩みに・どの特徴か」という
+    根拠づけが要る書き手の仕事で、定型文で捏造すると検証可能性の
+    原則に反する。キャプションが揃えば掲載には回る。商品理解は
+    pitch.py --pending と日次の「書くもの」に出るので、そこで書く。
+
+    除外の見方（サプリ・型番）は select_strict.evaluate() と揃える。
+    観測枠（ウォッチ中）は価格軸の候補ではないので価格軸では埋めない
+    （ポイント軸は evaluate() でも観測枠を対象にするので、そちらは埋める）。
+
+    戻り値: {"price": [id...], "point": [id...]}
+    """
+    import select_strict
+
+    filled = {"price": [], "point": []}
+    for p in products:
+        if (p.get("caption") or "").strip():
+            continue
+        text = p.get("title") or ""
+        if select_strict.hit_keyword(text,
+                                     select_strict.SUPPLEMENT_KEYWORDS):
+            continue
+        if select_strict.hit_keyword(text, select_strict.INK_KEYWORDS):
+            continue
+        cap = ""
+        axis = None
+        if "ウォッチ中" not in (p.get("tags") or []):
+            m = select_strict.metrics_for(p, history)
+            if (m["obs_days"] >= select_strict.MIN_OBS_DAYS
+                    and m["min_price"] is not None
+                    and m["current_price"] == m["min_price"]
+                    and m["drop_vs_median"] is not None
+                    and m["drop_vs_median"] >= select_strict.MIN_DROP_VS_MEDIAN
+                    and m["review_count"] >= select_strict.MIN_REVIEWS
+                    and m["review_average"] >= select_strict.MIN_RATING
+                    and m["free_shipping"]):
+                cap = auto_caption(m)
+                axis = "price"
+        if not cap:
+            st = select_strict.point_qualifies(p)
+            if st is not None:
+                cap = auto_point_caption(st)
+                axis = "point"
+        if cap and axis:
+            p["caption"] = cap
+            p["captionAuto"] = True
+            filled[axis].append(p["id"])
+    return filled
+
+
 def expand_from_history(cfg, history, point_history, result, existing,
                         attic, codes, app_id, access_key, aff_id, site_url,
                         today, sale_tolerance):
@@ -2878,6 +2964,15 @@ def main():
             "で、いま買える商品を「ウォッチ中」として掲載できます。"
             % (len(existing), len(history))
         )
+
+    # ゲートを通ったのにキャプションが無くて掲載に回らない商品には、
+    # 保存の前に実測の定型文を入れる（恒常対策・2026-12-02）。
+    # fetch → apply_selection → build の順で回るので、ここで埋めれば
+    # 同じ巡回の選定（apply_selection の evaluate）から掲載に回る。
+    _filled = fill_auto_captions(products, history)
+    if _filled["price"] or _filled["point"]:
+        print("   キャプションを自動で入れました（価格軸 %d件 / ポイント軸 %d件）"
+              % (len(_filled["price"]), len(_filled["point"])))
 
     # 手で書いたぶんは、消える前に全部を物置に預ける。
     #

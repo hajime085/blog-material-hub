@@ -3014,6 +3014,16 @@ def build_feed_json(cfg, products, cats):
         if sale_over(p) or sale_soon(p):
             continue
         c = cats.get(p["category"], {})
+        # 投稿の材料（mk2）は、組み立てに要る3つ（反応・名前・一言）が
+        # 揃ったものだけを渡す。ready の印があっても中身が欠けた記録が
+        # そのまま出ると、投稿側は「材料があるのに使えない」状態になる
+        # （実際に name/note の無い ready が1件あった。2026-12-02）。
+        # 材料は「揃っているか、いない（None）か」だけにする。
+        _mk = p.get("marketing") or {}
+        mk2 = _mk if (p.get("pitch_status") == "ready"
+                      and (_mk.get("hook") or "").strip()
+                      and (_mk.get("name") or "").strip()
+                      and (_mk.get("note") or "").strip()) else None
         slim.append({
             "id": p["id"], "t": p["title"], "cap": p.get("caption", ""),
             "mk": marker_no(p),
@@ -3034,7 +3044,7 @@ def build_feed_json(cfg, products, cats):
             "pt": (p.get("points") or [])[:3],
             # 親投稿のもと。pitch.py が作って、決まりに照らして通ったものだけ。
             # 読者向けの画面では使わないが、投稿を組み立てるのに要る。
-            "mk2": ((p.get("marketing") or {}) if p.get("pitch_status") == "ready" else None),
+            "mk2": mk2,
         })
     write("assets/data/feed.json", json.dumps(slim, ensure_ascii=False, separators=(",", ":")))
 
