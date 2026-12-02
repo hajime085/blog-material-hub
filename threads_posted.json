@@ -1068,18 +1068,10 @@
     "schedule:2026-W48-2",
     "product:r71c7ccfbe",
     "product:r4a1673064",
-    "schedule:2026-W48-3"
+    "schedule:2026-W48-3",
+    "product:r1683fe294"
   ],
   "log": [
-    {
-      "key": "skip:17",
-      "id": null,
-      "at": "2026-10-25 17:20",
-      "kind": "skip",
-      "slot": 17,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:18",
       "id": null,
@@ -5860,6 +5852,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r1683fe294",
+      "id": "18104762144560597",
+      "at": "2026-12-02 20:00",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
