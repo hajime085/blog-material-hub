@@ -1065,45 +1065,10 @@
     "product:rb1b29fab5",
     "tip:41",
     "feature:osechi:2026-12-10",
-    "schedule:2026-W48-2"
+    "schedule:2026-W48-2",
+    "product:r71c7ccfbe"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-10-25 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:7",
-      "id": null,
-      "at": "2026-10-25 07:20",
-      "kind": "skip",
-      "slot": 7,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:9",
-      "id": null,
-      "at": "2026-10-25 09:20",
-      "kind": "skip",
-      "slot": 9,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:12",
-      "id": null,
-      "at": "2026-10-25 12:20",
-      "kind": "skip",
-      "slot": 12,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:13",
       "id": null,
@@ -5861,12 +5826,29 @@
       "catchup": false,
       "link": "none",
       "why": "empty"
+    },
+    {
+      "key": "product:r71c7ccfbe",
+      "id": "17971858647226862",
+      "at": "2026-12-02 14:21",
+      "kind": "product",
+      "slot": 14,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-02",
-    "done": false,
+    "done": true,
     "target_tried": true,
-    "form_key": null
+    "form_key": "product:r71c7ccfbe"
   }
 }
