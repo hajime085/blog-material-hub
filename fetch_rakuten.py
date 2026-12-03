@@ -103,6 +103,19 @@ WRITTEN_BY_HAND = ("caption", "points", "description", "marketing",
                    "hidden", "hiddenReason")
 
 
+def stamp_keisoku(doc):
+    """products.json の affiliateUrl 全件に計測ID（yasumiru）を差し込む。
+
+    2026-12-03 導入。保存の直前に呼ぶ。既に付いているものはそのまま。
+    """
+    for p in doc.get("products", []):
+        u = p.get("affiliateUrl")
+        if u and "_RTLink162012" not in u:
+            p["affiliateUrl"] = re.sub(
+                r"(hb\.afl\.rakuten\.co\.jp/hgc/[^/?]+)/?(\?pc=)",
+                r"\1/_RTLink162012\2", u, count=1)
+
+
 def with_prev(prev, fields):
     """すでにある商品の上に、APIから取れた項目だけを重ねる。
 
@@ -1769,6 +1782,7 @@ def merge_featured_into_products(cfg, items):
                       reverse=True)
     doc["products"] = products
     doc["updatedAt"] = today
+    stamp_keisoku(doc)
     save_json("products.json", doc)
     save_json("price_history.json", history)
     save_json("point_history.json", point_history)
@@ -2086,6 +2100,7 @@ def fetch_event(cfg, app_id, access_key, aff_id, site_url,
         return
 
     doc["products"] = products
+    stamp_keisoku(doc)
     save_json("products.json", doc)
     print("\n  products.json に %d件足しました（合計 %d件）"
           % (len(picked), len(products)))
@@ -2989,6 +3004,7 @@ def main():
         stash_hand(attic, _p)
     save_json("hand_attic.json", attic)
     save_json("item_codes.json", codes)
+    stamp_keisoku({"products": products})
     save_json("products.json", {
         "_readme": "商品データ。手で書いた caption / points / description / tags / "
                    "marketing / hidden は、更新でも、いったん外して拾い直したときでも "

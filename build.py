@@ -74,6 +74,16 @@ def e(s):
     return html.escape(str(s if s is not None else ""), quote=True)
 
 
+def afid(url):
+    """楽天アフィリリンクに計測ID（yasumiru）を差し込む（2026-12-03 導入）。
+
+    チャネル帰属のため。既に付いている場合と hb.afl 形式でない場合は
+    そのまま返す。
+    """
+    if not url or "_RTLink162012" in url:
+        return url
+    return re.sub(r"(hb\.afl\.rakuten\.co\.jp/hgc/[^/?]+)/?(\?pc=)",
+                  r"\1/_RTLink162012\2", url, count=1)
 def yen(n):
     return "{:,}".format(int(n))
 
@@ -655,7 +665,7 @@ def render_card(p, cats, fetched="", km=None):
         burst=render_burst(p), cap=cap, km=render_kaimawari(p, km),
         title=e(p["title"]), cslug=e(p["category"]),
         cicon=icons.use(cat.get("icon", "tag")), clabel=e(cat.get("short", "")),
-        tags=tags, shop=e(p.get("shop", "楽天市場")), url=e(p.get("affiliateUrl") or "#"),
+        tags=tags, shop=e(p.get("shop", "楽天市場")), url=e(afid(p.get("affiliateUrl")) or "#"),
         arrow=icons.use("arrow-right", "ic-arrow"),
     )
 
@@ -1748,7 +1758,7 @@ def render_watch_card(p, cats):
         '<div class="v-card-rule"></div>'
         '<div class="v-meta-row"><span class="v-shop">{shop}</span>{rev}</div>'
         '{note}</div></a>'
-    ).format(url=e(p.get("affiliateUrl") or p.get("url") or "#"),
+    ).format(url=e(afid(p.get("affiliateUrl") or p.get("url")) or "#"),
              img=e(p["image"]), alt=e(p["title"]),
              label=e(c.get("short") or c.get("label") or ""),
              date=e(_md_label(p.get("_obs_since", ""))),
@@ -2743,7 +2753,7 @@ def build_products(cfg, base, products, cats):
                "楽天でいまの値段を確かめてください。" % stale_label(p).replace("の価格", "")
                if is_stale(p, fetched)
                else "値段は毎日見にいってます。買う前に楽天でも確かめてね（%s時点）" % e(p.get("lastSeen") or "")),
-           url=e(p.get("affiliateUrl") or "#"),
+           url=e(afid(p.get("affiliateUrl")) or "#"),
            point_block=point_block, sim_block=sim_block,
            spec=spec, hist_block=render_history_block(p),
            criteria_block=render_criteria_block(p),
@@ -2759,7 +2769,7 @@ def build_products(cfg, base, products, cats):
             "price": p["price"],
             "priceCurrency": "JPY",
             "availability": "https://schema.org/InStock",
-            "url": p.get("affiliateUrl") or (site_url + "/p/%s/" % p["id"]),
+            "url": afid(p.get("affiliateUrl")) or (site_url + "/p/%s/" % p["id"]),
         }
         prod_ld = {
             "@context": "https://schema.org",
@@ -3031,7 +3041,7 @@ def build_feed_json(cfg, products, cats):
             "pr": p["price"], "lp": p.get("listPrice") or 0, "d": discount_rate(p),
             "b": price_basis_label(p),
             "rc": p.get("reviewCount") or 0, "ra": p.get("reviewAverage") or 0,
-            "u": p.get("unitNote", ""), "img": p["image"], "url": p.get("affiliateUrl") or "#",
+            "u": p.get("unitNote", ""), "img": p["image"], "url": afid(p.get("affiliateUrl")) or "#",
             "shop": p.get("shop", "楽天市場"), "tags": (p.get("tags") or [])[:3],
             "at": p.get("bumpedAt") or ((p.get("postedAt") or "") + "T00:00:00"),
             # 終了時刻。ビルドの間隔（最大6時間）のあいだに終わるセールを

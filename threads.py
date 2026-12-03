@@ -287,6 +287,18 @@ def link_arm(p, policy=None):
     return "direct" if h % 2 == 0 else "site"
 
 
+
+def afid(url):
+    """楽天アフィリリンクに計測ID（yasumiru）を差し込む（2026-12-03 導入）。
+
+    チャネル帰属のため。既に付いている場合と hb.afl 形式でない場合は
+    そのまま返す。
+    """
+    if not url or "_RTLink162012" in url:
+        return url
+    return re.sub(r"(hb\.afl\.rakuten\.co\.jp/hgc/[^/?]+)/?(\?pc=)",
+                  r"\1/_RTLink162012\2", url, count=1)
+
 def link_for(p, site, policy=None):
     """返信に貼るリンク。楽天へ直接か、サイトの商品ページか。
 
@@ -297,7 +309,7 @@ def link_for(p, site, policy=None):
     url = (p.get("url") or "").strip()
     if (link_arm(p, policy) == "direct"
             and url.startswith("https://hb.afl.rakuten.co.jp/")):
-        return "※PR\n" + url
+        return "※PR\n" + afid(url)
     # PR表記はリンクを貼る返信に置く（2026-11-24、furu の指示）。
     # 親投稿の文頭には置かない。サイト経由のリンクでも同じ。
     return "※PR\n%s/p/%s/" % (site, p["id"])
