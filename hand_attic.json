@@ -1825,8 +1825,8 @@
       "problem": "だし取りは手間がかかる",
       "target": "だしを取って料理する人"
     },
-    "pitch_status": "ready",
-    "_stashedAt": "2026-11-25"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
   },
   "yskcase-shop:10007770": {
     "caption": "2,880円の防水Bluetoothスピーカーが1,500円。18時間連続再生。",
@@ -6727,7 +6727,7 @@
       "cta_text": "みなさん何ミリを使っていますか。"
     },
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-01"
+    "_stashedAt": "2026-12-03"
   },
   "kodawari-ichiban:10092971": {
     "caption": "カバー付きのバランスボール。3サイズから選べて3,980円。",
@@ -8325,7 +8325,7 @@
       "ask": "味噌汁を作る人、わかめは乾燥と生、どちらを使っていますか？"
     },
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "lax:10044115": {
     "caption": "4,990円のオーバーサイズデニムジャケットが2,990円。24時間限定。",
@@ -9014,7 +9014,7 @@
     ],
     "listPrice": 6980,
     "pitch_status": "pending",
-    "_stashedAt": "2026-11-26"
+    "_stashedAt": "2026-12-03"
   },
   "yamagoiida:10000084": {
     "caption": "6,980円の北欧産骨取りさば1kgが3,490円。有塩、訳あり。",
@@ -11300,8 +11300,8 @@
       "cta": "none",
       "ask": "ニットは、Vネックと丸首のどちらが多いですか？"
     },
-    "pitch_status": "ready",
-    "_stashedAt": "2026-10-09"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
   },
   "velus:10000092": {
     "tags": [
@@ -11365,7 +11365,7 @@
       "ask": "秋の日差し、カーディガンを羽織って出かける人はいますか？"
     },
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "seedcoms:10004002": {
     "caption": "3,000円の亜鉛サプリ約6ヶ月分が1,500円。1粒に亜鉛15mg。10/8 20:00から10/9 1:59まで。",
@@ -12625,6 +12625,7 @@
     ],
     "listPrice": 2200,
     "marketing": {
+      "ask": "あなたの買いまわり候補も教えて？",
       "body": "ジャガード織りの立体柄で、全面プリーツのワイドパンツです。\nウエストはゴム、素材は冷感タイプ。ロング丈です。",
       "features": [
         "ジャガード織りの立体柄",
@@ -12634,10 +12635,10 @@
         "ロング丈",
         "送料無料"
       ],
-      "hook": "ウエストゴムのパンツって、楽だけど手抜きに見えるのが悩みで",
+      "hook": "買いまわりの候補、みんな何を入れてる？ 私はこのパンツを候補に入れたよ",
       "hook_type": "scene",
       "name": "ジャガード柄のワイドパンツ",
-      "note": "ウエストゴムで楽なのに、きちんと見えるやつ\nパンツ選び、楽さ重視？見た目重視？",
+      "note": "ウエストゴムで楽なのに、きちんと見えるやつ",
       "problem": "ウエストゴムのパンツは手抜きに見えがち",
       "target": "楽なのにきちんと見えるボトムスを探す人"
     },
@@ -12968,7 +12969,7 @@
     "_stashedAt": "2026-12-03"
   },
   "darkangel:10036257": {
-    "caption": "4,890円の裏起毛レギンスが996円。観測31日の最安値で、極厚のもこもこ裏起毛。送料無料。",
+    "caption": "1,799円の裏起毛レギンスが995円。観測31日の最安値で、極厚のもこもこ裏起毛。送料無料。",
     "tags": [
       "送料無料"
     ],
@@ -13043,8 +13044,8 @@
       "use_case": "食事の汁物",
       "ask_type": "usage"
     },
-    "pitch_status": "ready",
-    "_stashedAt": "2026-11-10"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
   },
   "gotouchi-food:10000001": {
     "tags": [
@@ -14271,10 +14272,10 @@
   },
   "109-sen:10000048": {
     "tags": [
-      "ウォッチ中",
       "送料無料",
       "まとめ買い"
     ],
+    "listPrice": 5000,
     "_stashedAt": "2026-12-03"
   },
   "onestep:10045575": {
@@ -15315,7 +15316,7 @@
     ],
     "listPrice": 878,
     "pitch_status": "pending",
-    "_stashedAt": "2026-11-26"
+    "_stashedAt": "2026-12-03"
   },
   "ru-collagen:10000114": {
     "tags": [
@@ -15717,7 +15718,7 @@
     ],
     "listPrice": 27500,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "premium-interior:10004375": {
     "tags": [
@@ -16123,7 +16124,7 @@
     ],
     "listPrice": 7980,
     "pitch_status": "pending",
-    "_stashedAt": "2026-11-26"
+    "_stashedAt": "2026-12-03"
   },
   "starshipai:10000087": {
     "tags": [
@@ -16844,8 +16845,8 @@
       "problem": "セットのスープは割高だと思っていた",
       "target": "昼食や非常用にスープを置いておきたい人"
     },
-    "pitch_status": "ready",
-    "_stashedAt": "2026-11-26"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
   },
   "kouragumi:10000216": {
     "tags": [
@@ -17363,6 +17364,7 @@
       "送料無料",
       "まとめ買い"
     ],
+    "listPrice": 2680,
     "_stashedAt": "2026-12-03"
   },
   "neo-natural:10000326": {
@@ -18559,7 +18561,7 @@
   "g-passio:10001564": {
     "listPrice": 1900,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "ito-noen:10000416": {
     "tags": [
@@ -18663,7 +18665,9 @@
       "ウォッチ中",
       "送料無料"
     ],
-    "_stashedAt": "2026-11-24"
+    "listPrice": 3980,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
   },
   "ansindostore:10000003": {
     "tags": [
@@ -18940,10 +18944,11 @@
   },
   "world-good:10000058": {
     "tags": [
-      "ウォッチ中",
       "送料無料"
     ],
-    "_stashedAt": "2026-11-25"
+    "listPrice": 2200,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
   },
   "auc-garlic:10000849": {
     "tags": [
@@ -20503,7 +20508,7 @@
     ],
     "listPrice": 3240,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "once-in:10000138": {
     "tags": [
@@ -20511,7 +20516,7 @@
     ],
     "listPrice": 7960,
     "pitch_status": "pending",
-    "_stashedAt": "2026-11-30"
+    "_stashedAt": "2026-12-03"
   },
   "storyme:10000030": {
     "listPrice": 5560,
@@ -20524,7 +20529,7 @@
     ],
     "listPrice": 2480,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "underthemoonlight:10000278": {
     "tags": [
@@ -20540,7 +20545,7 @@
     ],
     "listPrice": 2480,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "qisi:10000176": {
     "tags": [
@@ -20548,7 +20553,7 @@
     ],
     "listPrice": 1080,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "brignton:10001413": {
     "tags": [
@@ -20556,7 +20561,7 @@
     ],
     "listPrice": 1990,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "yoshinoya-shop:10000242": {
     "tags": [
@@ -20617,11 +20622,11 @@
   },
   "kyunan:10000248": {
     "tags": [
-      "ウォッチ中",
       "送料無料"
     ],
     "listPrice": 1000,
-    "_stashedAt": "2026-12-02"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
   },
   "onestep:10077334": {
     "tags": [
@@ -20692,7 +20697,7 @@
     ],
     "listPrice": 23480,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-02"
+    "_stashedAt": "2026-12-03"
   },
   "auc-kaei-trading:10000740": {
     "tags": [
@@ -21191,6 +21196,91 @@
       "送料無料"
     ],
     "listPrice": 3490,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "zakuroya:10000028": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 7268,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "kensho-yame:10000016": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2000,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "kobe-beauty-labo:10001795": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 5918,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "fly555:10038018": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2980,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "bagsaifufavori:10017001": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2980,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "mi-215:10000021": {
+    "listPrice": 1980,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "ideastore:10000017": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2916,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "tirtir:10000184": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2970,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "harezoratbp:10000677": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2480,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "selectshopkonoha:10000188": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 3740,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-03"
+  },
+  "daichan:10001336": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2637,
     "pitch_status": "pending",
     "_stashedAt": "2026-12-03"
   }
