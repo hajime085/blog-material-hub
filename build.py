@@ -38,6 +38,8 @@ GENERATED_FILES = ["index.html", "404.html", "sitemap.xml", "feed.xml", "robots.
 # 特集を足すときは、原本を event_src/ に置いてここに1行足すだけ。
 # sitemap とトップの「特集」欄はこの登録から自動で出る。
 EVENT_PAGES = [
+    {"slug": "halfprice", "title": "スーパーSALE半額タイムセール特集",
+     "desc": "楽天スーパーSALEで決まった時間だけ半額・半額以下になる12件を、公式商品ページの販売期間で確認して時刻順に並べた時間割メモ。"},
     {"slug": "seafood", "title": "年末のカニ・海鮮特集",
      "desc": "カット生ずわい蟹からレビュー3.9万件の骨取りさばまで、レビュー実績と今の価格で選んだ年末年始のカニ・海鮮14選。"},
     {"slug": "osechi", "title": "おせち特集",
@@ -912,6 +914,15 @@ STRIP_ORDER = ["kitchen", "kaden", "food", "beauty", "pc", "fashion"]
 # events.json の kind=deadline（deadlineKey = 各エントリの key）から引くので、
 # 締切が過ぎれば表示も消える。
 TOPICS = [
+    {"slug": "halfprice", "img": "/assets/img/event/halfprice/eyecatch.svg",
+     "imgAlt": "スーパーSALE半額特集アイキャッチ｜半額は、時間で決まる",
+     "pos": "0% 18%",
+     "badge": "セール × 半額",
+     "title": "スーパーSALE半額の時間割｜公式で確認した12件",
+     "copy": "ダイソンV12は12/4の22時30分から29分だけ。タイガーの炊飯器は開始直後の30分。半額になる時刻を、楽天公式の商品ページで1件ずつ確認して時刻順に並べました。",
+     "chips": "採用12件　12/4・12/5・12/10の時間限定",
+     "deadlineKey": "halfprice-none", "chip": False,
+     "revFmt": ""},
     {"slug": "seafood", "img": "/assets/img/event/seafood/eyecatch.svg",
      "imgAlt": "年末のカニ・海鮮特集アイキャッチ｜年末のごちそう、実績で選ぶ",
      "pos": "0% 18%",
@@ -3743,6 +3754,23 @@ def check_event_affiliate_links():
                   " ops/fetch_feature_links.py を実行してください。" % (slug, n))
 
 
+def _caption_median(p):
+    """価格履歴の中央値（円・整数）。履歴が無ければ None。
+
+    2026-11-29 furu 決定（A案）: キャプションの「A円の○○がB円」の A は、
+    定価だけでなく価格履歴の中央値でも正しい値として認める。
+    中央値はサイト自身が取消線の基準に使っている history_facts の値と
+    同じものを使う（ページに出る数字と食い違わせないため）。
+    """
+    try:
+        f = history_facts(p)
+    except Exception:
+        return None
+    if not f or not f.get("median"):
+        return None
+    return int(round(f["median"]))
+
+
 def check_caption_prices(products):
     """キャプションに書いた金額が、いまの価格と食い違っていないか調べる。
 
@@ -3769,6 +3797,9 @@ def check_caption_prices(products):
         blocks += [("商品理解の入口", mk.get("hook") or ""),
                    ("商品理解の本文", mk.get("body") or "")]
         ok = {p["price"], p.get("listPrice") or 0}
+        med = _caption_median(p)
+        if med:
+            ok.add(med)
         note = p.get("unitNote") or ""
         for m in _re.findall(r"([\d,]{3,9})\s*円", note):
             ok.add(int(m.replace(",", "")))
@@ -3910,6 +3941,9 @@ def stale_prices(p):
     """
     import re as _re
     ok = {p.get("price"), p.get("listPrice") or 0}
+    med = _caption_median(p)
+    if med:
+        ok.add(med)
     for m in _re.findall(r"([\d,]{3,9})\s*円", p.get("unitNote") or ""):
         ok.add(int(m.replace(",", "")))
     fields = [("caption", p.get("caption") or ""),
@@ -3971,7 +4005,12 @@ def reconcile_prices(all_products):
         # 1・2. 「A円の○○がB円」型は、数字を入れ替えれば正しくなる。
         m = _re.match(r"^([\d,]{3,9})\s*円の(.+?)が([\d,]{3,9})\s*円", cap)
         if m:
-            if lp and lp > price:
+            med = _caption_median(p)
+            if med and med > price:
+                # A案（2026-11-29 furu 決定）: 中央値がある場合は A を
+                # 今の中央値に直す。定価に直すのは中央値が無い場合だけ。
+                new = "%s円の%sが%s円" % (yen(med), m.group(2), yen(price))
+            elif lp and lp > price:
                 new = "%s円の%sが%s円" % (yen(lp), m.group(2), yen(price))
             else:
                 # 参考価格が消えた。値引き幅を語れないので、そこを落とす。
