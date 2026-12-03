@@ -1073,18 +1073,10 @@
     "product:r75530ba04",
     "flash:ss2026-mobile-advance",
     "product:r8550b30d9",
-    "product:rbd40d7c42"
+    "product:rbd40d7c42",
+    "schedule:2026-W48-5"
   ],
   "log": [
-    {
-      "key": "skip:0",
-      "id": null,
-      "at": "2026-10-26 00:00",
-      "kind": "skip",
-      "slot": 0,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:1",
       "id": null,
@@ -5908,12 +5900,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "schedule:2026-W48-5",
+      "id": "18159334372559351",
+      "at": "2026-12-04 07:20",
+      "kind": "schedule",
+      "slot": 7,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-03",
-    "done": true,
+    "date": "2026-12-04",
+    "done": false,
     "target_tried": true,
-    "form_key": "product:rbd40d7c42"
+    "form_key": null
   }
 }
