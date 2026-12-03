@@ -1071,18 +1071,10 @@
     "schedule:2026-W48-3",
     "product:r1683fe294",
     "product:r75530ba04",
-    "flash:ss2026-mobile-advance"
+    "flash:ss2026-mobile-advance",
+    "product:r8550b30d9"
   ],
   "log": [
-    {
-      "key": "skip:21",
-      "id": null,
-      "at": "2026-10-25 22:20",
-      "kind": "skip",
-      "slot": 21,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:22",
       "id": null,
@@ -5888,6 +5880,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r8550b30d9",
+      "id": "18123000481784820",
+      "at": "2026-12-03 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
