@@ -11701,7 +11701,7 @@
     "_stashedAt": "2026-10-14"
   },
   "aquatalk:10000314": {
-    "caption": "3,000円の災害用簡易トイレが1,800円。20回分・50回分・100回分から選べる。",
+    "caption": "災害用簡易トイレが1,800円。20回分・50回分・100回分から選べる。",
     "points": [
       "凝固剤・吸水ポリマーのシートタイプ",
       "20・50・100回分"
@@ -14309,6 +14309,7 @@
     "tags": [
       "ウォッチ中"
     ],
+    "listPrice": 524,
     "_stashedAt": "2026-12-05"
   },
   "tora1983:10000420": {
@@ -21890,6 +21891,19 @@
       "送料無料"
     ],
     "listPrice": 1728,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-05"
+  },
+  "kkonlinestore:10000001": {
+    "listPrice": 3080,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-05"
+  },
+  "raffi-hair:10000001": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 4800,
     "pitch_status": "pending",
     "_stashedAt": "2026-12-05"
   }
