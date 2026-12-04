@@ -1075,18 +1075,10 @@
     "product:r8550b30d9",
     "product:rbd40d7c42",
     "schedule:2026-W48-5",
-    "feature:osechi:2026-12-10"
+    "feature:osechi:2026-12-10",
+    "product:r6b77c88d6"
   ],
   "log": [
-    {
-      "key": "skip:13",
-      "id": null,
-      "at": "2026-10-26 13:00",
-      "kind": "skip",
-      "slot": 13,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:14",
       "id": null,
@@ -5929,12 +5921,29 @@
       "link_arm": null,
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "product:r6b77c88d6",
+      "id": "17917062117488069",
+      "at": "2026-12-04 20:00",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "kaden",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-04",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r6b77c88d6"
+    "form_key": "product:r841f65348"
   }
 }
