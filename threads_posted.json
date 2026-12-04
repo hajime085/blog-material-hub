@@ -1074,45 +1074,10 @@
     "flash:ss2026-mobile-advance",
     "product:r8550b30d9",
     "product:rbd40d7c42",
-    "schedule:2026-W48-5"
+    "schedule:2026-W48-5",
+    "feature:osechi:2026-12-10"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-10-26 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:7",
-      "id": null,
-      "at": "2026-10-26 07:20",
-      "kind": "skip",
-      "slot": 7,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:9",
-      "id": null,
-      "at": "2026-10-26 09:20",
-      "kind": "skip",
-      "slot": 9,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:12",
-      "id": null,
-      "at": "2026-10-26 12:20",
-      "kind": "skip",
-      "slot": 12,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:13",
       "id": null,
@@ -5947,6 +5912,23 @@
       "catchup": false,
       "link": "none",
       "why": "empty"
+    },
+    {
+      "key": "feature:osechi:2026-12-10",
+      "id": "18141318478630236",
+      "at": "2026-12-04 19:20",
+      "kind": "feature",
+      "slot": 19,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
