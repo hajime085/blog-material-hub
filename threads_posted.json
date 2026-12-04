@@ -5917,12 +5917,22 @@
       "link_arm": null,
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "skip:9",
+      "id": null,
+      "at": "2026-12-04 09:20",
+      "kind": "skip",
+      "slot": 9,
+      "catchup": false,
+      "link": "none",
+      "why": "empty"
     }
   ],
   "tree_test": {
     "date": "2026-12-04",
-    "done": false,
+    "done": true,
     "target_tried": true,
-    "form_key": null
+    "form_key": "product:r6b77c88d6"
   }
 }
