@@ -91,9 +91,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:30:42",
+          "fetchedAt": "2026-12-04T23:30:40",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:42"
+          "checkedAt": "2026-12-04T23:30:40"
         },
         "listPrice": 1500,
         "priceBasis": "history",
@@ -229,9 +229,9 @@
           "rate": 1,
           "start": "2026-08-01 15:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-04T21:27:27",
+          "fetchedAt": "2026-12-04T23:27:26",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:27"
+          "checkedAt": "2026-12-04T23:27:26"
         }
       }
     },
@@ -260,9 +260,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:26:20",
+          "fetchedAt": "2026-12-04T23:26:17",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:20"
+          "checkedAt": "2026-12-04T23:26:17"
         },
         "listPrice": 1460,
         "priceBasis": "history",
@@ -493,9 +493,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:26:45",
+          "fetchedAt": "2026-12-04T23:26:43",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:45"
+          "checkedAt": "2026-12-04T23:26:43"
         },
         "listPrice": 3160,
         "priceBasis": "title",
@@ -583,9 +583,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:27:47",
+          "fetchedAt": "2026-12-04T23:27:47",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:47"
+          "checkedAt": "2026-12-04T23:27:47"
         }
       }
     },
@@ -614,9 +614,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:28:44",
+          "fetchedAt": "2026-12-04T23:28:47",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:28:44"
+          "checkedAt": "2026-12-04T23:28:47"
         },
         "listPrice": 1699,
         "priceBasis": "history",
@@ -894,9 +894,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:31:20",
+          "fetchedAt": "2026-12-04T23:31:18",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:20"
+          "checkedAt": "2026-12-04T23:31:18"
         }
       }
     },
@@ -1050,33 +1050,29 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "marketing": {
-          "hook_type": "scene",
-          "target": "お茶をよく飲む人",
-          "problem": "いつも同じお茶",
-          "use_case": "家でのお茶",
+          "ask": "お茶のストック、どんな味を置いてる？",
+          "body": "日本茶ベースのフレーバーティーで、ティーバッグタイプ。香りの違う2袋を選べる、国産・無添加のもの",
           "features": [
-            "日本茶ベース",
-            "ハーブ・ゆず",
-            "国産・無添加",
-            "選べる2袋"
+            "日本茶ベースのフレーバーティー",
+            "選べる2袋・ティーバッグ",
+            "国産・無添加"
           ],
-          "benefits": [
-            "香りを選べる"
-          ],
-          "hook": "毎日同じお茶だと、さすがに飽きる。",
-          "body": "日本茶がベースのティーバッグで、ハーブやゆずの香りが付いています。\n国産・無添加で、2袋を選べます。",
-          "ask": "お茶は、香りのついたものも飲みますか？",
-          "ask_type": "usage"
+          "hook": "お茶のストック、香りつきも候補に入れたよ。フレーバーティー、家で飲む人いる？",
+          "hook_type": "scene",
+          "name": "フレーバーティー 選べる2袋（日本茶ベース）",
+          "note": "履歴を確かめたら、今が観測中の最安値だった",
+          "problem": "いつものお茶だけだと、気分を変えたい日に物足りない",
+          "target": "家で飲むお茶の種類を増やしたい人"
         },
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:26:48",
+          "fetchedAt": "2026-12-04T23:26:46",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:48"
+          "checkedAt": "2026-12-04T23:26:46"
         }
       }
     },
@@ -1193,9 +1189,9 @@
           "rate": 20,
           "start": "2026-12-04 10:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-04T21:27:47",
+          "fetchedAt": "2026-12-04T23:27:47",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:47"
+          "checkedAt": "2026-12-04T23:27:47"
         }
       },
       "axis": "both",
@@ -1259,9 +1255,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:32:57",
+          "fetchedAt": "2026-12-04T23:33:00",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:32:57"
+          "checkedAt": "2026-12-04T23:33:00"
         }
       }
     },
@@ -1323,9 +1319,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:28:09",
+          "fetchedAt": "2026-12-04T23:28:11",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:28:09"
+          "checkedAt": "2026-12-04T23:28:11"
         }
       }
     },
@@ -1714,9 +1710,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-04T21:27:43",
+          "fetchedAt": "2026-12-04T23:27:42",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:43"
+          "checkedAt": "2026-12-04T23:27:42"
         }
       },
       "axis": "point",
@@ -1764,9 +1760,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-04T21:27:43",
+          "fetchedAt": "2026-12-04T23:27:42",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:43"
+          "checkedAt": "2026-12-04T23:27:42"
         }
       },
       "axis": "point",
@@ -1810,9 +1806,9 @@
           "rate": 5,
           "start": "2026-12-03 15:00",
           "end": "2026-12-11 11:59",
-          "fetchedAt": "2026-12-04T21:27:54",
+          "fetchedAt": "2026-12-04T23:27:54",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:54"
+          "checkedAt": "2026-12-04T23:27:54"
         }
       },
       "axis": "point",
@@ -2007,9 +2003,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:26:41",
+          "fetchedAt": "2026-12-04T23:26:39",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:41"
+          "checkedAt": "2026-12-04T23:26:39"
         },
         "listPrice": 2760,
         "priceBasis": "history",
@@ -2200,29 +2196,29 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:26:45",
+          "fetchedAt": "2026-12-04T23:26:43",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:45"
+          "checkedAt": "2026-12-04T23:26:43"
         },
         "marketing": {
-          "body": "玉ねぎ・トマト・しじみなどから3個選べる即席スープ。保存食にもなるタイプです。",
+          "ask": "スープのストック、どんな味を置いてる？",
+          "body": "好きな味を3個選べるスープのセットで、送料無料のタイプ",
           "features": [
-            "3個選べる",
-            "玉ねぎ・トマト・しじみ",
-            "即席スープ",
-            "保存食にも"
+            "好きな3個を選べる",
+            "スープのストック用",
+            "送料無料"
           ],
-          "hook": "3個セットのスープって、1個あたり高いと思ってた。調べてみたら違った",
+          "hook": "朝のスープ用に、選べるセットを候補に入れたよ。ストックの味、偏ってない？",
           "hook_type": "scene",
-          "name": "お好きに3個選べるスープ",
-          "note": "玉ねぎ・トマト・しじみから3個選べるやつ",
-          "problem": "セットのスープは割高だと思っていた",
-          "target": "昼食や非常用にスープを置いておきたい人"
+          "name": "選べるスープ 3個セット",
+          "note": "履歴を確かめたら、観測60日で一番安いところだった",
+          "problem": "スープのストックは同じ味ばかりになりがち",
+          "target": "朝食や昼食にスープを足す人"
         },
         "captionAuto": true
       }
@@ -2243,7 +2239,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rzxt7.jeifob5f.g00rzxt7.jeifp48b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fradianne%2Fcm00026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fradianne%2Fi%2F10000736%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "ラディアンヌ 楽天市場店",
         "reviewAverage": 4.17,
-        "reviewCount": 9703,
+        "reviewCount": 9705,
         "itemCode": "radianne:10000736",
         "genreId": "566018",
         "startTime": "2026-12-04 20:00",
@@ -2270,9 +2266,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:33:05",
+          "fetchedAt": "2026-12-04T23:33:08",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:33:05"
+          "checkedAt": "2026-12-04T23:33:08"
         },
         "marketing": {
           "body": "カップ付きのキャミソール型インナー。リブ素材で、脇高の作りです。",
@@ -2562,9 +2558,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-04T21:27:45",
+          "fetchedAt": "2026-12-04T23:27:46",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:45"
+          "checkedAt": "2026-12-04T23:27:46"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -2608,9 +2604,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-04T21:27:47",
+          "fetchedAt": "2026-12-04T23:27:47",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:47"
+          "checkedAt": "2026-12-04T23:27:47"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -2759,9 +2755,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:34:27",
+          "fetchedAt": "2026-12-04T23:34:32",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:34:27"
+          "checkedAt": "2026-12-04T23:34:32"
         }
       }
     },
@@ -2803,9 +2799,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:33:29",
+          "fetchedAt": "2026-12-04T23:33:33",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:33:29"
+          "checkedAt": "2026-12-04T23:33:33"
         },
         "captionAuto": true,
         "marketing": {
@@ -2865,9 +2861,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:33:29",
+          "fetchedAt": "2026-12-04T23:33:33",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:33:29"
+          "checkedAt": "2026-12-04T23:33:33"
         },
         "captionAuto": true,
         "marketing": {
@@ -2927,9 +2923,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:32:56",
+          "fetchedAt": "2026-12-04T23:32:59",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:32:56"
+          "checkedAt": "2026-12-04T23:32:59"
         },
         "captionAuto": true,
         "marketing": {
@@ -3017,9 +3013,9 @@
           "rate": 10,
           "start": "2026-12-01 00:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:27:48",
+          "fetchedAt": "2026-12-04T23:27:48",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:48"
+          "checkedAt": "2026-12-04T23:27:48"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -3076,9 +3072,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:31:07",
+          "fetchedAt": "2026-12-04T23:31:05",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:07"
+          "checkedAt": "2026-12-04T23:31:05"
         },
         "captionAuto": true,
         "marketing": {
@@ -3137,9 +3133,9 @@
           "rate": 1,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:31:43",
+          "fetchedAt": "2026-12-04T23:31:42",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:43"
+          "checkedAt": "2026-12-04T23:31:42"
         },
         "captionAuto": true
       }
@@ -3182,9 +3178,9 @@
           "rate": 1,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:31:43",
+          "fetchedAt": "2026-12-04T23:31:42",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:43"
+          "checkedAt": "2026-12-04T23:31:42"
         },
         "captionAuto": true,
         "marketing": {
@@ -3236,16 +3232,31 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:32:52",
+          "fetchedAt": "2026-12-04T23:32:54",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:32:52"
+          "checkedAt": "2026-12-04T23:32:54"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "無地ロンT、何色を買い足すこと多い？",
+          "body": "メンズの無地フライスVネック長袖Tシャツで、送料無料の定番タイプ",
+          "features": [
+            "無地・Vネック",
+            "長袖Tシャツ",
+            "送料無料"
+          ],
+          "hook": "無地のロンT、定番の買い足し候補だよ。Vネック派、いる？",
+          "hook_type": "scene",
+          "name": "無地フライス Vネック ロンT（メンズ）",
+          "note": "履歴を確かめたら、観測を始めてから一番安いところだった",
+          "problem": "無地のロンTは消耗するのに、買い足すタイミングを逃しがち",
+          "target": "メンズの定番インナーを探す人"
+        }
       }
     },
     {
@@ -3286,9 +3297,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:29:17",
+          "fetchedAt": "2026-12-04T23:29:19",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:29:17"
+          "checkedAt": "2026-12-04T23:29:19"
         },
         "captionAuto": true
       }
@@ -3318,9 +3329,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:26:41",
+          "fetchedAt": "2026-12-04T23:26:39",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:41"
+          "checkedAt": "2026-12-04T23:26:39"
         },
         "listPrice": 2980,
         "priceBasis": "history",
@@ -3450,9 +3461,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:29:17",
+          "fetchedAt": "2026-12-04T23:29:19",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:29:17"
+          "checkedAt": "2026-12-04T23:29:19"
         }
       }
     },
@@ -3489,16 +3500,31 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
-          "rate": 1,
-          "start": "",
-          "end": "",
-          "fetchedAt": "2026-12-04T21:26:48",
+          "rate": 2,
+          "start": "2026-12-05 00:00",
+          "end": "2026-12-05 23:59",
+          "fetchedAt": "2026-12-04T23:26:46",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:48"
+          "checkedAt": "2026-12-04T23:26:46"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "コーヒー豆、どのくらいの量で買ってる？",
+          "body": "5種から選べるブレンドコーヒー豆で、200gと1kgから選べる。送料無料のタイプ",
+          "features": [
+            "5種から選べるブレンド",
+            "200g／1kg",
+            "送料無料"
+          ],
+          "hook": "コーヒー豆のストック、切れる前に候補へ。家で淹れる派、豆はどこで買ってる？",
+          "hook_type": "scene",
+          "name": "ブレンドコーヒー豆（5種から選べる）",
+          "note": "履歴を確かめたら、観測を始めてから一番安いところだった",
+          "problem": "コーヒー豆は切らすと朝の習慣が止まる",
+          "target": "家でコーヒーを淹れる人"
+        }
       }
     },
     {
@@ -3534,16 +3560,30 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:32:46",
+          "fetchedAt": "2026-12-04T23:32:48",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:32:46"
+          "checkedAt": "2026-12-04T23:32:48"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "7分丈のパンツ、季節の変わり目に着る？",
+          "body": "メンズのクロップドパンツで、綿100%の7分丈チノ。難燃素材のコットンタイプ",
+          "features": [
+            "綿100%・7分丈",
+            "難燃素材"
+          ],
+          "hook": "メンズの7分丈、買い足し候補に入れたよ。綿100%のチノって、持ってる人いる？",
+          "hook_type": "scene",
+          "name": "クロップドパンツ 7分丈（メンズ・綿100%）",
+          "note": "履歴を確かめたら、今が観測中の最安値だった",
+          "problem": "季節の変わり目は、丈の合うパンツが足りなくなる",
+          "target": "メンズのカジュアルパンツを探す人"
+        }
       }
     },
     {
@@ -3584,9 +3624,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:26:31",
+          "fetchedAt": "2026-12-04T23:26:29",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:31"
+          "checkedAt": "2026-12-04T23:26:29"
         },
         "captionAuto": true,
         "marketing": {
@@ -3632,9 +3672,9 @@
           "rate": 12,
           "start": "2026-12-02 16:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:26:28",
+          "fetchedAt": "2026-12-04T23:26:26",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:28"
+          "checkedAt": "2026-12-04T23:26:26"
         },
         "listPrice": 3450,
         "priceBasis": "history",
@@ -3692,9 +3732,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:33:07",
+          "fetchedAt": "2026-12-04T23:33:11",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:33:07"
+          "checkedAt": "2026-12-04T23:33:11"
         },
         "captionAuto": true,
         "marketing": {
@@ -3749,12 +3789,12 @@
         "lastSeen": "2026-12-04",
         "pitch_status": "pending",
         "pointInfo": {
-          "rate": 1,
-          "start": "",
-          "end": "",
-          "fetchedAt": "2026-12-04T21:26:48",
+          "rate": 2,
+          "start": "2026-12-05 00:00",
+          "end": "2026-12-05 23:59",
+          "fetchedAt": "2026-12-04T23:26:46",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:48"
+          "checkedAt": "2026-12-04T23:26:46"
         },
         "captionAuto": true
       }
@@ -3797,9 +3837,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:31:23",
+          "fetchedAt": "2026-12-04T23:31:21",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:23"
+          "checkedAt": "2026-12-04T23:31:21"
         },
         "captionAuto": true
       }
@@ -3887,9 +3927,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:33:12",
+          "fetchedAt": "2026-12-04T23:33:15",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:33:12"
+          "checkedAt": "2026-12-04T23:33:15"
         },
         "captionAuto": true
       }
@@ -3932,9 +3972,9 @@
           "rate": 5,
           "start": "2026-12-06 00:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:30:21",
+          "fetchedAt": "2026-12-04T23:30:19",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:21"
+          "checkedAt": "2026-12-04T23:30:19"
         },
         "captionAuto": true
       }
@@ -3972,16 +4012,30 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:29:12",
+          "fetchedAt": "2026-12-04T23:29:15",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:29:12"
+          "checkedAt": "2026-12-04T23:29:15"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "おくるみ、何枚用意した？",
+          "body": "日本製の2重ガーゼおくるみで、約100×100cm。アフガンやスワドルとしても使えるタイプ",
+          "features": [
+            "日本製・2重ガーゼ",
+            "約100×100cm"
+          ],
+          "hook": "出産準備のリスト、おくるみも入れたよ。ガーゼのもの、使った人いる？",
+          "hook_type": "scene",
+          "name": "2重ガーゼ おくるみ（日本製）",
+          "note": "履歴を確かめたら、今が観測中の最安値だった",
+          "problem": "おくるみは洗い替えも含めて枚数が要る",
+          "target": "出産準備をしている人"
+        }
       }
     },
     {
@@ -4017,16 +4071,31 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:28:38",
+          "fetchedAt": "2026-12-04T23:28:41",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:28:38"
+          "checkedAt": "2026-12-04T23:28:41"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "夜泣き対策、試したものある？",
+          "body": "助産師さん監修のスワドル（おくるみ）で、新生児のモロー反射対策として使われるタイプ。出産祝いにも",
+          "features": [
+            "助産師さん監修",
+            "スワドル（おくるみ）",
+            "出産祝いにも"
+          ],
+          "hook": "新生児の夜泣き対策、スワドルを候補に入れたよ。使ったことある人いる？",
+          "hook_type": "scene",
+          "name": "スワドル おくるみ（助産師さん監修）",
+          "note": "履歴を確かめたら、観測を始めてから一番安いところだった",
+          "problem": "新生児の夜泣きは、親の睡眠を直撃する",
+          "target": "新生児のいる家庭や出産祝いを探す人"
+        }
       }
     },
     {
@@ -4062,16 +4131,30 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:32:23",
+          "fetchedAt": "2026-12-04T23:32:24",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:32:23"
+          "checkedAt": "2026-12-04T23:32:24"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "大容量バッテリー、旅行用に分けてる？",
+          "body": "20000mAhの大容量モバイルバッテリーで、type-CとmicroUSBに対応する改良型",
+          "features": [
+            "20000mAh大容量",
+            "type-C／microUSB対応"
+          ],
+          "hook": "旅行用の大容量バッテリー、候補に入れたよ。20000mAhクラス、持ってる人いる？",
+          "hook_type": "scene",
+          "name": "モバイルバッテリー 20000mAh",
+          "note": "履歴を確かめたら、今が観測中の最安値だった",
+          "problem": "旅行や出張では、スマホ以外の充電もまとめて要る",
+          "target": "旅行や出張の多い人"
+        }
       }
     },
     {
@@ -4107,16 +4190,30 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:30:21",
+          "fetchedAt": "2026-12-04T23:30:19",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:21"
+          "checkedAt": "2026-12-04T23:30:19"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "かかとのケア、家でやってる？",
+          "body": "足裏の角質ケア用フットピーリングパックで、日本製・2回分。かかとの角質除去に使うタイプ",
+          "features": [
+            "フットピーリングパック",
+            "日本製・2回分"
+          ],
+          "hook": "かかとのガサガサ、家でケアする派いる？フットパックを候補に入れたよ",
+          "hook_type": "scene",
+          "name": "ましゅまろ素足 フットピーリングパック 2回分",
+          "note": "履歴を確かめたら、今が観測中の最安値だった",
+          "problem": "かかとの角質は、サンダルを履く季節に気になる",
+          "target": "足裏の角質ケアを家でしたい人"
+        }
       }
     },
     {
@@ -4157,9 +4254,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:33:19",
+          "fetchedAt": "2026-12-04T23:33:23",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:33:19"
+          "checkedAt": "2026-12-04T23:33:23"
         },
         "captionAuto": true,
         "marketing": {
@@ -4203,9 +4300,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:31:37",
+          "fetchedAt": "2026-12-04T23:32:11",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:37"
+          "checkedAt": "2026-12-04T23:32:11"
         },
         "listPrice": 2180,
         "priceBasis": "history",
@@ -4248,7 +4345,7 @@
         "id": "r02a29af27",
         "category": "fashion",
         "title": "ボリューム リボン バレエシューズ バレエコアシューズ レディース 痛くない 柔らかい 歩きやすい…",
-        "rawTitle": "【MAX7%オフクーポン◆先着50枚】ボリューム リボン バレエシューズ バレエコアシューズ レディース 痛くない 柔らかい 歩きやすい フラットシューズ パンプス ローヒール フラット Brignton",
+        "rawTitle": "【5%オフクーポン◆楽天スーパーSALE】ボリューム リボン バレエシューズ バレエコアシューズ レディース 痛くない 柔らかい 歩きやすい フラットシューズ パンプス ローヒール フラット Brignton",
         "price": 1000,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brignton/cabinet/i8/09-08rr-m1-2.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q72h7.jeifo0d1.g00q72h7.jeifpdaa/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrignton%2F09-08%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrignton%2Fi%2F10000521%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
@@ -4276,9 +4373,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:32:57",
+          "fetchedAt": "2026-12-04T23:33:00",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:32:57"
+          "checkedAt": "2026-12-04T23:33:00"
         },
         "captionAuto": true
       }
@@ -4321,9 +4418,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:31:57",
+          "fetchedAt": "2026-12-04T23:31:57",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:57"
+          "checkedAt": "2026-12-04T23:31:57"
         },
         "captionAuto": true
       }
@@ -4353,9 +4450,9 @@
           "rate": 5,
           "start": "2026-12-03 20:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-04T21:27:47",
+          "fetchedAt": "2026-12-04T23:27:47",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:47"
+          "checkedAt": "2026-12-04T23:27:47"
         },
         "listPrice": 4980,
         "priceBasis": "history",
@@ -4413,9 +4510,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:31:31",
+          "fetchedAt": "2026-12-04T23:31:30",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:31"
+          "checkedAt": "2026-12-04T23:31:30"
         },
         "captionAuto": true,
         "marketing": {
@@ -4472,9 +4569,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:30:34",
+          "fetchedAt": "2026-12-04T23:30:33",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:34"
+          "checkedAt": "2026-12-04T23:30:33"
         },
         "captionAuto": true
       }
@@ -4504,9 +4601,9 @@
           "rate": 7,
           "start": "2026-12-03 20:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-04T21:27:23",
+          "fetchedAt": "2026-12-04T23:27:21",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:23"
+          "checkedAt": "2026-12-04T23:27:21"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -4564,9 +4661,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:26:20",
+          "fetchedAt": "2026-12-04T23:26:17",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:20"
+          "checkedAt": "2026-12-04T23:26:17"
         },
         "captionAuto": true
       }
@@ -4604,16 +4701,30 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:31:17",
+          "fetchedAt": "2026-12-04T23:31:15",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:31:17"
+          "checkedAt": "2026-12-04T23:31:15"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "モバイルバッテリー、容量はどのくらいを持ち歩いてる？",
+          "body": "Ankerのモバイルバッテリー、10000mAh・22.5W出力のタイプ",
+          "features": [
+            "Anker Power Bank",
+            "10000mAh・22.5W"
+          ],
+          "hook": "モバイルバッテリーの予備、候補に入れたよ。持ち歩きはどの容量がちょうどいい？",
+          "hook_type": "scene",
+          "name": "Anker Power Bank 10000mAh",
+          "note": "履歴を確かめたら、観測60日で一番安いところだった",
+          "problem": "外出先でスマホの電池が切れると一気に困る",
+          "target": "モバイルバッテリーを持ち歩く人"
+        }
       }
     },
     {
@@ -4654,9 +4765,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:27:54",
+          "fetchedAt": "2026-12-04T23:27:54",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:54"
+          "checkedAt": "2026-12-04T23:27:54"
         },
         "captionAuto": true
       }
@@ -4677,7 +4788,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0fb7.jeifo0fc.g00u0fb7.jeifp8d9/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F70427%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fugreen-gear%2Fi%2F10000209%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "UGREEN公式楽天市場店",
         "reviewAverage": 4.71,
-        "reviewCount": 1068,
+        "reviewCount": 1071,
         "itemCode": "ugreen-gear:10000209",
         "genreId": "564278",
         "startTime": "2026-12-03 20:00",
@@ -4686,9 +4797,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:32:11",
+          "fetchedAt": "2026-12-04T23:32:11",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:32:11"
+          "checkedAt": "2026-12-04T23:32:11"
         },
         "listPrice": 1390,
         "priceBasis": "history",
@@ -4815,9 +4926,9 @@
           "rate": 3,
           "start": "2026-12-05 00:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:27:54",
+          "fetchedAt": "2026-12-04T23:27:54",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:54"
+          "checkedAt": "2026-12-04T23:27:54"
         },
         "marketing": {
           "hook_type": "scene",
@@ -4877,9 +4988,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:30:21",
+          "fetchedAt": "2026-12-04T23:30:19",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:21"
+          "checkedAt": "2026-12-04T23:30:19"
         },
         "captionAuto": true
       }
@@ -4900,7 +5011,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r77t7.jeifo486.g00r77t7.jeifpcad/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F100005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkouragumi%2Fi%2F10000367%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "越前かに職人甲羅組(DENSHOKU)",
         "reviewAverage": 4.36,
-        "reviewCount": 22088,
+        "reviewCount": 22089,
         "itemCode": "kouragumi:10000367",
         "genreId": "110411",
         "startTime": "",
@@ -4909,9 +5020,9 @@
           "rate": 10,
           "start": "2026-12-04 02:00",
           "end": "2026-12-04 23:59",
-          "fetchedAt": "2026-12-04T21:34:07",
+          "fetchedAt": "2026-12-04T23:34:13",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:34:07"
+          "checkedAt": "2026-12-04T23:34:13"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -4968,9 +5079,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:30:34",
+          "fetchedAt": "2026-12-04T23:30:33",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:34"
+          "checkedAt": "2026-12-04T23:30:33"
         },
         "captionAuto": true
       }
@@ -5058,9 +5169,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:32:06",
+          "fetchedAt": "2026-12-04T23:32:06",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:32:06"
+          "checkedAt": "2026-12-04T23:32:06"
         },
         "captionAuto": true
       }
@@ -5103,9 +5214,9 @@
           "rate": 10,
           "start": "2026-12-04 02:00",
           "end": "2026-12-04 23:59",
-          "fetchedAt": "2026-12-04T21:26:20",
+          "fetchedAt": "2026-12-04T23:26:17",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:20"
+          "checkedAt": "2026-12-04T23:26:17"
         },
         "captionAuto": true
       },
@@ -5137,9 +5248,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:34",
+          "fetchedAt": "2026-12-04T23:26:32",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:34"
+          "checkedAt": "2026-12-04T23:26:32"
         },
         "listPrice": 8209,
         "priceBasis": "history",
@@ -5183,9 +5294,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:26:28",
+          "fetchedAt": "2026-12-04T23:26:26",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:28"
+          "checkedAt": "2026-12-04T23:26:26"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5204,6 +5315,52 @@
       },
       "axis": "point",
       "point_end": "2026-12-11T01:59:00+09:00"
+    },
+    {
+      "id": "r0b63c923c",
+      "listed_on": "2026-12-04",
+      "theme": null,
+      "last_seen": "2026-12-04",
+      "snapshot_updated": "2026-12-04",
+      "snapshot": {
+        "id": "r0b63c923c",
+        "category": "food",
+        "title": "ビール アサヒ スーパードライ 350ml×48本2ケース販売(24本×2) 送料無料 ビール 国産…",
+        "rawTitle": "ビール アサヒ スーパードライ 350ml×48本2ケース販売(24本×2) 送料無料 ビール 国産 アサヒ ドライ 缶ビール AIB",
+        "price": 8536,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/likaman/cabinet/lika-c261211_ss/301335-48-1p_.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qo2r7.jeifoa73.g00qo2r7.jeifp1cd/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flikaman%2F301335-48-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flikaman%2Fi%2F10020874%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "お酒の専門店 リカマン楽天市場店",
+        "reviewAverage": 4.83,
+        "reviewCount": 1806,
+        "itemCode": "likaman:10020874",
+        "genreId": "110626",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 6,
+          "start": "2026-12-04 22:00",
+          "end": "2026-12-07 09:59",
+          "fetchedAt": "2026-12-04T23:26:32",
+          "status": "ok",
+          "checkedAt": "2026-12-04T23:26:32"
+        },
+        "listPrice": 8537,
+        "priceBasis": "history",
+        "caption": "アサヒ スーパードライ350ml×48本は11/25までの期間限定でショップポイント6倍。獲得目安は約466ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-20",
+        "bumpedAt": "2026-11-20T00:00:00",
+        "lastSeen": "2026-12-04"
+      },
+      "axis": "point",
+      "point_end": "2026-12-07T09:59:00+09:00"
     },
     {
       "id": "r12934c00c",
@@ -5243,9 +5400,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:30:21",
+          "fetchedAt": "2026-12-04T23:30:19",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:21"
+          "checkedAt": "2026-12-04T23:30:19"
         },
         "captionAuto": true,
         "marketing": {
@@ -5289,9 +5446,9 @@
           "rate": 10,
           "start": "2026-12-04 16:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-04T21:33:56",
+          "fetchedAt": "2026-12-04T23:34:01",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:33:56"
+          "checkedAt": "2026-12-04T23:34:01"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5336,9 +5493,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:30:14",
+          "fetchedAt": "2026-12-04T23:30:14",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:14"
+          "checkedAt": "2026-12-04T23:30:14"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5383,9 +5540,9 @@
           "rate": 10,
           "start": "2026-12-04 16:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-04T21:33:56",
+          "fetchedAt": "2026-12-04T23:34:01",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:33:56"
+          "checkedAt": "2026-12-04T23:34:01"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5430,9 +5587,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:30:22",
+          "fetchedAt": "2026-12-04T23:30:21",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:22"
+          "checkedAt": "2026-12-04T23:30:21"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5524,9 +5681,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:35",
+          "fetchedAt": "2026-12-04T23:26:33",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:35"
+          "checkedAt": "2026-12-04T23:26:33"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5570,9 +5727,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:30:16",
+          "fetchedAt": "2026-12-04T23:30:15",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:16"
+          "checkedAt": "2026-12-04T23:30:15"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5617,9 +5774,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:35",
+          "fetchedAt": "2026-12-04T23:26:33",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:35"
+          "checkedAt": "2026-12-04T23:26:33"
         },
         "listPrice": 9075,
         "priceBasis": "history",
@@ -5676,9 +5833,9 @@
           "rate": 1,
           "start": "2026-12-04 15:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-04T21:26:52",
+          "fetchedAt": "2026-12-04T23:26:50",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:52"
+          "checkedAt": "2026-12-04T23:26:50"
         },
         "captionAuto": true
       }
@@ -5708,9 +5865,9 @@
           "rate": 6,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:34",
+          "fetchedAt": "2026-12-04T23:26:32",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:34"
+          "checkedAt": "2026-12-04T23:26:32"
         },
         "listPrice": 8168,
         "priceBasis": "history",
@@ -5754,9 +5911,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:34",
+          "fetchedAt": "2026-12-04T23:26:32",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:34"
+          "checkedAt": "2026-12-04T23:26:32"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5800,9 +5957,9 @@
           "rate": 6,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:34",
+          "fetchedAt": "2026-12-04T23:26:32",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:34"
+          "checkedAt": "2026-12-04T23:26:32"
         },
         "listPrice": 8538,
         "priceBasis": "history",
@@ -5859,9 +6016,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-04T21:27:59",
+          "fetchedAt": "2026-12-04T23:28:00",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:59"
+          "checkedAt": "2026-12-04T23:28:00"
         },
         "captionAuto": true,
         "marketing": {
@@ -5905,9 +6062,9 @@
           "rate": 10,
           "start": "2026-12-04 10:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-04T21:28:01",
+          "fetchedAt": "2026-12-04T23:28:02",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:28:01"
+          "checkedAt": "2026-12-04T23:28:02"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5952,9 +6109,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-07 13:59",
-          "fetchedAt": "2026-12-04T21:27:23",
+          "fetchedAt": "2026-12-04T23:27:21",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:23"
+          "checkedAt": "2026-12-04T23:27:21"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5999,9 +6156,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:34",
+          "fetchedAt": "2026-12-04T23:26:32",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:34"
+          "checkedAt": "2026-12-04T23:26:32"
         },
         "listPrice": 7998,
         "priceBasis": "history",
@@ -6045,9 +6202,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-10 23:59",
-          "fetchedAt": "2026-12-04T21:27:26",
+          "fetchedAt": "2026-12-04T23:27:25",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:26"
+          "checkedAt": "2026-12-04T23:27:25"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6092,9 +6249,9 @@
           "rate": 6,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:34",
+          "fetchedAt": "2026-12-04T23:26:32",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:34"
+          "checkedAt": "2026-12-04T23:26:32"
         },
         "listPrice": 7998,
         "priceBasis": "history",
@@ -6138,9 +6295,9 @@
           "rate": 20,
           "start": "2026-12-04 10:00",
           "end": "2026-12-07 06:59",
-          "fetchedAt": "2026-12-04T21:30:25",
+          "fetchedAt": "2026-12-04T23:30:24",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:30:25"
+          "checkedAt": "2026-12-04T23:30:24"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6185,9 +6342,9 @@
           "rate": 6,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-04T21:26:35",
+          "fetchedAt": "2026-12-04T23:26:33",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:35"
+          "checkedAt": "2026-12-04T23:26:33"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6231,9 +6388,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-04T21:26:35",
+          "fetchedAt": "2026-12-04T23:26:33",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:26:35"
+          "checkedAt": "2026-12-04T23:26:33"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6278,9 +6435,9 @@
           "rate": 10,
           "start": "2026-12-04 10:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-04T21:27:48",
+          "fetchedAt": "2026-12-04T23:27:48",
           "status": "ok",
-          "checkedAt": "2026-12-04T21:27:48"
+          "checkedAt": "2026-12-04T23:27:48"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6302,12 +6459,14 @@
     }
   ],
   "automation": {
-    "applied_at": "2026-12-04T21:34:33+09:00",
+    "applied_at": "2026-12-04T23:34:39+09:00",
     "products_count": 1217,
-    "history_entries": 387653,
+    "history_entries": 387570,
     "added": [],
     "expired": [],
-    "point_added": [],
+    "point_added": [
+      "r0b63c923c"
+    ],
     "point_expired": [],
     "forced": false
   }
