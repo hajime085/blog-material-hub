@@ -2337,6 +2337,24 @@ def serve(cfg, until_s=None, window_h=4.0, gap_min=25, max_late_h=3,
                 "slot": h, "catchup": False, "link": "none",
                 "why": why,
             }
+            if why == "empty":
+                # 候補ゼロの内訳を残す（2026-12-04 furu承認の改善）。
+                # 「材料なし」が何件あるかで、供給の問題か間隔の問題か
+                # 朝の点検で切り分けられるようにする。
+                try:
+                    _feed = load("assets/data/feed.json", []) or []
+                    _nomk2 = sum(
+                        1 for _it in _feed
+                        if not ((_it.get("mk2") or {}).get("hook")
+                                and (_it.get("mk2") or {}).get("name")
+                                and (_it.get("mk2") or {}).get("note")))
+                    entry["supply"] = {
+                        "feed": len(_feed),
+                        "mk2_ready": len(_feed) - _nomk2,
+                        "mk2_missing": _nomk2,
+                    }
+                except Exception:                            # noqa: BLE001
+                    pass
             if why == "blind":
                 # 自分の投稿を確認できないままの枠（トークン死に等）。
                 # 従来の skip と区別し、ops/failed_posts.py が
