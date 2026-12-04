@@ -1080,18 +1080,10 @@
     "product:r4a1673064",
     "product:rd429b31ad",
     "product:rbd40d7c42",
-    "product:r4b41a8ec7"
+    "product:r4b41a8ec7",
+    "product:rfe40e086b"
   ],
   "log": [
-    {
-      "key": "skip:20",
-      "id": null,
-      "at": "2026-10-26 22:20",
-      "kind": "skip",
-      "slot": 20,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:21",
       "id": null,
@@ -5969,6 +5961,23 @@
       "hook_type": "scene",
       "ask_type": null,
       "category": "pet",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": true
+    },
+    {
+      "key": "product:rfe40e086b",
+      "id": "18115587617463887",
+      "at": "2026-12-04 20:50",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "pc",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
