@@ -5234,6 +5234,7 @@
       "ウォッチ中",
       "送料無料"
     ],
+    "listPrice": 1180,
     "_stashedAt": "2026-12-04"
   },
   "kyunan:10001288": {
@@ -8948,8 +8949,8 @@
       "cta": "save",
       "cta_text": null
     },
-    "pitch_status": "ready",
-    "_stashedAt": "2026-09-24"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-04"
   },
   "unotea:10000596": {
     "caption": "2,400円の鹿児島茶ティーバッグ100個入りが1,200円。",
@@ -9034,7 +9035,7 @@
       "cta_text": null
     },
     "pitch_status": "pending",
-    "_stashedAt": "2026-11-26"
+    "_stashedAt": "2026-12-04"
   },
   "sfd-ymt:10000712": {
     "caption": "2,998円のミョウバン不使用の天然生ウニ100gが1,499円。",
@@ -9070,6 +9071,7 @@
     "tags": [
       "訳あり"
     ],
+    "listPrice": 4990,
     "marketing": {
       "hook_type": "scene",
       "target": "魚を常備しておきたい人",
@@ -9085,8 +9087,8 @@
       "cta": "save",
       "cta_text": null
     },
-    "pitch_status": "ready",
-    "_stashedAt": "2026-11-11"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-04"
   },
   "flemo:10000000": {
     "caption": "2,180円の芒硝入浴剤が1,526円。サンダルウッド・ネロリの香り。",
@@ -12409,7 +12411,6 @@
     "tags": [
       "送料無料"
     ],
-    "listPrice": 6690,
     "pitch_status": "pending",
     "_stashedAt": "2026-12-04"
   },
@@ -13357,7 +13358,7 @@
     ],
     "listPrice": 7590,
     "pitch_status": "pending",
-    "_stashedAt": "2026-11-26"
+    "_stashedAt": "2026-12-04"
   },
   "yamagoiida:10000115": {
     "tags": [
@@ -13365,7 +13366,7 @@
     ],
     "listPrice": 7590,
     "pitch_status": "pending",
-    "_stashedAt": "2026-11-26"
+    "_stashedAt": "2026-12-04"
   },
   "yamagoiida:10000095": {
     "tags": [
@@ -13722,6 +13723,7 @@
     "tags": [
       "ウォッチ中"
     ],
+    "listPrice": 1650,
     "_stashedAt": "2026-12-04"
   },
   "yonayona:10000249": {
@@ -14355,6 +14357,7 @@
       "ウォッチ中",
       "送料無料"
     ],
+    "listPrice": 7980,
     "_stashedAt": "2026-12-04"
   },
   "bathroom:10002284": {
@@ -16889,6 +16892,7 @@
     "tags": [
       "ウォッチ中"
     ],
+    "listPrice": 6380,
     "_stashedAt": "2026-12-04"
   },
   "dondon:10006211": {
@@ -17411,6 +17415,7 @@
       "ウォッチ中",
       "送料無料"
     ],
+    "listPrice": 6600,
     "_stashedAt": "2026-12-04"
   },
   "tenkapas:10010258": {
@@ -18163,6 +18168,7 @@
       "ウォッチ中",
       "送料無料"
     ],
+    "listPrice": 6600,
     "_stashedAt": "2026-12-04"
   },
   "mita-club:10007413": {
@@ -21472,6 +21478,27 @@
       "送料無料"
     ],
     "listPrice": 2980,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-04"
+  },
+  "skylark-group:10000347": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 3780,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-04"
+  },
+  "mrw-g:10000013": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2178,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-04"
+  },
+  "classical:10014970": {
+    "listPrice": 3499,
     "pitch_status": "pending",
     "_stashedAt": "2026-12-04"
   }
