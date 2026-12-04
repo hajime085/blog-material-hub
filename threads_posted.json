@@ -1076,18 +1076,10 @@
     "product:rbd40d7c42",
     "schedule:2026-W48-5",
     "feature:osechi:2026-12-10",
-    "product:r6b77c88d6"
+    "product:r6b77c88d6",
+    "product:r4a1673064"
   ],
   "log": [
-    {
-      "key": "skip:14",
-      "id": null,
-      "at": "2026-10-26 14:00",
-      "kind": "skip",
-      "slot": 14,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:17",
       "id": null,
@@ -5933,6 +5925,23 @@
       "hook_type": "scene",
       "ask_type": null,
       "category": "kaden",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": true
+    },
+    {
+      "key": "product:r4a1673064",
+      "id": "18657864805055688",
+      "at": "2026-12-04 20:10",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "pc",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
