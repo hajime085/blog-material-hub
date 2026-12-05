@@ -1084,18 +1084,10 @@
     "product:rfe40e086b",
     "product:r03b46f609",
     "product:r7a14fac7a",
-    "page:kaimawari:2026-12-04"
+    "page:kaimawari:2026-12-04",
+    "product:rc73f70ca2"
   ],
   "log": [
-    {
-      "key": "skip:0",
-      "id": null,
-      "at": "2026-10-27 00:00",
-      "kind": "skip",
-      "slot": 0,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:1",
       "id": null,
@@ -6009,6 +6001,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rc73f70ca2",
+      "id": "18104583032417991",
+      "at": "2026-12-05 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "baby-toy",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
