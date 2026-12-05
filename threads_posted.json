@@ -1083,18 +1083,10 @@
     "product:r4b41a8ec7",
     "product:rfe40e086b",
     "product:r03b46f609",
-    "product:r7a14fac7a"
+    "product:r7a14fac7a",
+    "page:kaimawari:2026-12-04"
   ],
   "log": [
-    {
-      "key": "skip:23",
-      "id": null,
-      "at": "2026-10-26 23:00",
-      "kind": "skip",
-      "slot": 23,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:0",
       "id": null,
@@ -6001,12 +5993,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "page:kaimawari:2026-12-04",
+      "id": "17921169774261597",
+      "at": "2026-12-05 14:20",
+      "kind": "page",
+      "slot": 14,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-05",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r7a14fac7a"
+    "form_key": "product:rc73f70ca2"
   }
 }
