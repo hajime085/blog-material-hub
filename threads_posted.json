@@ -1086,18 +1086,10 @@
     "product:r7a14fac7a",
     "page:kaimawari:2026-12-04",
     "product:rc73f70ca2",
-    "product:r08376730b"
+    "product:r08376730b",
+    "product:r99dc0d242"
   ],
   "log": [
-    {
-      "key": "skip:7",
-      "id": null,
-      "at": "2026-10-27 07:20",
-      "kind": "skip",
-      "slot": 7,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:9",
       "id": null,
@@ -6028,12 +6020,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r99dc0d242",
+      "id": "18000087906019604",
+      "at": "2026-12-05 20:00",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-05",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r08376730b"
+    "form_key": "product:r99dc0d242"
   }
 }
