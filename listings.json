@@ -91,9 +91,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:30:52",
+          "fetchedAt": "2026-12-05T15:30:22",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:52"
+          "checkedAt": "2026-12-05T15:30:22"
         },
         "listPrice": 1500,
         "priceBasis": "history",
@@ -229,9 +229,9 @@
           "rate": 1,
           "start": "2026-08-01 15:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-05T11:27:37",
+          "fetchedAt": "2026-12-05T15:27:18",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:37"
+          "checkedAt": "2026-12-05T15:27:18"
         }
       }
     },
@@ -260,9 +260,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:29",
+          "fetchedAt": "2026-12-05T15:26:09",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:29"
+          "checkedAt": "2026-12-05T15:26:09"
         },
         "listPrice": 1460,
         "priceBasis": "history",
@@ -484,7 +484,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rhas7.jeifo7d7.g00rhas7.jeifpa72/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonbu-genzouya%2F520025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonbu-genzouya%2Fi%2F10000200%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "昆布専門問屋 源蔵屋",
         "reviewAverage": 4.71,
-        "reviewCount": 5570,
+        "reviewCount": 5571,
         "itemCode": "konbu-genzouya:10000200",
         "genreId": "100276",
         "startTime": "2026-12-04 20:00",
@@ -493,9 +493,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:35",
+          "fetchedAt": "2026-12-05T15:26:15",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:35"
+          "checkedAt": "2026-12-05T15:26:15"
         },
         "listPrice": 3160,
         "priceBasis": "title",
@@ -509,24 +509,21 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T11:22:02",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "marketing": {
-          "ask": "昆布のスープ、飲んだことある人いますか？",
-          "benefits": [
-            "お湯で作るスープの素"
-          ],
-          "body": "200gの大袋で、味はプレーンとうめ味の2種から選べます。\n昆布専門の問屋、源蔵屋のものです。",
+          "ask": "昆布スープ、朝に飲む派いる？",
+          "body": "とろりんスープ昆布と海藻の大袋で、50杯分。プレーンとうめ味から選べるタイプ",
           "features": [
-            "50杯分・200gの大袋",
-            "プレーン・うめ味の2種から選べる",
-            "昆布専門問屋 源蔵屋"
+            "昆布と海藻のスープ",
+            "50杯分の大袋",
+            "選べる2種の味"
           ],
-          "hook": "昆布のスープ、50杯分で1,580円。",
-          "hook_type": "price",
-          "problem": "汁物を一から作るのは手間な日がある",
-          "target": "汁物を手軽に足したい人",
-          "use_case": "食事の汁物",
-          "ask_type": "usage"
+          "hook": "朝の一杯、昆布スープを候補に入れたよ。お湯を注ぐだけのストック、置いてる？",
+          "hook_type": "scene",
+          "name": "とろりんスープ昆布と海藻 50杯分",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "朝は温かい汁ものを足したいのに、手間はかけられない",
+          "target": "朝食にスープを足す人"
         }
       }
     },
@@ -583,9 +580,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:27:59",
+          "fetchedAt": "2026-12-05T15:27:37",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:59"
+          "checkedAt": "2026-12-05T15:27:37"
         }
       }
     },
@@ -614,9 +611,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:29:00",
+          "fetchedAt": "2026-12-05T15:28:34",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:29:00"
+          "checkedAt": "2026-12-05T15:28:34"
         },
         "listPrice": 1699,
         "priceBasis": "history",
@@ -894,9 +891,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:31:29",
+          "fetchedAt": "2026-12-05T15:30:58",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:31:29"
+          "checkedAt": "2026-12-05T15:30:58"
         }
       }
     },
@@ -1070,9 +1067,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:57",
+          "fetchedAt": "2026-12-05T15:26:38",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:57"
+          "checkedAt": "2026-12-05T15:26:38"
         }
       }
     },
@@ -1189,9 +1186,9 @@
           "rate": 20,
           "start": "2026-12-04 10:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-05T11:27:59",
+          "fetchedAt": "2026-12-05T15:27:37",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:59"
+          "checkedAt": "2026-12-05T15:27:37"
         }
       },
       "axis": "both",
@@ -1255,9 +1252,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:09",
+          "fetchedAt": "2026-12-05T15:32:35",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:09"
+          "checkedAt": "2026-12-05T15:32:35"
         }
       }
     },
@@ -1319,9 +1316,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:28:24",
+          "fetchedAt": "2026-12-05T15:28:00",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:28:24"
+          "checkedAt": "2026-12-05T15:28:00"
         }
       }
     },
@@ -1688,7 +1685,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l7.jeifoe7b.g00qb0l7.jeifp104/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fwin20oct27h03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015766%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "インテリアショップ roomy",
         "reviewAverage": 4.69,
-        "reviewCount": 23640,
+        "reviewCount": 23651,
         "itemCode": "roomy:10015766",
         "genreId": "565076",
         "startTime": "",
@@ -1710,9 +1707,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-05T11:27:54",
+          "fetchedAt": "2026-12-05T15:27:33",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:54"
+          "checkedAt": "2026-12-05T15:27:33"
         }
       },
       "axis": "point",
@@ -1760,9 +1757,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-05T11:27:54",
+          "fetchedAt": "2026-12-05T15:27:33",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:54"
+          "checkedAt": "2026-12-05T15:27:33"
         }
       },
       "axis": "point",
@@ -1780,7 +1777,7 @@
         "title": "レビュー4万件越え 豪華特典付き PS207X PS205X PS203X PS202X…",
         "rawTitle": "【P5倍！さらに10％OFFクーポン！12色糸と針ボビンセット付き！】 レビュー4万件越え！豪華特典付き！PS207X PS205X PS203X PS202X 楽天ランキング5冠 驚異の52万台!ブラザー コンピューターミシン ミシン 初心者 簡単 PS105102 ms201 【最大5年保証】【最短当日発送】",
         "price": 26950,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mishin-shop/cabinet/brother/main-img/ps200xmain_20261003.gif?_ex=600x600",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mishin-shop/cabinet/brother/main-img/imgrc0107901716.gif?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q57p7.jeifo93c.g00q57p7.jeifp069/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmishin-shop%2Fms201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmishin-shop%2Fi%2F10000156%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "ミシン買うならミシンジャパン",
         "reviewAverage": 4.56,
@@ -1806,9 +1803,9 @@
           "rate": 5,
           "start": "2026-12-03 15:00",
           "end": "2026-12-11 11:59",
-          "fetchedAt": "2026-12-05T11:28:06",
+          "fetchedAt": "2026-12-05T15:27:45",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:28:06"
+          "checkedAt": "2026-12-05T15:27:45"
         }
       },
       "axis": "point",
@@ -1847,7 +1844,7 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T00:00:00",
         "lastSeen": "2026-12-03",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
@@ -1856,7 +1853,21 @@
           "status": "ok",
           "checkedAt": "2026-12-03T16:24:52"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "シートマスク、毎日派と週末派どっち？",
+          "body": "シートマスク30枚入りの大容量タイプ",
+          "features": [
+            "シートマスク30枚",
+            "大容量タイプ"
+          ],
+          "hook": "シートマスクのストック候補だよ。大容量タイプ、家に置いてる？",
+          "hook_type": "scene",
+          "name": "シートマスク 30枚入り",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "シートマスクは1枚ずつ買うと割高になりがち",
+          "target": "シートマスクをストックする人"
+        }
       }
     },
     {
@@ -1897,9 +1908,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:30:34",
+          "fetchedAt": "2026-12-05T15:30:05",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:34"
+          "checkedAt": "2026-12-05T15:30:05"
         },
         "marketing": {
           "body": "天然アパタイト配合の粉タイプ。無添加で、55g入りです。",
@@ -2003,9 +2014,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:50",
+          "fetchedAt": "2026-12-05T15:26:31",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:50"
+          "checkedAt": "2026-12-05T15:26:31"
         },
         "listPrice": 2760,
         "priceBasis": "history",
@@ -2133,31 +2144,28 @@
         "postedAt": "2026-12-05",
         "bumpedAt": "2026-12-05T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:31:45",
+          "fetchedAt": "2026-12-05T15:31:13",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:31:45"
+          "checkedAt": "2026-12-05T15:31:13"
         },
         "marketing": {
-          "body": "USB-AからUSB-Cのケーブル。温度センサーとケーブルバンド付き、保証は2年です。",
+          "ask": "絡まないケーブル、使ってる人いる？",
+          "body": "MOTTERUのシリコンケーブルで、しなやかで絡まないタイプ。iPhone向けの充電ケーブル",
           "features": [
-            "シリコン素材",
-            "USB-A to USB-C",
-            "長さ1m",
-            "温度センサー",
-            "ケーブルバンド付き",
-            "2年保証"
+            "シリコン素材で絡まない",
+            "MOTTERUのケーブル"
           ],
-          "hook": "ケーブルが絡まるの、地味に毎日イライラする",
+          "hook": "ケーブルの絡まり、毎回ほどくの面倒だよね。シリコン素材のものを候補に入れたよ",
           "hook_type": "scene",
-          "name": "MOTTERUのシリコンケーブル",
-          "note": "シリコンでしなやか、絡みにくいやつ。バンド付き",
-          "problem": "ケーブルが絡まって扱いにくい",
-          "target": "充電ケーブルをよく持ち歩く人"
+          "name": "MOTTERU シリコンケーブル",
+          "note": "11日14時までの価格を確かめたところだった",
+          "problem": "ケーブルがカバンの中で絡まると、取り出すたびに手間",
+          "target": "持ち歩きケーブルを探す人"
         },
         "captionAuto": true
       }
@@ -2201,9 +2209,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:54",
+          "fetchedAt": "2026-12-05T15:26:35",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:54"
+          "checkedAt": "2026-12-05T15:26:35"
         },
         "marketing": {
           "ask": "スープのストック、どんな味を置いてる？",
@@ -2239,7 +2247,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rzxt7.jeifob5f.g00rzxt7.jeifp48b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fradianne%2Fcm00026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fradianne%2Fi%2F10000736%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "ラディアンヌ 楽天市場店",
         "reviewAverage": 4.17,
-        "reviewCount": 9706,
+        "reviewCount": 9709,
         "itemCode": "radianne:10000736",
         "genreId": "566018",
         "startTime": "2026-12-04 20:00",
@@ -2261,29 +2269,28 @@
         "postedAt": "2026-12-04",
         "bumpedAt": "2026-12-04T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:16",
+          "fetchedAt": "2026-12-05T15:32:42",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:16"
+          "checkedAt": "2026-12-05T15:32:42"
         },
         "marketing": {
-          "body": "カップ付きのキャミソール型インナー。リブ素材で、脇高の作りです。",
+          "ask": "ブラトップ、冬のインナーにも使ってる？",
+          "body": "カップ付きのブラトップキャミソールで、オールインワンタイプのインナー",
           "features": [
-            "カップ付き",
-            "リブ素材",
-            "キャミソール型",
-            "脇高設計"
+            "カップ付きブラトップ",
+            "キャミソールタイプ"
           ],
-          "hook": "重ね着なしで1枚で済むインナー、ずっと探してた",
+          "hook": "カップ付きインナーの買い足し候補だよ。1枚で済むインナー、枚数そろえてる？",
           "hook_type": "scene",
-          "name": "カップ付きブラトップ",
-          "note": "1枚で着られる、カップ付きのやつ",
-          "problem": "インナーの重ね着が面倒",
-          "target": "楽なインナーを探している人"
+          "name": "ブラトップ キャミソール（カップ付き）",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "インナーは消耗品なのに、買い足しの優先度が下がりがち",
+          "target": "カップ付きインナーを探す人"
         }
       }
     },
@@ -2558,9 +2565,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-05T11:27:58",
+          "fetchedAt": "2026-12-05T15:27:36",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:58"
+          "checkedAt": "2026-12-05T15:27:36"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -2604,9 +2611,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-05T11:27:59",
+          "fetchedAt": "2026-12-05T15:27:37",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:59"
+          "checkedAt": "2026-12-05T15:27:37"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -2755,9 +2762,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:34:44",
+          "fetchedAt": "2026-12-05T15:34:04",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:34:44"
+          "checkedAt": "2026-12-05T15:34:04"
         }
       }
     },
@@ -2799,9 +2806,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:42",
+          "fetchedAt": "2026-12-05T15:33:06",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:42"
+          "checkedAt": "2026-12-05T15:33:06"
         },
         "captionAuto": true,
         "marketing": {
@@ -2861,9 +2868,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:42",
+          "fetchedAt": "2026-12-05T15:33:06",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:42"
+          "checkedAt": "2026-12-05T15:33:06"
         },
         "captionAuto": true,
         "marketing": {
@@ -2923,9 +2930,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:07",
+          "fetchedAt": "2026-12-05T15:32:34",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:07"
+          "checkedAt": "2026-12-05T15:32:34"
         },
         "captionAuto": true,
         "marketing": {
@@ -3013,9 +3020,9 @@
           "rate": 10,
           "start": "2026-12-01 00:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:28:00",
+          "fetchedAt": "2026-12-05T15:27:39",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:28:00"
+          "checkedAt": "2026-12-05T15:27:39"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -3072,9 +3079,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:31:16",
+          "fetchedAt": "2026-12-05T15:30:45",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:31:16"
+          "checkedAt": "2026-12-05T15:30:45"
         },
         "captionAuto": true,
         "marketing": {
@@ -3128,16 +3135,30 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:31:53",
+          "fetchedAt": "2026-12-05T15:31:20",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:31:53"
+          "checkedAt": "2026-12-05T15:31:20"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "ワイヤレスイヤホン、買い替えの決め手って何が多い？",
+          "body": "Bluetoothワイヤレスイヤホンで、カナル型・マイク付き。LED残量表示と自動接続のタイプ",
+          "features": [
+            "カナル型・マイク付き",
+            "LED残量表示"
+          ],
+          "hook": "ワイヤレスイヤホンの買い替え候補だよ。残量表示があると安心だよね",
+          "hook_type": "scene",
+          "name": "ワイヤレスイヤホン Bluetooth LL03",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "イヤホンの電池切れは、外出先で気づくと困る",
+          "target": "ワイヤレスイヤホンを探す人"
+        }
       }
     },
     {
@@ -3178,9 +3199,9 @@
           "rate": 1,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:31:53",
+          "fetchedAt": "2026-12-05T15:31:20",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:31:53"
+          "checkedAt": "2026-12-05T15:31:20"
         },
         "captionAuto": true,
         "marketing": {
@@ -3237,9 +3258,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:03",
+          "fetchedAt": "2026-12-05T15:32:29",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:03"
+          "checkedAt": "2026-12-05T15:32:29"
         },
         "captionAuto": true,
         "marketing": {
@@ -3292,16 +3313,30 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:29:32",
+          "fetchedAt": "2026-12-05T15:29:05",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:29:32"
+          "checkedAt": "2026-12-05T15:29:05"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "子どもの寝冷え対策、何かしてる？",
+          "body": "4重ガーゼのスリーパーで、秋冬用の袖なしベストタイプ。綿100%",
+          "features": [
+            "4重ガーゼ・綿100%",
+            "秋冬用スリーパー"
+          ],
+          "hook": "冬の寝冷え対策、ガーゼスリーパーを候補に入れたよ。使ってる家庭ある？",
+          "hook_type": "scene",
+          "name": "4重ガーゼ スリーパー 秋冬用",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "冬は子どもが布団を蹴ってしまうのが心配",
+          "target": "幼児の寝冷え対策を探す人"
+        }
       }
     },
     {
@@ -3329,9 +3364,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:50",
+          "fetchedAt": "2026-12-05T15:26:31",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:50"
+          "checkedAt": "2026-12-05T15:26:31"
         },
         "listPrice": 2980,
         "priceBasis": "history",
@@ -3461,9 +3496,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:29:32",
+          "fetchedAt": "2026-12-05T15:29:05",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:29:32"
+          "checkedAt": "2026-12-05T15:29:05"
         }
       }
     },
@@ -3624,9 +3659,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:40",
+          "fetchedAt": "2026-12-05T15:26:21",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:40"
+          "checkedAt": "2026-12-05T15:26:21"
         },
         "captionAuto": true,
         "marketing": {
@@ -3672,9 +3707,9 @@
           "rate": 12,
           "start": "2026-12-02 16:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:26:37",
+          "fetchedAt": "2026-12-05T15:26:18",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:37"
+          "checkedAt": "2026-12-05T15:26:18"
         },
         "listPrice": 3450,
         "priceBasis": "history",
@@ -3732,9 +3767,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:19",
+          "fetchedAt": "2026-12-05T15:32:45",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:19"
+          "checkedAt": "2026-12-05T15:32:45"
         },
         "captionAuto": true,
         "marketing": {
@@ -3787,7 +3822,7 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 2,
           "start": "2026-12-05 00:00",
@@ -3796,7 +3831,21 @@
           "status": "ok",
           "checkedAt": "2026-12-05T04:26:51"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "コーヒーのお試しセット、買ったことある？",
+          "body": "スペシャルティブレンドのお試しセットで、200g×2袋。選べるタイプの豆",
+          "features": [
+            "スペシャルティブレンド",
+            "200g×2袋のお試し"
+          ],
+          "hook": "新しい豆を試す用に、お試しセットを候補へ。豆の冒険って、みんなどうしてる？",
+          "hook_type": "scene",
+          "name": "スペシャルティブレンド お試しセット",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "コーヒー豆は量が多いと、好みに合わなかった時に困る",
+          "target": "新しいコーヒー豆を試したい人"
+        }
       }
     },
     {
@@ -3837,9 +3886,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:31:32",
+          "fetchedAt": "2026-12-05T15:31:00",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:31:32"
+          "checkedAt": "2026-12-05T15:31:00"
         },
         "captionAuto": true
       }
@@ -3922,16 +3971,30 @@
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:24",
+          "fetchedAt": "2026-12-05T15:32:49",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:24"
+          "checkedAt": "2026-12-05T15:32:49"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "7分袖のTシャツ、室内用に着る派いる？",
+          "body": "メンズの長袖・7分袖Tシャツで、切り替えデザインの綿混タイプ",
+          "features": [
+            "7分袖・切り替え",
+            "綿混素材"
+          ],
+          "hook": "メンズの7分袖T、候補に入れたよ。長袖と半袖の間って、地味に使うよね",
+          "hook_type": "scene",
+          "name": "長袖・7分袖Tシャツ（メンズ）",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "季節の変わり目は、袖の丈が中途半端な服が足りない",
+          "target": "メンズのカジュアルTを探す人"
+        }
       }
     },
     {
@@ -3974,7 +4037,7 @@
           "end": "2026-12-11 01:59",
           "fetchedAt": "2026-12-04T23:30:19",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:31"
+          "checkedAt": "2026-12-05T15:30:03"
         },
         "captionAuto": true
       }
@@ -4017,9 +4080,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:29:28",
+          "fetchedAt": "2026-12-05T15:29:01",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:29:28"
+          "checkedAt": "2026-12-05T15:29:01"
         },
         "captionAuto": true,
         "marketing": {
@@ -4076,9 +4139,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:28:54",
+          "fetchedAt": "2026-12-05T15:28:29",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:28:54"
+          "checkedAt": "2026-12-05T15:28:29"
         },
         "captionAuto": true,
         "marketing": {
@@ -4136,9 +4199,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:32:33",
+          "fetchedAt": "2026-12-05T15:32:00",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:32:33"
+          "checkedAt": "2026-12-05T15:32:00"
         },
         "captionAuto": true,
         "marketing": {
@@ -4195,9 +4258,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:30:31",
+          "fetchedAt": "2026-12-05T15:30:03",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:31"
+          "checkedAt": "2026-12-05T15:30:03"
         },
         "captionAuto": true,
         "marketing": {
@@ -4232,7 +4295,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q2mf7.jeifo329.g00q2mf7.jeifp0ae/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flowtex%2F3691%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flowtex%2Fi%2F10253435%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "KICKS LAB. 楽天市場店",
         "reviewAverage": 4.59,
-        "reviewCount": 1871,
+        "reviewCount": 1872,
         "itemCode": "lowtex:10253435",
         "genreId": "216175",
         "startTime": "2026-12-03 20:00",
@@ -4254,9 +4317,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:32",
+          "fetchedAt": "2026-12-05T15:32:56",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:32"
+          "checkedAt": "2026-12-05T15:32:56"
         },
         "captionAuto": true,
         "marketing": {
@@ -4300,9 +4363,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:32:21",
+          "fetchedAt": "2026-12-05T15:31:48",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:32:21"
+          "checkedAt": "2026-12-05T15:31:48"
         },
         "listPrice": 2180,
         "priceBasis": "history",
@@ -4373,9 +4436,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:09",
+          "fetchedAt": "2026-12-05T15:32:35",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:09"
+          "checkedAt": "2026-12-05T15:32:35"
         },
         "captionAuto": true
       }
@@ -4413,16 +4476,30 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:32:07",
+          "fetchedAt": "2026-12-05T15:31:34",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:32:07"
+          "checkedAt": "2026-12-05T15:31:34"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "モバイルバッテリー、小さい派と大容量派どっち？",
+          "body": "LOOFのモバイルバッテリーで、軽量・小型の大容量タイプ",
+          "features": [
+            "軽量・小型",
+            "大容量タイプ"
+          ],
+          "hook": "小さいモバイルバッテリー、候補に入れたよ。毎日持ち歩くなら軽さだよね",
+          "hook_type": "scene",
+          "name": "LOOF モバイルバッテリー（軽量・小型）",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "モバイルバッテリーは重いと持ち歩かなくなる",
+          "target": "軽いモバイルバッテリーを探す人"
+        }
       }
     },
     {
@@ -4450,9 +4527,9 @@
           "rate": 5,
           "start": "2026-12-03 20:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-05T11:27:59",
+          "fetchedAt": "2026-12-05T15:27:37",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:59"
+          "checkedAt": "2026-12-05T15:27:37"
         },
         "listPrice": 4980,
         "priceBasis": "history",
@@ -4488,7 +4565,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rr097.jeifo77b.g00rr097.jeifpb26/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa855%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10000963%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "アンカー・ダイレクト楽天市場店",
         "reviewAverage": 4.72,
-        "reviewCount": 2984,
+        "reviewCount": 2985,
         "itemCode": "anker:10000963",
         "genreId": "564278",
         "startTime": "2026-12-03 00:00",
@@ -4510,9 +4587,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:31:41",
+          "fetchedAt": "2026-12-05T15:31:09",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:31:41"
+          "checkedAt": "2026-12-05T15:31:09"
         },
         "captionAuto": true,
         "marketing": {
@@ -4564,16 +4641,30 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:30:45",
+          "fetchedAt": "2026-12-05T15:30:15",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:45"
+          "checkedAt": "2026-12-05T15:30:15"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "目元ケア、何か続けてるものある？",
+          "body": "目元用のアイクリーム（目元美容液）20g",
+          "features": [
+            "アイクリーム20g",
+            "目元美容液"
+          ],
+          "hook": "目元ケアの候補、アイクリームを入れたよ。夜のケアに足してる人いる？",
+          "hook_type": "scene",
+          "name": "アイクリーム 目元美容液 20g",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "目元のケアは後回しになりがち",
+          "target": "目元ケアを探す人"
+        }
       }
     },
     {
@@ -4601,9 +4692,9 @@
           "rate": 7,
           "start": "2026-12-03 20:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-05T11:27:33",
+          "fetchedAt": "2026-12-05T15:27:13",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:33"
+          "checkedAt": "2026-12-05T15:27:13"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -4639,7 +4730,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pwf87.jeifo8fa.g00pwf87.jeifp332/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyunan%2F20grain%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyunan%2Fi%2F10000248%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "タマチャンショップ",
         "reviewAverage": 4.5,
-        "reviewCount": 83185,
+        "reviewCount": 83189,
         "itemCode": "kyunan:10000248",
         "genreId": "564077",
         "startTime": "2026-12-04 20:00",
@@ -4661,9 +4752,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:29",
+          "fetchedAt": "2026-12-05T15:26:09",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:29"
+          "checkedAt": "2026-12-05T15:26:09"
         },
         "captionAuto": true
       }
@@ -4684,7 +4775,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rr097.jeifo77b.g00rr097.jeifpb26/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1257%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10001908%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "アンカー・ダイレクト楽天市場店",
         "reviewAverage": 4.53,
-        "reviewCount": 2353,
+        "reviewCount": 2355,
         "itemCode": "anker:10001908",
         "genreId": "564277",
         "startTime": "2026-12-03 00:00",
@@ -4706,9 +4797,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:31:26",
+          "fetchedAt": "2026-12-05T15:30:55",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:31:26"
+          "checkedAt": "2026-12-05T15:30:55"
         },
         "captionAuto": true,
         "marketing": {
@@ -4788,7 +4879,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0fb7.jeifo0fc.g00u0fb7.jeifp8d9/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F70427%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fugreen-gear%2Fi%2F10000209%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "UGREEN公式楽天市場店",
         "reviewAverage": 4.71,
-        "reviewCount": 1071,
+        "reviewCount": 1072,
         "itemCode": "ugreen-gear:10000209",
         "genreId": "564278",
         "startTime": "2026-12-03 20:00",
@@ -4797,9 +4888,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:32:21",
+          "fetchedAt": "2026-12-05T15:31:48",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:32:21"
+          "checkedAt": "2026-12-05T15:31:48"
         },
         "listPrice": 1390,
         "priceBasis": "history",
@@ -4813,8 +4904,22 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T07:27:27",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "ask": "Type-Cケーブル、何本持ち歩いてる？",
+          "body": "UGREENのUSB Type-Cケーブルで、PD対応100Wの急速充電タイプ",
+          "features": [
+            "UGREEN Type-Cケーブル",
+            "PD対応100W"
+          ],
+          "hook": "充電ケーブルの予備、候補に入れたよ。カバンと家で分けてる派、いる？",
+          "hook_type": "scene",
+          "name": "UGREEN USB Type-Cケーブル 100W",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "ケーブルは使う場所ごとに置いておかないと、地味に困る",
+          "target": "Type-Cケーブルの予備を探す人"
+        }
       }
     },
     {
@@ -4854,7 +4959,7 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T00:00:00",
         "lastSeen": "2026-12-04",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
@@ -4864,23 +4969,18 @@
           "checkedAt": "2026-12-04T07:27:14"
         },
         "marketing": {
-          "hook_type": "discovery",
-          "target": "秋冬のニットを探す人",
-          "problem": "ネックの形が合わない",
-          "use_case": "オフィス・普段",
+          "ask": "ニットの首元、どの形が一番着る？",
+          "body": "ネックの形を選べるプレミアムカシミヤタッチニット",
           "features": [
-            "カシミヤタッチ",
-            "ネックを選べる",
-            "長袖",
-            "送料無料"
+            "選べるネック",
+            "カシミヤタッチニット"
           ],
-          "benefits": [
-            "首まわりを選べる"
-          ],
-          "hook": "首まわりの形を選べるニットです。",
-          "body": "カシミヤタッチの長袖で、Vネックなどから選べます。\nオフィスにも着られるきれいめの形です。",
-          "cta": "none",
-          "ask": "ニットは、Vネックと丸首のどちらが多いですか？"
+          "hook": "冬ニットの買い足し候補だよ。首元の形、選べるタイプにしたことある？",
+          "hook_type": "scene",
+          "name": "カシミヤタッチニット（選べるネック）",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "冬のニットは形が合わないと出番が減る",
+          "target": "冬のニットを探す人"
         }
       }
     },
@@ -4988,9 +5088,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:30:31",
+          "fetchedAt": "2026-12-05T15:30:03",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:31"
+          "checkedAt": "2026-12-05T15:30:03"
         },
         "captionAuto": true
       }
@@ -5004,8 +5104,8 @@
       "snapshot": {
         "id": "rc3d345db5",
         "category": "beauty",
-        "title": "＋最大5万ポイントまで 12/5(土) 00:00～23:59／*対象条件あり【TIRTIR公式】マスク…",
-        "rawTitle": "＼日替わり特価／ ＋最大5万ポイントまで！ 12/5(土) 00:00～23:59／*対象条件あり【TIRTIR公式】マスクフィットクッションシリーズ（ティンティッド/レッド/ルビーメッシュ/クリスタルメッシュ/AI)本品18g,15g クッションファンデ クッションファンデ",
+        "title": "*対象条件あり【TIRTIR公式】マスクフィットクッションシリーズ（ティンティッド/レッド/ルビーメッシ…",
+        "rawTitle": "＼今日まで！最大50％OFFクーポン＋最大5万ポイント！ 12/05(土) 23:59／*対象条件あり【TIRTIR公式】マスクフィットクッションシリーズ（ティンティッド/レッド/ルビーメッシュ/クリスタルメッシュ/AI)本品18g,15g クッションファンデ クッションファンデ",
         "price": 2080,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tirtir/cabinet/13895328/14300872/dkaksdk.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzfx7.jeifo15d.g00tzfx7.jeifpc73/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftirtir%2F444-468_ad%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftirtir%2Fi%2F10000184%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
@@ -5033,9 +5133,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:30:27",
+          "fetchedAt": "2026-12-05T15:30:15",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:27"
+          "checkedAt": "2026-12-05T15:30:15"
         },
         "captionAuto": true
       }
@@ -5118,16 +5218,30 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:32:21",
+          "fetchedAt": "2026-12-05T15:31:48",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:32:21"
+          "checkedAt": "2026-12-05T15:31:48"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "iPhoneのケーブル、純正以外だと何を使ってる？",
+          "body": "QISIのiPhone充電ケーブルで、MFI認証品。シリコン素材で断線に強いタイプ",
+          "features": [
+            "MFI認証品",
+            "シリコン素材"
+          ],
+          "hook": "iPhoneケーブルの買い替え候補だよ。断線で買い替える回数、減らしたいよね",
+          "hook_type": "scene",
+          "name": "QISI iPhone充電ケーブル（MFI認証）",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "iPhoneのケーブルは断線して買い替える繰り返しになりがち",
+          "target": "iPhoneの充電ケーブルを探す人"
+        }
       }
     },
     {
@@ -5155,9 +5269,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:43",
+          "fetchedAt": "2026-12-05T15:26:24",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:43"
+          "checkedAt": "2026-12-05T15:26:24"
         },
         "listPrice": 8209,
         "priceBasis": "history",
@@ -5201,9 +5315,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:26:37",
+          "fetchedAt": "2026-12-05T15:26:18",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:37"
+          "checkedAt": "2026-12-05T15:26:18"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5248,9 +5362,9 @@
           "rate": 6,
           "start": "2026-12-04 22:00",
           "end": "2026-12-07 09:59",
-          "fetchedAt": "2026-12-05T11:26:45",
+          "fetchedAt": "2026-12-05T15:26:25",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:45"
+          "checkedAt": "2026-12-05T15:26:25"
         },
         "listPrice": 8537,
         "priceBasis": "history",
@@ -5307,9 +5421,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:30:31",
+          "fetchedAt": "2026-12-05T15:30:03",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:31"
+          "checkedAt": "2026-12-05T15:30:03"
         },
         "captionAuto": true,
         "marketing": {
@@ -5353,9 +5467,9 @@
           "rate": 10,
           "start": "2026-12-04 16:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-05T11:34:12",
+          "fetchedAt": "2026-12-05T15:33:34",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:34:12"
+          "checkedAt": "2026-12-05T15:33:34"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5391,7 +5505,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sms57.jeifo12a.g00sms57.jeifp2eb/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3670-21%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009046%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "FANCL公式ショップ 楽天市場店",
         "reviewAverage": 4.8,
-        "reviewCount": 15161,
+        "reviewCount": 15164,
         "itemCode": "fancl-shop:10009046",
         "genreId": "405061",
         "startTime": "",
@@ -5400,9 +5514,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:30:26",
+          "fetchedAt": "2026-12-05T15:29:57",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:26"
+          "checkedAt": "2026-12-05T15:29:57"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5447,9 +5561,9 @@
           "rate": 10,
           "start": "2026-12-04 16:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-05T11:34:12",
+          "fetchedAt": "2026-12-05T15:33:34",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:34:12"
+          "checkedAt": "2026-12-05T15:33:34"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5494,9 +5608,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:30:33",
+          "fetchedAt": "2026-12-05T15:30:04",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:33"
+          "checkedAt": "2026-12-05T15:30:04"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5588,9 +5702,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:45",
+          "fetchedAt": "2026-12-05T15:26:25",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:45"
+          "checkedAt": "2026-12-05T15:26:25"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5634,9 +5748,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:30:27",
+          "fetchedAt": "2026-12-05T15:29:58",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:27"
+          "checkedAt": "2026-12-05T15:29:58"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5681,9 +5795,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:45",
+          "fetchedAt": "2026-12-05T15:26:25",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:45"
+          "checkedAt": "2026-12-05T15:26:25"
         },
         "listPrice": 9075,
         "priceBasis": "history",
@@ -5718,7 +5832,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t3zt7.jeifoc6e.g00t3zt7.jeifpd90/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F311139%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10151238%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "アイリスオーヤマ公式 楽天市場店",
         "reviewAverage": 4.5,
-        "reviewCount": 2160,
+        "reviewCount": 2162,
         "itemCode": "irisplaza-r:10151238",
         "genreId": "201351",
         "startTime": "2026-12-04 20:00",
@@ -5735,16 +5849,31 @@
         "postedAt": "2026-12-04",
         "bumpedAt": "2026-12-04T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "2026-12-04 15:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-05T11:27:01",
+          "fetchedAt": "2026-12-05T15:26:42",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:01"
+          "checkedAt": "2026-12-05T15:26:42"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "水のストック、ラベルレス派いる？",
+          "body": "富士山の天然水2リットル×9本で、ラベルレスボトル。送料無料のケース販売タイプ",
+          "features": [
+            "天然水2L×9本",
+            "ラベルレス",
+            "送料無料"
+          ],
+          "hook": "水のストック、買い足し候補だよ。ラベルレスって、捨てる時に地味に助かるよね",
+          "hook_type": "scene",
+          "name": "天然水 2リットル×9本（ラベルレス）",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "水のストックは重くて、買いに行くのが一番の負担",
+          "target": "水をケースで備蓄する人"
+        }
       }
     },
     {
@@ -5772,9 +5901,9 @@
           "rate": 6,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:43",
+          "fetchedAt": "2026-12-05T15:26:24",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:43"
+          "checkedAt": "2026-12-05T15:26:24"
         },
         "listPrice": 8168,
         "priceBasis": "history",
@@ -5818,9 +5947,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:43",
+          "fetchedAt": "2026-12-05T15:26:24",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:43"
+          "checkedAt": "2026-12-05T15:26:24"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5864,9 +5993,9 @@
           "rate": 6,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:43",
+          "fetchedAt": "2026-12-05T15:26:24",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:43"
+          "checkedAt": "2026-12-05T15:26:24"
         },
         "listPrice": 8538,
         "priceBasis": "history",
@@ -5923,9 +6052,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:28:12",
+          "fetchedAt": "2026-12-05T15:27:50",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:28:12"
+          "checkedAt": "2026-12-05T15:27:50"
         },
         "captionAuto": true,
         "marketing": {
@@ -5969,9 +6098,9 @@
           "rate": 10,
           "start": "2026-12-04 10:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-05T11:28:13",
+          "fetchedAt": "2026-12-05T15:27:51",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:28:13"
+          "checkedAt": "2026-12-05T15:27:51"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6016,9 +6145,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-07 13:59",
-          "fetchedAt": "2026-12-05T11:27:33",
+          "fetchedAt": "2026-12-05T15:27:13",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:33"
+          "checkedAt": "2026-12-05T15:27:13"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6054,7 +6183,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryx7.jeifo2ab.g00rryx7.jeifpb8b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F01167c2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2Fi%2F10003368%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "リカーBOSS 楽天市場店",
         "reviewAverage": 4.82,
-        "reviewCount": 2296,
+        "reviewCount": 2297,
         "itemCode": "liquor-boss:10003368",
         "genreId": "110626",
         "startTime": "",
@@ -6063,9 +6192,9 @@
           "rate": 5,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:43",
+          "fetchedAt": "2026-12-05T15:26:24",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:43"
+          "checkedAt": "2026-12-05T15:26:24"
         },
         "listPrice": 7998,
         "priceBasis": "history",
@@ -6100,7 +6229,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00prxo7.jeifo0c9.g00prxo7.jeifp041/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcopa%2Fn04008012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcopa%2Fi%2F10000728%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "実演販売のコパ・コーポレーション",
         "reviewAverage": 4.17,
-        "reviewCount": 3271,
+        "reviewCount": 3272,
         "itemCode": "copa:10000728",
         "genreId": "401583",
         "startTime": "",
@@ -6109,9 +6238,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-10 23:59",
-          "fetchedAt": "2026-12-05T11:27:36",
+          "fetchedAt": "2026-12-05T15:27:16",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:27:36"
+          "checkedAt": "2026-12-05T15:27:16"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6147,7 +6276,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryx7.jeifo2ab.g00rryx7.jeifpb8b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F09094c2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2Fi%2F10003369%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "リカーBOSS 楽天市場店",
         "reviewAverage": 4.84,
-        "reviewCount": 2722,
+        "reviewCount": 2723,
         "itemCode": "liquor-boss:10003369",
         "genreId": "110626",
         "startTime": "",
@@ -6156,9 +6285,9 @@
           "rate": 6,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:43",
+          "fetchedAt": "2026-12-05T15:26:24",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:43"
+          "checkedAt": "2026-12-05T15:26:24"
         },
         "listPrice": 7998,
         "priceBasis": "history",
@@ -6202,9 +6331,9 @@
           "rate": 20,
           "start": "2026-12-04 10:00",
           "end": "2026-12-07 06:59",
-          "fetchedAt": "2026-12-05T11:30:36",
+          "fetchedAt": "2026-12-05T15:30:07",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:36"
+          "checkedAt": "2026-12-05T15:30:07"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6249,9 +6378,9 @@
           "rate": 6,
           "start": "2026-12-04 20:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:45",
+          "fetchedAt": "2026-12-05T15:26:25",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:45"
+          "checkedAt": "2026-12-05T15:26:25"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6295,9 +6424,9 @@
           "rate": 10,
           "start": "2026-12-04 20:00",
           "end": "2026-12-11 01:59",
-          "fetchedAt": "2026-12-05T11:26:45",
+          "fetchedAt": "2026-12-05T15:26:25",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:45"
+          "checkedAt": "2026-12-05T15:26:25"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6342,9 +6471,9 @@
           "rate": 10,
           "start": "2026-12-04 10:00",
           "end": "2026-12-11 09:59",
-          "fetchedAt": "2026-12-05T11:28:00",
+          "fetchedAt": "2026-12-05T15:27:39",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:28:00"
+          "checkedAt": "2026-12-05T15:27:39"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6402,9 +6531,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:28:02",
+          "fetchedAt": "2026-12-05T15:27:40",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:28:02"
+          "checkedAt": "2026-12-05T15:27:40"
         },
         "captionAuto": true
       }
@@ -6434,9 +6563,9 @@
           "rate": 10,
           "start": "2026-12-05 00:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:30",
+          "fetchedAt": "2026-12-05T15:26:11",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:30"
+          "checkedAt": "2026-12-05T15:26:11"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6481,9 +6610,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:30:09",
+          "fetchedAt": "2026-12-05T15:29:41",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:30:09"
+          "checkedAt": "2026-12-05T15:29:41"
         },
         "listPrice": 3280,
         "priceBasis": "history",
@@ -6497,21 +6626,20 @@
         "postedAt": "2026-12-04",
         "bumpedAt": "2026-12-04T11:24:59",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "marketing": {
-          "hook_type": "scene",
-          "target": "小型犬・猫と外出する人",
-          "problem": "ペットを連れて出かけるとき、キャリーの出し入れが大変。",
-          "hook": "ペットのキャリー、上から出し入れできると楽です。",
-          "body": "上開きで、持ち手とショルダーの2way使いができるペットキャリー。メッシュで軽量、収納スペース付き。小型犬・猫向け。レビューは1,063件、星4.45。",
+          "ask": "ペットキャリー、どんな形を使ってる？",
+          "body": "小型犬・猫用のペットキャリーバッグ",
           "features": [
-            "上開きで出し入れしやすい",
-            "持ち手・ショルダーの2way",
-            "軽量・収納スペース付き",
-            "レビュー1,063件・星4.45"
+            "小型犬・猫用",
+            "キャリーバッグ"
           ],
-          "cta": "save",
-          "cta_text": null
+          "hook": "ペットのキャリーバッグ、買い替え候補だよ。通院用のバッグ、みんなどんなの？",
+          "hook_type": "scene",
+          "name": "ペットキャリーバッグ（小型犬・猫用）",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "ペットの通院や移動には、入るキャリーが要る",
+          "target": "小型犬・猫のいる家庭"
         }
       }
     },
@@ -6540,9 +6668,9 @@
           "rate": 5,
           "start": "2026-12-05 00:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:43",
+          "fetchedAt": "2026-12-05T15:26:24",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:43"
+          "checkedAt": "2026-12-05T15:26:24"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6587,9 +6715,9 @@
           "rate": 5,
           "start": "2026-12-05 00:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:45",
+          "fetchedAt": "2026-12-05T15:26:25",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:45"
+          "checkedAt": "2026-12-05T15:26:25"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6625,7 +6753,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r77t7.jeifo486.g00r77t7.jeifpcad/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F100005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkouragumi%2Fi%2F10000367%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "越前かに職人甲羅組(DENSHOKU)",
         "reviewAverage": 4.36,
-        "reviewCount": 22091,
+        "reviewCount": 22092,
         "itemCode": "kouragumi:10000367",
         "genreId": "110411",
         "startTime": "",
@@ -6634,9 +6762,9 @@
           "rate": 7,
           "start": "2026-12-05 02:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:34:23",
+          "fetchedAt": "2026-12-05T15:33:45",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:34:23"
+          "checkedAt": "2026-12-05T15:33:45"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -6664,8 +6792,8 @@
       "snapshot": {
         "id": "rc57460c61",
         "category": "fashion",
-        "title": "【日本製で安心 特許取得済み】外反母趾サポーター 矯正予防 グッズ 対策 173外反母趾楽歩…",
-        "rawTitle": "【P5倍×最大20%クーポン有?】【日本製で安心!!特許取得済み】外反母趾サポーター 矯正予防 グッズ 対策 173外反母趾楽歩 正規品2個セット パンプス 足の痛み やわらかい エラストマー 伸びる 改善 対策 予防 保護 内反小趾 外反母趾対策グッズ",
+        "title": "【日本製で安心 特許取得済み】外反母趾サポーター 1000円ポッキリ 矯正予防 グッズ 対策…",
+        "rawTitle": "【日本製で安心!!特許取得済み】外反母趾サポーター 1000円ポッキリ 矯正予防 グッズ 対策 173外反母趾楽歩 正規品2個セット パンプス 足の痛み やわらかい エラストマー 伸びる 改善 対策 予防 保護 内反小趾 外反母趾対策グッズ",
         "price": 1000,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/actika/cabinet/00447926/rakuhpseries/10000022_main.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pjg37.jeifocbd.g00pjg37.jeifp1bf/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factika%2F10000022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Factika%2Fi%2F10000022%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
@@ -6680,9 +6808,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:33:11",
+          "fetchedAt": "2026-12-05T15:32:36",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:33:11"
+          "checkedAt": "2026-12-05T15:32:36"
         },
         "listPrice": 1500,
         "priceBasis": "history",
@@ -6733,17 +6861,82 @@
         "postedAt": "2026-12-05",
         "bumpedAt": "2026-12-05T00:00:00",
         "lastSeen": "2026-12-05",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-05T11:26:39",
+          "fetchedAt": "2026-12-05T15:26:19",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:39"
+          "checkedAt": "2026-12-05T15:26:19"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "ask": "ルイボスティー、粉末派とティーバッグ派どっちが多いんだろう",
+          "body": "粉末タイプのルイボスティーで、50包入り。ノンカフェインで、溶かして作るインスタントタイプ",
+          "features": [
+            "ルイボスティー粉末50包",
+            "ノンカフェイン",
+            "送料無料"
+          ],
+          "hook": "夜に飲めるお茶のストック、候補に入れたよ。カフェインなしのお茶、家に置いてる？",
+          "hook_type": "scene",
+          "name": "ルイボスティー粉末 50包",
+          "note": "スーパーSALE中に価格を確かめたところだった",
+          "problem": "夜はカフェインを避けたいのに、飲めるお茶の選択肢が少ない",
+          "target": "ノンカフェインのお茶を探す人"
+        }
       }
+    },
+    {
+      "id": "rea796a744",
+      "listed_on": "2026-12-05",
+      "theme": null,
+      "last_seen": "2026-12-05",
+      "snapshot_updated": "2026-12-05",
+      "snapshot": {
+        "id": "rea796a744",
+        "category": "baby-toy",
+        "title": "mushie ムシエ おもちゃ スタッキングカップ Stacking cups toy 赤ちゃん…",
+        "rawTitle": "【ポイント5倍】mushie ムシエ おもちゃ スタッキングカップ Stacking cups toy 赤ちゃん 6ヶ月 0歳 1歳 2歳 3歳 知育玩具 キッズ ベビー 積み木 つみき 玩具 出産祝い ギフト 誕生日 プレゼント 男の子 女の子",
+        "price": 3280,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/4cal/cabinet/ranking/mushie-cup-001_m1n.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qikn7.jeifoca6.g00qikn7.jeifpebb/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F4cal%2Fmushie-cup-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F4cal%2Fi%2F10011794%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "BeautyHolister",
+        "reviewAverage": 4.7,
+        "reviewCount": 531,
+        "itemCode": "4cal:10011794",
+        "genreId": "205272",
+        "listPrice": null,
+        "priceBasis": null,
+        "caption": "重ねて遊ぶスタッキングカップ。3,280円で送料込み。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [
+          "3,280円で送料込み",
+          "6か月ごろから使える",
+          "レビュー525件・★4.70"
+        ],
+        "description": "重ねる、並べる、崩すという遊びができるカップのセットです。積み木より軽く、当たっても痛くありません。\n6か月ごろから3歳ごろまで、遊び方を変えながら使えます。北欧のブランド mushie の製品です。",
+        "unitNote": null,
+        "postedAt": "2026-08-20",
+        "lastSeen": "2026-12-05",
+        "startTime": "",
+        "endTime": "",
+        "bumpedAt": "2026-08-20T00:00:00",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2026-12-05 15:00",
+          "end": "2026-12-07 09:59",
+          "fetchedAt": "2026-12-05T15:28:13",
+          "status": "ok",
+          "checkedAt": "2026-12-05T15:28:13"
+        }
+      },
+      "axis": "point",
+      "point_end": "2026-12-07T09:59:00+09:00"
     },
     {
       "id": "rfd7b158d3",
@@ -6761,7 +6954,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r77t7.jeifo486.g00r77t7.jeifpcad/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F201175%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkouragumi%2Fi%2F10001520%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "越前かに職人甲羅組(DENSHOKU)",
         "reviewAverage": 4.5,
-        "reviewCount": 20913,
+        "reviewCount": 20922,
         "itemCode": "kouragumi:10001520",
         "genreId": "304578",
         "startTime": "",
@@ -6783,9 +6976,9 @@
           "rate": 7,
           "start": "2026-12-05 02:00",
           "end": "2026-12-05 23:59",
-          "fetchedAt": "2026-12-05T11:26:29",
+          "fetchedAt": "2026-12-05T15:26:09",
           "status": "ok",
-          "checkedAt": "2026-12-05T11:26:29"
+          "checkedAt": "2026-12-05T15:26:09"
         },
         "captionAuto": true
       },
@@ -6794,12 +6987,14 @@
     }
   ],
   "automation": {
-    "applied_at": "2026-12-05T11:34:50+09:00",
-    "products_count": 1231,
-    "history_entries": 389541,
+    "applied_at": "2026-12-05T15:34:11+09:00",
+    "products_count": 1229,
+    "history_entries": 389556,
     "added": [],
     "expired": [],
-    "point_added": [],
+    "point_added": [
+      "rea796a744"
+    ],
     "point_expired": [],
     "forced": false
   }
