@@ -1085,18 +1085,10 @@
     "product:r03b46f609",
     "product:r7a14fac7a",
     "page:kaimawari:2026-12-04",
-    "product:rc73f70ca2"
+    "product:rc73f70ca2",
+    "product:r08376730b"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-10-27 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:7",
       "id": null,
@@ -6019,12 +6011,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r08376730b",
+      "id": "17872790403663210",
+      "at": "2026-12-05 19:00",
+      "kind": "product",
+      "slot": 19,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-05",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rc73f70ca2"
+    "form_key": "product:r08376730b"
   }
 }
