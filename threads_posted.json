@@ -1097,18 +1097,10 @@
     "product:radb935a31",
     "schedule:2026-W48-0",
     "product:r532257289",
-    "product:r2f4220434"
+    "product:r2f4220434",
+    "product:rad889e06c"
   ],
   "log": [
-    {
-      "key": "skip:23",
-      "id": null,
-      "at": "2026-10-27 23:20",
-      "kind": "skip",
-      "slot": 23,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:0",
       "id": null,
@@ -6127,12 +6119,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:rad889e06c",
+      "id": "18120511382151847",
+      "at": "2026-12-06 20:00",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "kaden",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-06",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r2f4220434"
+    "form_key": "product:rad889e06c"
   }
 }
