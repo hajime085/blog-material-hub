@@ -1113,18 +1113,10 @@
     "product:rd22465b49",
     "product:r845a962d3",
     "product:r83d99a75f",
-    "product:r71c7ccfbe"
+    "product:r71c7ccfbe",
+    "product:r0405fd331"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-10-29 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:7",
       "id": null,
@@ -6266,6 +6258,23 @@
       "hook_type": "scene",
       "ask_type": null,
       "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": true
+    },
+    {
+      "key": "product:r0405fd331",
+      "id": "18362429983169062",
+      "at": "2026-12-07 21:01",
+      "kind": "product",
+      "slot": 21,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "pc",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
