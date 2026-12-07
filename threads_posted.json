@@ -1108,18 +1108,10 @@
     "product:r82a178f42",
     "schedule:2026-W49-1",
     "flash:halfprice-1207",
-    "feature:osechi:2026-12-10"
+    "feature:osechi:2026-12-10",
+    "product:rc5761547a"
   ],
   "log": [
-    {
-      "key": "skip:20",
-      "id": null,
-      "at": "2026-10-28 20:00",
-      "kind": "skip",
-      "slot": 20,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:21",
       "id": null,
@@ -6226,6 +6218,23 @@
       "link_arm": null,
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "product:rc5761547a",
+      "id": "18027736316713229",
+      "at": "2026-12-07 20:10",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "beauty",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": true
     }
   ],
   "tree_test": {
