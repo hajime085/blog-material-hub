@@ -1115,18 +1115,10 @@
     "product:r83d99a75f",
     "product:r71c7ccfbe",
     "product:r0405fd331",
-    "product:r27b6a04d2"
+    "product:r27b6a04d2",
+    "product:r1683fe294"
   ],
   "log": [
-    {
-      "key": "skip:9",
-      "id": null,
-      "at": "2026-10-29 09:20",
-      "kind": "skip",
-      "slot": 9,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:12",
       "id": null,
@@ -6284,6 +6276,23 @@
       "hook_type": "scene",
       "ask_type": null,
       "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r1683fe294",
+      "id": "18392263306228540",
+      "at": "2026-12-08 09:20",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "fashion",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
