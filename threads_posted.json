@@ -1122,18 +1122,10 @@
     "product:r875847375",
     "product:r6a31534cf",
     "product:ra10b18c32",
-    "product:r75530ba04"
+    "product:r75530ba04",
+    "product:re1767b0a2"
   ],
   "log": [
-    {
-      "key": "skip:20",
-      "id": null,
-      "at": "2026-10-29 20:00",
-      "kind": "skip",
-      "slot": 20,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:21",
       "id": null,
@@ -6347,6 +6339,23 @@
       "hook_type": "scene",
       "ask_type": null,
       "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": true
+    },
+    {
+      "key": "product:re1767b0a2",
+      "id": "17919883299504144",
+      "at": "2026-12-08 20:40",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "food",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
