@@ -6361,10 +6361,25 @@
       "link_arm": "site",
       "form": "flat",
       "burst": true
+    },
+    {
+      "key": "skip:7",
+      "id": null,
+      "at": "2026-12-09 07:20",
+      "kind": "skip",
+      "slot": 7,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 64,
+        "mk2_ready": 44,
+        "mk2_missing": 20
+      }
     }
   ],
   "tree_test": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "done": true,
     "target_tried": true,
     "form_key": "product:r12934c00c"
