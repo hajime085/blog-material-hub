@@ -1117,18 +1117,10 @@
     "product:r0405fd331",
     "product:r27b6a04d2",
     "product:r1683fe294",
-    "schedule:2026-W49-2"
+    "schedule:2026-W49-2",
+    "flash:halfprice-1208"
   ],
   "log": [
-    {
-      "key": "skip:13",
-      "id": null,
-      "at": "2026-10-29 13:00",
-      "kind": "skip",
-      "slot": 13,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:14",
       "id": null,
@@ -6297,6 +6289,23 @@
       "at": "2026-12-08 14:20",
       "kind": "schedule",
       "slot": 14,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "flash:halfprice-1208",
+      "id": "17916059970589980",
+      "at": "2026-12-08 17:20",
+      "kind": "page",
+      "slot": 17,
       "catchup": false,
       "cap": null,
       "hook_type": null,
