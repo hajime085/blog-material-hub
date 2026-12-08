@@ -1121,18 +1121,10 @@
     "flash:halfprice-1208",
     "product:r875847375",
     "product:r6a31534cf",
-    "product:ra10b18c32"
+    "product:ra10b18c32",
+    "product:r75530ba04"
   ],
   "log": [
-    {
-      "key": "skip:19",
-      "id": null,
-      "at": "2026-10-29 19:20",
-      "kind": "skip",
-      "slot": 19,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:20",
       "id": null,
@@ -6338,6 +6330,23 @@
       "hook_type": "scene",
       "ask_type": null,
       "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": true
+    },
+    {
+      "key": "product:r75530ba04",
+      "id": "18038129267855238",
+      "at": "2026-12-08 20:30",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "fashion",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
