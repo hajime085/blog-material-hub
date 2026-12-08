@@ -1118,18 +1118,10 @@
     "product:r27b6a04d2",
     "product:r1683fe294",
     "schedule:2026-W49-2",
-    "flash:halfprice-1208"
+    "flash:halfprice-1208",
+    "product:r875847375"
   ],
   "log": [
-    {
-      "key": "skip:14",
-      "id": null,
-      "at": "2026-10-29 14:20",
-      "kind": "skip",
-      "slot": 14,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:17",
       "id": null,
@@ -6315,6 +6307,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r875847375",
+      "id": "17975833293192814",
+      "at": "2026-12-08 19:00",
+      "kind": "product",
+      "slot": 19,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
