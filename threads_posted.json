@@ -1124,18 +1124,10 @@
     "product:ra10b18c32",
     "product:r75530ba04",
     "product:re1767b0a2",
-    "schedule:2026-W49-3"
+    "schedule:2026-W49-3",
+    "product:r4b41a8ec7"
   ],
   "log": [
-    {
-      "key": "skip:0",
-      "id": null,
-      "at": "2026-10-30 00:00",
-      "kind": "skip",
-      "slot": 0,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:1",
       "id": null,
@@ -6381,6 +6373,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r4b41a8ec7",
+      "id": "18474129418190420",
+      "at": "2026-12-09 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "pet",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
