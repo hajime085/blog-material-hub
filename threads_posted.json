@@ -1127,18 +1127,10 @@
     "schedule:2026-W49-3",
     "product:r4b41a8ec7",
     "product:rfe40e086b",
-    "product:r69a7992a4"
+    "product:r69a7992a4",
+    "product:r99dc0d242"
   ],
   "log": [
-    {
-      "key": "skip:9",
-      "id": null,
-      "at": "2026-10-30 09:20",
-      "kind": "skip",
-      "slot": 9,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:12",
       "id": null,
@@ -6409,12 +6401,29 @@
       "link_arm": "site",
       "form": "flat",
       "burst": true
+    },
+    {
+      "key": "product:r99dc0d242",
+      "id": "18204071239340665",
+      "at": "2026-12-09 20:20",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-09",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r7a14fac7a"
+    "form_key": "product:r99dc0d242"
   }
 }
