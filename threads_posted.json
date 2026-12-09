@@ -1131,18 +1131,10 @@
     "product:r99dc0d242",
     "product:rc73f70ca2",
     "product:r08376730b",
-    "product:rbd40d7c42"
+    "product:rbd40d7c42",
+    "product:r03b46f609"
   ],
   "log": [
-    {
-      "key": "skip:17",
-      "id": null,
-      "at": "2026-10-30 17:20",
-      "kind": "skip",
-      "slot": 17,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:18",
       "id": null,
@@ -6445,12 +6437,29 @@
       "link_arm": "site",
       "form": "flat",
       "burst": true
+    },
+    {
+      "key": "product:r03b46f609",
+      "id": "18069637940627067",
+      "at": "2026-12-09 21:00",
+      "kind": "product",
+      "slot": 21,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-09",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r7a14fac7a"
+    "form_key": "product:r03b46f609"
   }
 }
