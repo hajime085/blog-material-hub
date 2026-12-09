@@ -1123,36 +1123,10 @@
     "product:r6a31534cf",
     "product:ra10b18c32",
     "product:r75530ba04",
-    "product:re1767b0a2"
+    "product:re1767b0a2",
+    "schedule:2026-W49-3"
   ],
   "log": [
-    {
-      "key": "skip:21",
-      "id": null,
-      "at": "2026-10-29 21:00",
-      "kind": "skip",
-      "slot": 21,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:22",
-      "id": null,
-      "at": "2026-10-29 22:00",
-      "kind": "skip",
-      "slot": 22,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:23",
-      "id": null,
-      "at": "2026-10-29 23:20",
-      "kind": "skip",
-      "slot": 23,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:0",
       "id": null,
@@ -6391,12 +6365,29 @@
         "mk2_ready": 44,
         "mk2_missing": 20
       }
+    },
+    {
+      "key": "schedule:2026-W49-3",
+      "id": "18138621127669187",
+      "at": "2026-12-09 14:20",
+      "kind": "schedule",
+      "slot": 14,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-09",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r12934c00c"
+    "form_key": "product:r4b41a8ec7"
   }
 }
