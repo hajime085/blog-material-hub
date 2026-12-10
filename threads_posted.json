@@ -1138,18 +1138,10 @@
     "schedule:2026-W49-4",
     "product:rf3cd56567",
     "feature:osechi:2026-12-10",
-    "product:r58b64002e"
+    "product:r58b64002e",
+    "product:rcc6436d82"
   ],
   "log": [
-    {
-      "key": "skip:0",
-      "id": null,
-      "at": "2026-10-31 00:00",
-      "kind": "skip",
-      "slot": 0,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:1",
       "id": null,
@@ -6508,12 +6500,29 @@
       "link_arm": "site",
       "form": "flat",
       "burst": true
+    },
+    {
+      "key": "product:rcc6436d82",
+      "id": "17960187099291540",
+      "at": "2026-12-10 20:20",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "baby-toy",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-10",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r4388ed321"
+    "form_key": "product:rcc6436d82"
   }
 }
