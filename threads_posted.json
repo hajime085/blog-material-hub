@@ -1135,18 +1135,10 @@
     "product:r03b46f609",
     "product:r6b77c88d6",
     "product:rdacf13a21",
-    "schedule:2026-W49-4"
+    "schedule:2026-W49-4",
+    "product:rf3cd56567"
   ],
   "log": [
-    {
-      "key": "skip:21",
-      "id": null,
-      "at": "2026-10-30 21:00",
-      "kind": "skip",
-      "slot": 21,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:22",
       "id": null,
@@ -6479,6 +6471,23 @@
       "logic_version": null,
       "link": "reply",
       "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rf3cd56567",
+      "id": "18205449016375734",
+      "at": "2026-12-10 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
       "form": "flat",
       "burst": false
     }
