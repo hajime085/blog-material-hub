@@ -1139,18 +1139,10 @@
     "product:rf3cd56567",
     "feature:osechi:2026-12-10",
     "product:r58b64002e",
-    "product:rcc6436d82"
+    "product:rcc6436d82",
+    "product:radb935a31"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-10-31 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:7",
       "id": null,
@@ -6517,12 +6509,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": true
+    },
+    {
+      "key": "product:radb935a31",
+      "id": "18139812082708704",
+      "at": "2026-12-10 20:30",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-10",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rcc6436d82"
+    "form_key": "product:radb935a31"
   }
 }
