@@ -1149,18 +1149,10 @@
     "schedule:2026-W49-5",
     "product:rd429b31ad",
     "product:rad889e06c",
-    "product:r1683fe294"
+    "product:r1683fe294",
+    "product:rd32bd6cc6"
   ],
   "log": [
-    {
-      "key": "skip:21",
-      "id": null,
-      "at": "2026-10-31 21:00",
-      "kind": "skip",
-      "slot": 21,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:22",
       "id": null,
@@ -6607,12 +6599,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:rd32bd6cc6",
+      "id": "18100335878674040",
+      "at": "2026-12-12 07:20",
+      "kind": "product",
+      "slot": 7,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "beauty",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r1683fe294"
+    "form_key": "product:rd32bd6cc6"
   }
 }
