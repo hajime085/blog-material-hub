@@ -1145,18 +1145,10 @@
     "product:r7d87c83bf",
     "product:r66bffbed8",
     "product:r12934c00c",
-    "product:r275ce3ef8"
+    "product:r275ce3ef8",
+    "schedule:2026-W49-5"
   ],
   "log": [
-    {
-      "key": "skip:17",
-      "id": null,
-      "at": "2026-10-31 17:20",
-      "kind": "skip",
-      "slot": 17,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:18",
       "id": null,
@@ -6571,12 +6563,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "schedule:2026-W49-5",
+      "id": "17983660716130641",
+      "at": "2026-12-11 14:20",
+      "kind": "schedule",
+      "slot": 14,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-11",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r275ce3ef8"
+    "form_key": "product:rd429b31ad"
   }
 }
