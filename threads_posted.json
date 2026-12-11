@@ -1144,18 +1144,10 @@
     "product:r2f4220434",
     "product:r7d87c83bf",
     "product:r66bffbed8",
-    "product:r12934c00c"
+    "product:r12934c00c",
+    "product:r275ce3ef8"
   ],
   "log": [
-    {
-      "key": "skip:14",
-      "id": null,
-      "at": "2026-10-31 14:20",
-      "kind": "skip",
-      "slot": 14,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:17",
       "id": null,
@@ -6562,12 +6554,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r275ce3ef8",
+      "id": "18155632636561752",
+      "at": "2026-12-11 09:20",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "scene",
+      "ask_type": null,
+      "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-11",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r12934c00c"
+    "form_key": "product:r275ce3ef8"
   }
 }
