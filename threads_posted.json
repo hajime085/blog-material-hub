@@ -1153,18 +1153,10 @@
     "product:rd32bd6cc6",
     "product:r71c7ccfbe",
     "product:r75530ba04",
-    "product:r4b41a8ec7"
+    "product:r4b41a8ec7",
+    "report:2026-12-12"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-11-01 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:7",
       "id": null,
@@ -6643,12 +6635,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "report:2026-12-12",
+      "id": "18038150510903648",
+      "at": "2026-12-12 19:20",
+      "kind": "report",
+      "slot": 19,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-12",
-    "done": true,
+    "done": false,
     "target_tried": true,
-    "form_key": "product:r4b41a8ec7"
+    "form_key": null
   }
 }
