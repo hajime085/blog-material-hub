@@ -6652,6 +6652,21 @@
       "link_arm": null,
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "skip:20",
+      "id": null,
+      "at": "2026-12-12 20:00",
+      "kind": "skip",
+      "slot": 20,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 16,
+        "mk2_ready": 8,
+        "mk2_missing": 8
+      }
     }
   ],
   "tree_test": {
