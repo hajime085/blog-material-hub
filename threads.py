@@ -1609,12 +1609,15 @@ def pick(cfg, posted, want, slot_hour=None, live_heads=None, burst=False):
     # その枠は落とすほうがまし（serve が skip として記録する）。
     # 豆知識は、自分の枠と1日上限の中だけで出す。
     ORDER = {
-        "product": ["product", "feature", "event"],
+        # 商品枠の最後の埋め合わせに観測報告を足した（2026-12-13、furu 承認）。
+        # 供給が細く商品・特集・告知が全部空の日が続き、枠が落ちたため。
+        # 観測報告は日付つきで1日1本きり（キーで done 管理）なので、
+        # 先に使われた日は19時枠が通常の順で落ちる。材料が薄い日は
+        # report_post 自体が空を返すので、その日は従来どおり落ちる。
+        "product": ["product", "feature", "event", "report"],
         "tip": ["tip", "event", "feature", "product"],
         "event": ["event", "feature", "product"],
         "feature": ["feature", "event", "product"],
-        # 観測報告は1日1本きりの日付つき投稿なので、
-        # ほかの枠の埋め合わせには使わない。自分の枠だけで使う。
         "report": ["report", "event", "feature", "product"],
     }
     out = []
