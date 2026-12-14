@@ -1159,18 +1159,10 @@
     "feature:osechi:2026-12-24",
     "product:r12934c00c",
     "report:2026-12-14",
-    "schedule:2026-W50-1"
+    "schedule:2026-W50-1",
+    "product:rd429b31ad"
   ],
   "log": [
-    {
-      "key": "skip:0",
-      "id": null,
-      "at": "2026-11-02 00:00",
-      "kind": "skip",
-      "slot": 0,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:1",
       "id": null,
@@ -6720,6 +6712,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rd429b31ad",
+      "id": "18360781738218618",
+      "at": "2026-12-14 19:20",
+      "kind": "product",
+      "slot": 19,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
