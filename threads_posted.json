@@ -1161,18 +1161,10 @@
     "report:2026-12-14",
     "schedule:2026-W50-1",
     "product:rd429b31ad",
-    "product:rad889e06c"
+    "product:rad889e06c",
+    "report:2026-12-15"
   ],
   "log": [
-    {
-      "key": "skip:7",
-      "id": null,
-      "at": "2026-11-02 07:20",
-      "kind": "skip",
-      "slot": 7,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:9",
       "id": null,
@@ -6739,12 +6731,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "report:2026-12-15",
+      "id": "18110236823529005",
+      "at": "2026-12-15 07:20",
+      "kind": "report",
+      "slot": 7,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rad889e06c"
+    "form_key": "product:r1683fe294"
   }
 }
