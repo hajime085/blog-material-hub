@@ -1162,24 +1162,6 @@
   ],
   "log": [
     {
-      "key": "skip:21",
-      "id": null,
-      "at": "2026-11-01 21:00",
-      "kind": "skip",
-      "slot": 21,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:22",
-      "id": null,
-      "at": "2026-11-01 22:00",
-      "kind": "skip",
-      "slot": 22,
-      "catchup": false,
-      "link": "none"
-    },
-    {
       "key": "skip:23",
       "id": null,
       "at": "2026-11-01 23:20",
@@ -6718,6 +6700,18 @@
       "link_arm": null,
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "schedule:2026-W50-1",
+      "at": "2026-12-14 14:20",
+      "failed": true,
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "key": "schedule:2026-W50-1",
+      "at": "2026-12-14 14:45",
+      "failed": true,
+      "error": "HTTP Error 500: Internal Server Error"
     }
   ],
   "tree_test": {
