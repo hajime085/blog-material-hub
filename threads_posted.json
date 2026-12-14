@@ -1158,18 +1158,10 @@
     "report:2026-12-13",
     "feature:osechi:2026-12-24",
     "product:r12934c00c",
-    "report:2026-12-14"
+    "report:2026-12-14",
+    "schedule:2026-W50-1"
   ],
   "log": [
-    {
-      "key": "skip:23",
-      "id": null,
-      "at": "2026-11-01 23:20",
-      "kind": "skip",
-      "slot": 23,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:0",
       "id": null,
@@ -6712,12 +6704,29 @@
       "at": "2026-12-14 14:45",
       "failed": true,
       "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "key": "schedule:2026-W50-1",
+      "id": "18010023290793147",
+      "at": "2026-12-14 17:20",
+      "kind": "schedule",
+      "slot": 17,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-14",
-    "done": false,
+    "done": true,
     "target_tried": true,
-    "form_key": null
+    "form_key": "product:rd429b31ad"
   }
 }
