@@ -6757,6 +6757,21 @@
       "link_arm": "site",
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "skip:14",
+      "id": null,
+      "at": "2026-12-15 14:20",
+      "kind": "skip",
+      "slot": 14,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 18,
+        "mk2_ready": 7,
+        "mk2_missing": 11
+      }
     }
   ],
   "tree_test": {
