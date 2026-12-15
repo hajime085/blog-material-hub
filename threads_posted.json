@@ -6772,6 +6772,36 @@
       "link_arm": "site",
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "skip:19",
+      "id": null,
+      "at": "2026-12-15 19:20",
+      "kind": "skip",
+      "slot": 19,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 18,
+        "mk2_ready": 7,
+        "mk2_missing": 11
+      }
+    },
+    {
+      "key": "skip:20",
+      "id": null,
+      "at": "2026-12-15 20:00",
+      "kind": "skip",
+      "slot": 20,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 18,
+        "mk2_ready": 7,
+        "mk2_missing": 11
+      }
     }
   ],
   "tree_test": {
