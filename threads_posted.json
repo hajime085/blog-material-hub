@@ -6793,6 +6793,21 @@
       "link_arm": null,
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "skip:9",
+      "id": null,
+      "at": "2026-12-16 09:21",
+      "kind": "skip",
+      "slot": 9,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 16,
+        "mk2_ready": 7,
+        "mk2_missing": 9
+      }
     }
   ],
   "tree_test": {
