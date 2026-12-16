@@ -11868,7 +11868,7 @@
     ],
     "listPrice": 2980,
     "pitch_status": "pending",
-    "_stashedAt": "2026-10-13"
+    "_stashedAt": "2026-12-16"
   },
   "shirokuma-cosme:10000020": {
     "tags": [
@@ -19188,10 +19188,11 @@
   },
   "valueprice:10000161": {
     "tags": [
-      "ウォッチ中",
       "送料無料"
     ],
-    "_stashedAt": "2026-11-25"
+    "listPrice": 3980,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-16"
   },
   "dogland:10038095": {
     "tags": [
@@ -22708,6 +22709,13 @@
     "_stashedAt": "2026-12-16"
   },
   "hokkaido-gourmation:10050942": {
+    "tags": [
+      "ウォッチ中",
+      "送料無料"
+    ],
+    "_stashedAt": "2026-12-16"
+  },
+  "fujitacoffee:10000246": {
     "tags": [
       "ウォッチ中",
       "送料無料"
