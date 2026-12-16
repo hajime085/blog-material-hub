@@ -1166,18 +1166,10 @@
     "product:r71c7ccfbe",
     "product:r4b41a8ec7",
     "report:2026-12-16",
-    "feature:osechi:2026-12-24"
+    "feature:osechi:2026-12-24",
+    "product:r12934c00c"
   ],
   "log": [
-    {
-      "key": "skip:0",
-      "id": null,
-      "at": "2026-11-03 00:00",
-      "kind": "skip",
-      "slot": 0,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:1",
       "id": null,
@@ -6826,10 +6818,27 @@
       "link_arm": null,
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "product:r12934c00c",
+      "id": "18205080544383968",
+      "at": "2026-12-17 07:21",
+      "kind": "product",
+      "slot": 7,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "beauty",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "done": true,
     "target_tried": true,
     "form_key": "product:r1683fe294"
