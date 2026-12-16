@@ -6823,6 +6823,21 @@
         "mk2_ready": 7,
         "mk2_missing": 10
       }
+    },
+    {
+      "key": "skip:17",
+      "id": null,
+      "at": "2026-12-16 17:21",
+      "kind": "skip",
+      "slot": 17,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 16,
+        "mk2_ready": 7,
+        "mk2_missing": 9
+      }
     }
   ],
   "tree_test": {
