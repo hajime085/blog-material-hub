@@ -1172,18 +1172,10 @@
     "product:ra8cc6596f",
     "flash:daikansha-entry",
     "schedule:2026-W50-4",
-    "product:r7d87c83bf"
+    "product:r7d87c83bf",
+    "product:r207dbbbf6"
   ],
   "log": [
-    {
-      "key": "skip:14",
-      "id": null,
-      "at": "2026-11-03 14:20",
-      "kind": "skip",
-      "slot": 14,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:17",
       "id": null,
@@ -6880,12 +6872,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r207dbbbf6",
+      "id": "18082540880735585",
+      "at": "2026-12-18 07:21",
+      "kind": "product",
+      "slot": 7,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r7d87c83bf"
+    "form_key": "product:rd429b31ad"
   }
 }
