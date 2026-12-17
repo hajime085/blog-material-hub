@@ -697,9 +697,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:33:11",
+          "fetchedAt": "2026-12-17T11:33:41",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:33:11"
+          "checkedAt": "2026-12-17T11:33:41"
         },
         "listPrice": 1990,
         "priceBasis": "history",
@@ -716,19 +716,19 @@
         "postedAt": "2026-12-11",
         "bumpedAt": "2026-12-11T21:33:24",
         "lastSeen": "2026-12-17",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "marketing": {
-          "hook_type": "scene",
-          "target": "部屋着のパンツを探している人",
-          "problem": "部屋着のパンツは見た目がだらしなく、宅配の受け取りなどで慌てる",
-          "hook": "部屋着のパンツ、宅配のピンポンで慌てるやつ卒業したい",
-          "name": "ギンガムチェックの部屋着パンツ",
-          "body": "ギンガムチェックの部屋着パンツ。ロング丈とショート丈があります。",
-          "note": "ギンガムチェックで、ロング丈とショート丈があるやつ",
+          "hook_type": "price",
+          "target": "冬の部屋着を探している人",
+          "problem": "部屋着の買い替え時期",
+          "hook": "ギンガムチェックの部屋着パンツ、観測60日で一番安い今が36%引き",
+          "name": "部屋着パンツ ギンガムチェック",
+          "body": "微起毛の部屋着パンツ。ロング丈とショート丈があるので、季節に合わせて選べます。",
+          "note": "観測60日で、いまが一番安いタイミングです。",
           "features": [
-            "ギンガムチェック",
-            "ロング丈・ショート丈",
-            "秋冬向け"
+            "ギンガムチェック柄",
+            "微起毛タイプ",
+            "ロング丈とショート丈"
           ]
         }
       }
@@ -758,9 +758,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-17T07:27:53",
+          "fetchedAt": "2026-12-17T11:28:16",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:27:53"
+          "checkedAt": "2026-12-17T11:28:16"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -804,9 +804,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-17T07:27:55",
+          "fetchedAt": "2026-12-17T11:28:17",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:27:55"
+          "checkedAt": "2026-12-17T11:28:17"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -955,9 +955,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:34:32",
+          "fetchedAt": "2026-12-17T11:35:06",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:34:32"
+          "checkedAt": "2026-12-17T11:35:06"
         }
       }
     },
@@ -999,9 +999,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:33:35",
+          "fetchedAt": "2026-12-17T11:34:06",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:33:35"
+          "checkedAt": "2026-12-17T11:34:06"
         },
         "captionAuto": true,
         "marketing": {
@@ -1061,9 +1061,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:33:35",
+          "fetchedAt": "2026-12-17T11:34:06",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:33:35"
+          "checkedAt": "2026-12-17T11:34:06"
         },
         "captionAuto": true,
         "marketing": {
@@ -1123,9 +1123,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:33:03",
+          "fetchedAt": "2026-12-17T11:33:32",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:33:03"
+          "checkedAt": "2026-12-17T11:33:32"
         },
         "captionAuto": true,
         "marketing": {
@@ -1571,9 +1571,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:30:04",
+          "fetchedAt": "2026-12-17T11:30:35",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:30:04"
+          "checkedAt": "2026-12-17T11:30:35"
         },
         "listPrice": 3180,
         "priceBasis": "history",
@@ -1806,9 +1806,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:26:40",
+          "fetchedAt": "2026-12-17T11:26:56",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:26:40"
+          "checkedAt": "2026-12-17T11:26:56"
         },
         "captionAuto": true,
         "marketing": {
@@ -1922,7 +1922,7 @@
         "postedAt": "2026-12-11",
         "bumpedAt": "2026-12-11T00:00:00",
         "lastSeen": "2026-12-11",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
@@ -1932,18 +1932,18 @@
           "checkedAt": "2026-12-11T21:34:23"
         },
         "marketing": {
-          "ask": "コーヒーのお試しセット、買ったことある？",
-          "body": "スペシャルティブレンドのお試しセットで、200g×2袋。選べるタイプの豆",
+          "hook_type": "price",
+          "target": "コーヒー豆を試したい人",
+          "problem": "量が多いと好みに合わなかったとき困る",
+          "hook": "スペシャルティコーヒーのお試しセット、観測53日で一番安い今が50%引き",
+          "name": "コーヒー お試しセット 200g×2袋",
+          "body": "スペシャルティブレンド200gが2袋入ったお試しセット。種類を選べるので、飲み比べの入り口になります。",
+          "note": "観測53日で、いまが一番安いタイミングです。",
           "features": [
+            "200g×2袋のお試しセット",
             "スペシャルティブレンド",
-            "200g×2袋のお試し"
-          ],
-          "hook": "スペシャルティのコーヒー、お試しセットが半額だった。豆の冒険、みんなどうしてる？\n観測56日で一番安い今、281件・★4.7が50%引き",
-          "hook_type": "scene",
-          "name": "スペシャルティブレンド お試しセット",
-          "note": "スーパーSALE中に価格を確かめたところだった",
-          "problem": "コーヒー豆は量が多いと、好みに合わなかった時に困る",
-          "target": "新しいコーヒー豆を試したい人"
+            "種類を選べる"
+          ]
         },
         "captionAuto": true
       }
@@ -2404,9 +2404,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:33:25",
+          "fetchedAt": "2026-12-17T11:33:56",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:33:25"
+          "checkedAt": "2026-12-17T11:33:56"
         },
         "listPrice": 1485,
         "priceBasis": "history",
@@ -3288,9 +3288,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:30:20",
+          "fetchedAt": "2026-12-17T11:30:52",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:30:20"
+          "checkedAt": "2026-12-17T11:30:52"
         },
         "captionAuto": true,
         "marketing": {
@@ -3407,9 +3407,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:28:07",
+          "fetchedAt": "2026-12-17T11:28:30",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:28:07"
+          "checkedAt": "2026-12-17T11:28:30"
         },
         "captionAuto": true,
         "marketing": {
@@ -3661,9 +3661,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:32:19",
+          "fetchedAt": "2026-12-17T11:32:43",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:32:19"
+          "checkedAt": "2026-12-17T11:32:43"
         },
         "listPrice": 1599,
         "priceBasis": "history",
@@ -3677,8 +3677,22 @@
         "postedAt": "2026-12-05",
         "bumpedAt": "2026-12-05T04:32:39",
         "lastSeen": "2026-12-17",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "充電ケーブルの絡まりが気になる人",
+          "problem": "カバンの中でケーブルが絡む",
+          "hook": "巻き取り式の充電ケーブル、観測60日で一番安い今が37%引き",
+          "name": "巻き取り式 充電ケーブル",
+          "body": "リール式で巻き取れるLightningケーブル。PD27Wの急速充電に対応しています。",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "features": [
+            "リール式の巻き取り",
+            "PD27W急速充電対応",
+            "Lightning用"
+          ]
+        }
       }
     },
     {
@@ -3706,9 +3720,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:27:37",
+          "fetchedAt": "2026-12-17T11:27:57",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:27:37"
+          "checkedAt": "2026-12-17T11:27:57"
         },
         "listPrice": 1280,
         "priceBasis": "history",
@@ -3722,8 +3736,22 @@
         "postedAt": "2026-12-04",
         "bumpedAt": "2026-12-04T07:22:29",
         "lastSeen": "2026-12-17",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "水まわりの掃除道具を探している人",
+          "problem": "水滴とほこりの拭き取り",
+          "hook": "ほこり取りの吸水スポンジ、観測37日で一番安い今が40%引き",
+          "name": "吸水スポンジ ほこり取り",
+          "body": "水滴の拭き取りと、ほこり取りに使う吸水ブロック。洗面台やキッチンの水まわりに置くタイプです。",
+          "note": "観測37日で、いまが一番安いタイミングです。",
+          "features": [
+            "吸水ブロックタイプ",
+            "水滴の拭き取りに",
+            "ほこり取りにも"
+          ]
+        }
       }
     },
     {
@@ -3854,9 +3882,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:34:07",
+          "fetchedAt": "2026-12-17T11:34:40",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:34:07"
+          "checkedAt": "2026-12-17T11:34:40"
         },
         "captionAuto": true
       }
@@ -4079,9 +4107,9 @@
           "rate": 6,
           "start": "2026-12-04 00:00",
           "end": "2026-12-27 23:59",
-          "fetchedAt": "2026-12-17T07:26:39",
+          "fetchedAt": "2026-12-17T11:26:55",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:26:39"
+          "checkedAt": "2026-12-17T11:26:55"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -4257,13 +4285,13 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:30:04",
+          "fetchedAt": "2026-12-17T11:30:35",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:30:04"
+          "checkedAt": "2026-12-17T11:30:35"
         },
         "listPrice": 3240,
         "priceBasis": "history",
-        "caption": "観測37日の中央値2,981円のところ2,070円。いまが観測期間の最安値です。",
+        "caption": "観測34日の中央値3,110円のところ2,070円。いまが観測期間の最安値です。",
         "tags": [
           "送料無料"
         ],
@@ -4273,8 +4301,22 @@
         "postedAt": "2026-12-11",
         "bumpedAt": "2026-12-11T11:30:08",
         "lastSeen": "2026-12-17",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "猫の爪とぎを買い替えたい人",
+          "problem": "爪とぎと寝床が別々になっている",
+          "hook": "ベッドにもなる猫の爪とぎ、観測34日で一番安い今が36%引き",
+          "name": "猫の爪とぎベッド",
+          "body": "段ボール製の爪とぎで、ベッドやソファの形で置けるタイプ。爪を研ぐ場所と休む場所が一緒になっています。",
+          "note": "観測34日で、いまが一番安いタイミングです。",
+          "features": [
+            "段ボール製",
+            "ベッド・ソファ型",
+            "爪とぎと寝床が兼用"
+          ]
+        }
       }
     },
     {
@@ -4435,16 +4477,30 @@
         "postedAt": "2026-12-12",
         "bumpedAt": "2026-12-12T00:00:00",
         "lastSeen": "2026-12-17",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:30:26",
+          "fetchedAt": "2026-12-17T11:30:58",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:30:26"
+          "checkedAt": "2026-12-17T11:30:58"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "着圧タイプのレギンスを探している人",
+          "problem": "サイズ展開の少なさ",
+          "hook": "2枚セットの着圧レギンス、観測35日で一番安い今が25%引き",
+          "name": "着圧レギンス 2枚セット",
+          "body": "Sから4Lまでサイズが選べる、着圧タイプのレギンス。2枚セットなので洗い替えがあります。",
+          "note": "観測35日で、いまが一番安いタイミングです。",
+          "features": [
+            "2枚セット",
+            "S〜4Lのサイズ展開",
+            "着圧タイプ"
+          ]
+        }
       }
     },
     {
@@ -4606,9 +4662,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:28:07",
+          "fetchedAt": "2026-12-17T11:28:30",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:28:07"
+          "checkedAt": "2026-12-17T11:28:30"
         },
         "listPrice": 2580,
         "priceBasis": "history",
@@ -4622,8 +4678,22 @@
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T16:22:42",
         "lastSeen": "2026-12-17",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "使い捨てカイロの買い足しが多い人",
+          "problem": "カイロの買い足しの手間と在庫切れ",
+          "hook": "充電式カイロ、観測31日で一番安い今が30%引き",
+          "name": "充電式カイロ 5000mAh",
+          "body": "充電してくり返し使えるハンドウォーマー。容量は5000mAhです。",
+          "note": "観測31日で、いまが一番安いタイミングです。",
+          "features": [
+            "5000mAhの大容量",
+            "充電してくり返し使える",
+            "ハンドウォーマー"
+          ]
+        }
       }
     },
     {
@@ -4642,7 +4712,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tost7.jeifo609.g00tost7.jeifp7d2/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvalueprice%2Ftransformpanel%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvalueprice%2Fi%2F10000161%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "BabyGoo(ベビーグー)楽天市場店",
         "reviewAverage": 4.66,
-        "reviewCount": 232,
+        "reviewCount": 233,
         "itemCode": "valueprice:10000161",
         "genreId": "200840",
         "startTime": "",
@@ -4651,9 +4721,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-17T07:28:37",
+          "fetchedAt": "2026-12-17T11:29:04",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:28:37"
+          "checkedAt": "2026-12-17T11:29:04"
         },
         "listPrice": 3980,
         "priceBasis": "history",
@@ -4667,8 +4737,22 @@
         "postedAt": "2026-12-16",
         "bumpedAt": "2026-12-16T11:29:59",
         "lastSeen": "2026-12-17",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "赤ちゃんが動き回るようになった家庭",
+          "problem": "安全に遊べる居場所づくり",
+          "hook": "へんしんパネルのベビーサークル、観測35日で一番安い今が37%引き",
+          "name": "ベビーサークル へんしんパネル",
+          "body": "パネルの組み合わせで形を変えられるベビーサークル。置く場所の広さに合わせて形を変えられます。",
+          "note": "観測35日で、いまが一番安いタイミングです。",
+          "features": [
+            "10通り以上の組み合わせ",
+            "パネル式で形を変えられる",
+            "特許取得中のパネル構造"
+          ]
+        }
       }
     },
     {
@@ -4687,7 +4771,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2zp7.jeifo163.g00s2zp7.jeifpe87/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flife-mart%2F10000224%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flife-mart%2Fi%2F10000224%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "LifeMart",
         "reviewAverage": 4.18,
-        "reviewCount": 2348,
+        "reviewCount": 2349,
         "itemCode": "life-mart:10000224",
         "genreId": "204754",
         "startTime": "",
@@ -4696,9 +4780,9 @@
           "rate": 20,
           "start": "2026-12-16 10:00",
           "end": "2026-12-18 06:59",
-          "fetchedAt": "2026-12-17T07:30:24",
+          "fetchedAt": "2026-12-17T11:30:56",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:30:24"
+          "checkedAt": "2026-12-17T11:30:56"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -4734,7 +4818,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l7.jeifoe7b.g00qb0l7.jeifp104/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fwin20oct27h03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015766%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "インテリアショップ roomy",
         "reviewAverage": 4.69,
-        "reviewCount": 24332,
+        "reviewCount": 24334,
         "itemCode": "roomy:10015766",
         "genreId": "565076",
         "startTime": "",
@@ -4756,9 +4840,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-17T07:27:51",
+          "fetchedAt": "2026-12-17T11:28:13",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:27:51"
+          "checkedAt": "2026-12-17T11:28:13"
         }
       },
       "axis": "point",
@@ -4806,9 +4890,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-17T07:27:51",
+          "fetchedAt": "2026-12-17T11:28:13",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:27:51"
+          "checkedAt": "2026-12-17T11:28:13"
         }
       },
       "axis": "point",
@@ -4830,7 +4914,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q57p7.jeifo93c.g00q57p7.jeifp069/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmishin-shop%2Fms201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmishin-shop%2Fi%2F10000156%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "ミシン買うならミシンジャパン",
         "reviewAverage": 4.56,
-        "reviewCount": 43332,
+        "reviewCount": 43333,
         "itemCode": "mishin-shop:10000156",
         "genreId": "212607",
         "startTime": "",
@@ -4852,9 +4936,9 @@
           "rate": 5,
           "start": "2026-12-11 15:00",
           "end": "2026-12-19 11:59",
-          "fetchedAt": "2026-12-17T07:28:02",
+          "fetchedAt": "2026-12-17T11:28:25",
           "status": "ok",
-          "checkedAt": "2026-12-17T07:28:02"
+          "checkedAt": "2026-12-17T11:28:25"
         }
       },
       "axis": "point",
@@ -4862,21 +4946,12 @@
     }
   ],
   "automation": {
-    "applied_at": "2026-12-17T07:34:42+09:00",
+    "applied_at": "2026-12-17T11:35:15+09:00",
     "products_count": 1053,
-    "history_entries": 410135,
+    "history_entries": 410056,
     "added": [],
-    "expired": [
-      "r63ee63728",
-      "r6dc752387",
-      "r6f8e71132",
-      "r913a8aa80"
-    ],
-    "point_added": [
-      "r913a8aa80",
-      "r6dc752387",
-      "r6f8e71132"
-    ],
+    "expired": [],
+    "point_added": [],
     "point_expired": [],
     "forced": false
   }
