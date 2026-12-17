@@ -1169,18 +1169,10 @@
     "feature:osechi:2026-12-24",
     "product:r12934c00c",
     "report:2026-12-17",
-    "product:ra8cc6596f"
+    "product:ra8cc6596f",
+    "flash:daikansha-entry"
   ],
   "log": [
-    {
-      "key": "skip:9",
-      "id": null,
-      "at": "2026-11-03 09:20",
-      "kind": "skip",
-      "slot": 9,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:12",
       "id": null,
@@ -6853,12 +6845,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "flash:daikansha-entry",
+      "id": "18126159761096605",
+      "at": "2026-12-17 17:21",
+      "kind": "page",
+      "slot": 17,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-17",
     "done": true,
     "target_tried": true,
-    "form_key": "product:ra8cc6596f"
+    "form_key": "product:r7d87c83bf"
   }
 }
