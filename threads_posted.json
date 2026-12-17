@@ -1167,18 +1167,10 @@
     "product:r4b41a8ec7",
     "report:2026-12-16",
     "feature:osechi:2026-12-24",
-    "product:r12934c00c"
+    "product:r12934c00c",
+    "report:2026-12-17"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-11-03 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:7",
       "id": null,
@@ -6833,6 +6825,23 @@
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "report:2026-12-17",
+      "id": "18048469088834741",
+      "at": "2026-12-17 09:21",
+      "kind": "report",
+      "slot": 9,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
       "form": "flat",
       "burst": false
     }
