@@ -413,10 +413,11 @@ def render_sticker(p):
 
 
 
-# 姉妹サイト「カイカタ」のバナー（サイドバー末尾、2026-11-14 furu 指示でフッターから移動）
+# 姉妹サイト「今夜の宿と一杯」のバナー（サイドバー末尾、2026-11-14 furu 指示でフッターから移動、
+# 2026-12-18 カイカタ→今夜の宿と一杯に差し替え。worelu.com は楽天トラベル特化に転用済みのため）
 SISTER_BANNER_HTML = (
     '<a class="v-sister" href="https://worelu.com/" target="_blank" rel="noopener">'
-    '<img src="/assets/img/banner-kaikata.png?v=20261115sq" alt="姉妹サイト カイカタ｜Amazonセールのカイカタ"'
+    '<img src="/assets/img/banner-worelu.png?v=20261218" alt="姉妹サイト 今夜の宿と一杯｜宿と、徒歩10分の〆ラーメン"'
     ' width="1200" height="1200" loading="lazy"></a>')
 
 def render_sidebar(cfg, products, cats, active=None, guides=None, current_guide=None):
