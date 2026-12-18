@@ -1175,18 +1175,10 @@
     "product:r7d87c83bf",
     "product:r207dbbbf6",
     "product:rb6c639a2e",
-    "product:rf202882a4"
+    "product:rf202882a4",
+    "product:rea6268a48"
   ],
   "log": [
-    {
-      "key": "skip:19",
-      "id": null,
-      "at": "2026-11-03 19:20",
-      "kind": "skip",
-      "slot": 19,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:20",
       "id": null,
@@ -6902,6 +6894,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "beauty",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rea6268a48",
+      "id": "18108735947360055",
+      "at": "2026-12-18 17:21",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kitchen",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
