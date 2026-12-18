@@ -1174,18 +1174,10 @@
     "schedule:2026-W50-4",
     "product:r7d87c83bf",
     "product:r207dbbbf6",
-    "product:rb6c639a2e"
+    "product:rb6c639a2e",
+    "product:rf202882a4"
   ],
   "log": [
-    {
-      "key": "skip:18",
-      "id": null,
-      "at": "2026-11-03 18:00",
-      "kind": "skip",
-      "slot": 18,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:19",
       "id": null,
@@ -6893,6 +6885,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "pet",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rf202882a4",
+      "id": "17958704697083199",
+      "at": "2026-12-18 14:21",
+      "kind": "product",
+      "slot": 14,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "beauty",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
