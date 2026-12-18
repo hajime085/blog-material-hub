@@ -1173,18 +1173,10 @@
     "flash:daikansha-entry",
     "schedule:2026-W50-4",
     "product:r7d87c83bf",
-    "product:r207dbbbf6"
+    "product:r207dbbbf6",
+    "product:rb6c639a2e"
   ],
   "log": [
-    {
-      "key": "skip:17",
-      "id": null,
-      "at": "2026-11-03 17:20",
-      "kind": "skip",
-      "slot": 17,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:18",
       "id": null,
@@ -6884,6 +6876,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rb6c639a2e",
+      "id": "18110851706207922",
+      "at": "2026-12-18 09:21",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pet",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
