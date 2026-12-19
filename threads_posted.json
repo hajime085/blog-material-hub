@@ -1187,18 +1187,10 @@
     "flash:daikansha-start",
     "product:r90f7305f2",
     "product:r914b16f10",
-    "product:rd429b31ad"
+    "product:rd429b31ad",
+    "product:r4b41a8ec7"
   ],
   "log": [
-    {
-      "key": "skip:17",
-      "id": null,
-      "at": "2026-11-04 17:20",
-      "kind": "skip",
-      "slot": 17,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:18",
       "id": null,
@@ -7015,12 +7007,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": true
+    },
+    {
+      "key": "product:r4b41a8ec7",
+      "id": "18032695796702758",
+      "at": "2026-12-19 20:41",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pet",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-19",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rd429b31ad"
+    "form_key": "product:r4b41a8ec7"
   }
 }
