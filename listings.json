@@ -159,28 +159,28 @@
         "postedAt": "2026-12-19",
         "bumpedAt": "2026-12-19T00:00:00",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:35:10",
+          "fetchedAt": "2026-12-19T11:31:54",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:35:10"
+          "checkedAt": "2026-12-19T11:31:54"
         },
         "marketing": {
-          "ask": "絡まないケーブル、使ってる人いる？",
-          "body": "MOTTERUのシリコンケーブルで、しなやかで絡まないタイプ。iPhone向けの充電ケーブル",
-          "features": [
-            "シリコン素材で絡まない",
-            "MOTTERUのケーブル"
-          ],
-          "hook": "ケーブルの絡まり、毎回ほどくの面倒だよね。シリコン素材のものを候補に入れたよ",
-          "hook_type": "scene",
+          "hook_type": "price",
+          "target": "iPhoneの充電ケーブルを使う人",
+          "problem": "ケーブルの絡まり",
+          "hook": "絡まないシリコンケーブル、観測60日で一番安い今が22%引き",
           "name": "MOTTERU シリコンケーブル",
-          "note": "11日14時までの価格を確かめたところだった",
-          "problem": "ケーブルがカバンの中で絡まると、取り出すたびに手間",
-          "target": "持ち歩きケーブルを探す人"
+          "body": "しなやかなシリコン素材のiPhone用ケーブル。絡みにくい素材です。",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "features": [
+            "シリコン素材",
+            "絡みにくい",
+            "iPhone用"
+          ]
         },
         "captionAuto": true
       }
@@ -219,29 +219,27 @@
         "postedAt": "2026-12-18",
         "bumpedAt": "2026-12-18T00:00:00",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:26:49",
+          "fetchedAt": "2026-12-19T11:26:47",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:26:49"
+          "checkedAt": "2026-12-19T11:26:47"
         },
         "marketing": {
-          "ask": "スープのストック、どんな味を置いてる？",
-          "body": "好きな味を3個選べるスープのセットで、送料無料のタイプ",
-          "features": [
-            "好きな3個を選べる",
-            "スープのストック用",
-            "送料無料"
-          ],
-          "hook": "朝のスープ用に、選べるセットを候補に入れたよ。ストックの味、偏ってない？",
-          "hook_type": "scene",
+          "hook_type": "price",
+          "target": "スープのストックが欲しい人",
+          "problem": "味が固定のセット買い",
+          "hook": "選べるスープ3個セット、観測55日で一番安い今が21%引き",
           "name": "選べるスープ 3個セット",
-          "note": "履歴を確かめたら、観測60日で一番安いところだった",
-          "problem": "スープのストックは同じ味ばかりになりがち",
-          "target": "朝食や昼食にスープを足す人"
+          "body": "好きな味を3個選べるスープのセット。送料無料です。",
+          "note": "観測55日で、いまが一番安いタイミングです。",
+          "features": [
+            "3個を選べる",
+            "送料無料"
+          ]
         },
         "captionAuto": true
       }
@@ -519,9 +517,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:33:11",
+          "fetchedAt": "2026-12-19T11:33:02",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:33:11"
+          "checkedAt": "2026-12-19T11:33:02"
         },
         "listPrice": 1990,
         "priceBasis": "history",
@@ -580,9 +578,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-19T07:28:13",
+          "fetchedAt": "2026-12-19T11:28:10",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:13"
+          "checkedAt": "2026-12-19T11:28:10"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -626,9 +624,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-19T07:28:14",
+          "fetchedAt": "2026-12-19T11:28:11",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:14"
+          "checkedAt": "2026-12-19T11:28:11"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -672,13 +670,13 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:33:11",
+          "fetchedAt": "2026-12-19T11:33:02",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:33:11"
+          "checkedAt": "2026-12-19T11:33:02"
         },
         "listPrice": 6390,
         "priceBasis": "title",
-        "caption": "2,394円のワイドパンツが1,999円。ウエストはゴムと紐の2タイプ、丈は短めと普通から選べる。",
+        "caption": "2,299円のワイドパンツが1,999円。ウエストはゴムと紐の2タイプ、丈は短めと普通から選べる。",
         "tags": [
           "送料無料"
         ],
@@ -777,9 +775,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:34:59",
+          "fetchedAt": "2026-12-19T11:34:50",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:34:59"
+          "checkedAt": "2026-12-19T11:34:50"
         }
       }
     },
@@ -821,9 +819,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:34:00",
+          "fetchedAt": "2026-12-19T11:33:50",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:34:00"
+          "checkedAt": "2026-12-19T11:33:50"
         },
         "captionAuto": true,
         "marketing": {
@@ -883,9 +881,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:34:00",
+          "fetchedAt": "2026-12-19T11:33:50",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:34:00"
+          "checkedAt": "2026-12-19T11:33:50"
         },
         "captionAuto": true,
         "marketing": {
@@ -945,9 +943,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:33:25",
+          "fetchedAt": "2026-12-19T11:33:16",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:33:25"
+          "checkedAt": "2026-12-19T11:33:16"
         },
         "captionAuto": true,
         "marketing": {
@@ -982,7 +980,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8qj7.jeifo2ee.g00q8qj7.jeifpbbc/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fto2309-3814%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2Fi%2F10036257%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "Dark Angel (ダークエンジェル)",
         "reviewAverage": 4.33,
-        "reviewCount": 13402,
+        "reviewCount": 13406,
         "itemCode": "darkangel:10036257",
         "genreId": "206440",
         "startTime": "2026-12-19 10:00",
@@ -991,9 +989,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:33:34",
+          "fetchedAt": "2026-12-19T11:33:25",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:33:34"
+          "checkedAt": "2026-12-19T11:33:25"
         },
         "listPrice": 4890,
         "priceBasis": "title",
@@ -1393,9 +1391,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:30:31",
+          "fetchedAt": "2026-12-19T11:30:25",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:30:31"
+          "checkedAt": "2026-12-19T11:30:25"
         },
         "listPrice": 3180,
         "priceBasis": "history",
@@ -1628,9 +1626,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:26:55",
+          "fetchedAt": "2026-12-19T11:26:53",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:26:55"
+          "checkedAt": "2026-12-19T11:26:53"
         },
         "captionAuto": true,
         "marketing": {
@@ -2226,9 +2224,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:33:49",
+          "fetchedAt": "2026-12-19T11:33:40",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:33:49"
+          "checkedAt": "2026-12-19T11:33:40"
         },
         "listPrice": 1485,
         "priceBasis": "history",
@@ -2242,20 +2240,20 @@
         "postedAt": "2026-12-16",
         "bumpedAt": "2026-12-16T16:33:50",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "marketing": {
-          "ask": "スニーカーの汚れ、どう落としてる？",
-          "body": "スニーカー用のクリーナーとブラシのキットで、様々な素材に使えるタイプ（旧製品）",
-          "features": [
-            "クリーナーとブラシのキット",
-            "様々な素材に使用可能"
-          ],
-          "hook": "スニーカーの手入れ、専用クリーナー使ってる人いる？候補に入れてみたよ",
-          "hook_type": "scene",
+          "hook_type": "price",
+          "target": "スニーカーを手入れする人",
+          "problem": "スニーカーの汚れ落とし",
+          "hook": "スニーカー用クリーニングキット、観測54日で一番安い今が40%引き",
           "name": "ジェイソンマーク クリーニングキット",
-          "note": "履歴を確かめたら、今が観測中の最安値だった",
-          "problem": "お気に入りのスニーカーの汚れは、専用のもので落としたい",
-          "target": "スニーカーを手入れする人"
+          "body": "スニーカークリーナーとブラシのキット。色々な素材のスニーカーに使えるタイプです。",
+          "note": "観測54日で、いまが一番安いタイミングです。",
+          "features": [
+            "クリーナーとブラシのセット",
+            "スニーカー用",
+            "色々な素材に対応"
+          ]
         },
         "captionAuto": true
       }
@@ -3110,9 +3108,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:30:48",
+          "fetchedAt": "2026-12-19T11:30:42",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:30:48"
+          "checkedAt": "2026-12-19T11:30:42"
         },
         "captionAuto": true,
         "marketing": {
@@ -3147,7 +3145,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t3zt7.jeifoc6e.g00t3zt7.jeifpd90/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F311139%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10151238%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "アイリスオーヤマ公式 楽天市場店",
         "reviewAverage": 4.5,
-        "reviewCount": 2283,
+        "reviewCount": 2284,
         "itemCode": "irisplaza-r:10151238",
         "genreId": "201351",
         "startTime": "",
@@ -3164,29 +3162,28 @@
         "postedAt": "2026-12-18",
         "bumpedAt": "2026-12-18T00:00:00",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:26:56",
+          "fetchedAt": "2026-12-19T11:26:55",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:26:56"
+          "checkedAt": "2026-12-19T11:26:55"
         },
         "marketing": {
-          "ask": "水のストック、ラベルレス派いる？",
-          "body": "富士山の天然水2リットル×9本で、ラベルレスボトル。送料無料のケース販売タイプ",
+          "hook_type": "price",
+          "target": "水をストックしている家庭",
+          "problem": "ラベルをはがす作業",
+          "hook": "ラベルレス天然水2L×9本、観測43日で一番安い今が21%引き",
+          "name": "天然水 2L×9本 ラベルレス",
+          "body": "富士山の天然水2リットルが9本。ラベルレスなので、ラベルをはがさずに捨てられます。",
+          "note": "観測43日で、いまが一番安いタイミングです。",
           "features": [
-            "天然水2L×9本",
+            "2L×9本",
             "ラベルレス",
-            "送料無料"
-          ],
-          "hook": "天然水2L×9本、ラベルレスが下がってた。水のストック、どの銘柄を置いてる？\n観測43日で一番安い今、2,169件・★4.5が21%引き",
-          "hook_type": "scene",
-          "name": "天然水 2リットル×9本（ラベルレス）",
-          "note": "スーパーSALE中に価格を確かめたところだった",
-          "problem": "水のストックは重くて、買いに行くのが一番の負担",
-          "target": "水をケースで備蓄する人"
+            "富士山の天然水"
+          ]
         },
         "captionAuto": true
       }
@@ -3229,9 +3226,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:28:27",
+          "fetchedAt": "2026-12-19T11:28:24",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:27"
+          "checkedAt": "2026-12-19T11:28:24"
         },
         "captionAuto": true,
         "marketing": {
@@ -3483,9 +3480,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:32:37",
+          "fetchedAt": "2026-12-19T11:32:29",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:32:37"
+          "checkedAt": "2026-12-19T11:32:29"
         },
         "listPrice": 1599,
         "priceBasis": "history",
@@ -3542,9 +3539,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:27:56",
+          "fetchedAt": "2026-12-19T11:27:53",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:27:56"
+          "checkedAt": "2026-12-19T11:27:53"
         },
         "listPrice": 1280,
         "priceBasis": "history",
@@ -3704,9 +3701,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:34:34",
+          "fetchedAt": "2026-12-19T11:34:23",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:34:34"
+          "checkedAt": "2026-12-19T11:34:23"
         },
         "captionAuto": true
       }
@@ -3736,9 +3733,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:28:27",
+          "fetchedAt": "2026-12-19T11:28:24",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:27"
+          "checkedAt": "2026-12-19T11:28:24"
         },
         "listPrice": 5380,
         "priceBasis": "history",
@@ -3752,8 +3749,22 @@
         "postedAt": "2026-12-17",
         "bumpedAt": "2026-12-17T21:28:33",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "足元が冷える人",
+          "problem": "在宅時の足の冷え",
+          "hook": "歩ける電気スリッパ、観測40日で一番安い今が45%引き",
+          "name": "足温器 歩けるフットウォーマー",
+          "body": "コードレスで歩けるフットウォーマー。足元が冷える在宅仕事や家事の時に履くタイプです。",
+          "note": "観測40日で、いまが一番安いタイミングです。",
+          "features": [
+            "コードレスで歩ける",
+            "電気スリッパ型",
+            "フットウォーマー"
+          ]
+        }
       }
     },
     {
@@ -3929,9 +3940,9 @@
           "rate": 6,
           "start": "2026-12-04 00:00",
           "end": "2026-12-27 23:59",
-          "fetchedAt": "2026-12-19T07:26:53",
+          "fetchedAt": "2026-12-19T11:26:51",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:26:53"
+          "checkedAt": "2026-12-19T11:26:51"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -3955,33 +3966,33 @@
       "id": "r99dc0d242",
       "listed_on": "2026-12-11",
       "theme": "food",
-      "last_seen": "2026-12-11",
-      "snapshot_updated": "2026-12-11",
+      "last_seen": "2026-12-19",
+      "snapshot_updated": "2026-12-19",
       "snapshot": {
         "id": "r99dc0d242",
         "category": "food",
         "title": "[大袋]とろりんスープ昆布と海藻[50杯分] 200g×1袋 選べる2種（プレーン・うめ味)…",
-        "rawTitle": "【50%OFF★楽天スーパーSALE限定！】＼期間限定50％OFF！3,160円→1,580円！／[大袋]とろりんスープ昆布と海藻[50杯分] 200g×1袋 選べる2種（プレーン・うめ味) とろろ昆布 インスタントスープ 海藻スープ 即席スープ 国産昆布 がごめ昆布入り 昆布スープ",
+        "rawTitle": "【50%OFFで1,580円★大感謝祭限定！】[大袋]とろりんスープ昆布と海藻[50杯分] 200g×1袋 選べる2種（プレーン・うめ味) とろろ昆布 インスタントスープ 海藻スープ 即席スープ 国産昆布 がごめ昆布入り 昆布スープ",
         "price": 1580,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/konbu-genzouya/cabinet/04433867/ss20261204/thum_520025.jpg?_ex=600x600",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/konbu-genzouya/cabinet/04433867/261219/thum_520025.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rhas7.jeifo7d7.g00rhas7.jeifpa72/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonbu-genzouya%2F520025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonbu-genzouya%2Fi%2F10000200%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "昆布専門問屋 源蔵屋",
         "reviewAverage": 4.71,
-        "reviewCount": 5581,
+        "reviewCount": 5596,
         "itemCode": "konbu-genzouya:10000200",
         "genreId": "100276",
-        "startTime": "2026-12-04 20:00",
-        "endTime": "2026-12-11 01:59",
+        "startTime": "2026-12-19 20:00",
+        "endTime": "2026-12-24 01:59",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-11T00:26:19",
+          "fetchedAt": "2026-12-19T11:27:07",
           "status": "ok",
-          "checkedAt": "2026-12-11T00:26:19"
+          "checkedAt": "2026-12-19T11:27:07"
         },
         "listPrice": 3160,
-        "priceBasis": "title",
+        "priceBasis": "history",
         "caption": "3,160円のとろりんスープ昆布50杯分が1,580円。200gの大袋で、味は2種から選べる。送料無料。",
         "tags": [
           "送料無料"
@@ -3989,10 +4000,10 @@
         "points": [],
         "description": "",
         "unitNote": null,
-        "postedAt": "2026-12-03",
-        "bumpedAt": "2026-12-03T11:22:02",
-        "lastSeen": "2026-12-11",
-        "pitch_status": "ready",
+        "postedAt": "2026-12-19",
+        "bumpedAt": "2026-12-19T11:27:42",
+        "lastSeen": "2026-12-19",
+        "pitch_status": "pending",
         "marketing": {
           "ask": "昆布スープ、朝に飲む派いる？",
           "body": "とろりんスープ昆布と海藻の大袋で、50杯分。プレーンとうめ味から選べるタイプ",
@@ -4086,7 +4097,7 @@
       "id": "rb6c639a2e",
       "listed_on": "2026-12-11",
       "theme": "pet",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "snapshot_updated": "2026-12-19",
       "snapshot": {
         "id": "rb6c639a2e",
@@ -4107,9 +4118,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-18T16:30:43",
+          "fetchedAt": "2026-12-19T11:30:25",
           "status": "ok",
-          "checkedAt": "2026-12-18T16:30:43"
+          "checkedAt": "2026-12-19T11:30:25"
         },
         "listPrice": 3240,
         "priceBasis": "history",
@@ -4123,7 +4134,7 @@
         "unitNote": null,
         "postedAt": "2026-12-17",
         "bumpedAt": "2026-12-17T21:30:40",
-        "lastSeen": "2026-12-18",
+        "lastSeen": "2026-12-19",
         "pitch_status": "ready",
         "captionAuto": true,
         "marketing": {
@@ -4305,9 +4316,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:30:54",
+          "fetchedAt": "2026-12-19T11:30:48",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:30:54"
+          "checkedAt": "2026-12-19T11:30:48"
         },
         "captionAuto": true,
         "marketing": {
@@ -4364,9 +4375,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:28:13",
+          "fetchedAt": "2026-12-19T11:28:10",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:13"
+          "checkedAt": "2026-12-19T11:28:10"
         },
         "captionAuto": true
       }
@@ -4485,9 +4496,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:28:27",
+          "fetchedAt": "2026-12-19T11:28:24",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:27"
+          "checkedAt": "2026-12-19T11:28:24"
         },
         "listPrice": 2580,
         "priceBasis": "history",
@@ -4544,9 +4555,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:29:00",
+          "fetchedAt": "2026-12-19T11:28:55",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:29:00"
+          "checkedAt": "2026-12-19T11:28:55"
         },
         "listPrice": 3980,
         "priceBasis": "history",
@@ -4594,7 +4605,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l7.jeifoe7b.g00qb0l7.jeifp104/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fwin20oct27h03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015766%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "インテリアショップ roomy",
         "reviewAverage": 4.69,
-        "reviewCount": 24413,
+        "reviewCount": 24415,
         "itemCode": "roomy:10015766",
         "genreId": "565076",
         "startTime": "",
@@ -4616,9 +4627,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-19T07:28:10",
+          "fetchedAt": "2026-12-19T11:28:07",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:10"
+          "checkedAt": "2026-12-19T11:28:07"
         }
       },
       "axis": "point",
@@ -4666,9 +4677,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-19T07:28:10",
+          "fetchedAt": "2026-12-19T11:28:07",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:10"
+          "checkedAt": "2026-12-19T11:28:07"
         }
       },
       "axis": "point",
@@ -4699,9 +4710,9 @@
           "rate": 10,
           "start": "2026-12-14 10:00",
           "end": "2026-12-29 09:59",
-          "fetchedAt": "2026-12-19T07:34:40",
+          "fetchedAt": "2026-12-19T11:34:29",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:34:40"
+          "checkedAt": "2026-12-19T11:34:29"
         },
         "listPrice": 4750,
         "priceBasis": "history",
@@ -4746,9 +4757,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:26:43",
+          "fetchedAt": "2026-12-19T11:26:41",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:26:43"
+          "checkedAt": "2026-12-19T11:26:41"
         },
         "listPrice": 1460,
         "priceBasis": "history",
@@ -4766,21 +4777,20 @@
         "postedAt": "2026-12-17",
         "bumpedAt": "2026-12-17T16:27:29",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "marketing": {
-          "ask": "常温で置けるおかず、定番ある？",
-          "body": "宮崎名物の鶏の炭火焼きで、国産鶏肉100%・無添加の塩味。常温保存できる個包装のお試し3袋セット",
+          "hook_type": "price",
+          "target": "おつまみや一品を探す人",
+          "problem": "名物料理を試したい",
+          "hook": "宮崎名物の鶏の炭火焼きお試し3袋、観測55日で一番安い今が32%引き",
+          "name": "鶏の炭火焼き 100g×3袋",
+          "body": "国産鶏肉100%の炭火焼きが100g×3袋。レトルトの塩味、お試しセットです。",
+          "note": "観測55日で、いまが一番安いタイミングです。",
           "features": [
-            "国産鶏肉100%・塩味",
-            "常温保存の個包装",
-            "100g×3袋のお試しセット"
-          ],
-          "hook": "あと一品ほしい夜のために、常温ストックを候補に入れたよ。みんな何を置いてる？",
-          "hook_type": "scene",
-          "name": "鶏の炭火焼き 100g×3袋（お試し）",
-          "note": "履歴を確かめたら、今が観測中の最安値だった",
-          "problem": "あと一品ほしい夜に、常温で置けるおかずがあると助かる",
-          "target": "常温ストックのおかずを探す人"
+            "100g×3袋のお試し",
+            "国産鶏肉100%",
+            "宮崎名物の炭火焼き"
+          ]
         }
       }
     },
@@ -4822,9 +4832,9 @@
           "rate": 5,
           "start": "2026-12-11 15:00",
           "end": "2026-12-19 11:59",
-          "fetchedAt": "2026-12-19T07:28:21",
+          "fetchedAt": "2026-12-19T11:28:19",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:21"
+          "checkedAt": "2026-12-19T11:28:19"
         }
       },
       "axis": "point",
@@ -4855,9 +4865,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:31:49",
+          "fetchedAt": "2026-12-19T11:31:41",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:31:49"
+          "checkedAt": "2026-12-19T11:31:41"
         },
         "listPrice": 6990,
         "priceBasis": "history",
@@ -4871,8 +4881,21 @@
         "postedAt": "2026-12-18",
         "bumpedAt": "2026-12-18T21:32:50",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "大容量バッテリーが要る人",
+          "problem": "旅行や出張での充電切れ",
+          "hook": "Ankerの大容量モバイルバッテリー、観測34日で一番安い今が31%引き",
+          "name": "Anker Power Bank 20000mAh",
+          "body": "容量20,000mAhで30W出力のモバイルバッテリー。充電の機会が少ない日向けです。",
+          "note": "観測34日で、いまが一番安いタイミングです。",
+          "features": [
+            "20,000mAhの大容量",
+            "30W出力"
+          ]
+        }
       }
     },
     {
@@ -4900,9 +4923,9 @@
           "rate": 15,
           "start": "2026-12-18 10:00",
           "end": "2026-12-21 09:59",
-          "fetchedAt": "2026-12-19T07:26:45",
+          "fetchedAt": "2026-12-19T11:26:42",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:26:45"
+          "checkedAt": "2026-12-19T11:26:42"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -4959,14 +4982,28 @@
         "postedAt": "2026-12-18",
         "bumpedAt": "2026-12-18T00:00:00",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:33:06",
+          "fetchedAt": "2026-12-19T11:32:57",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:33:06"
+          "checkedAt": "2026-12-19T11:32:57"
+        },
+        "marketing": {
+          "hook_type": "price",
+          "target": "冬のニットを探している人",
+          "problem": "ニットのお手入れ",
+          "hook": "洗えるタートルネックニット、観測60日で一番安い今が25%引き",
+          "name": "タートルネックニット 洗える",
+          "body": "カシミアタッチの長袖ニットで、洗えるタイプ。タートルネックなので冬の重ね着にも使えます。",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "features": [
+            "洗えるニット",
+            "カシミアタッチ",
+            "タートルネック長袖"
+          ]
         }
       }
     },
@@ -4995,9 +5032,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:28:00",
+          "fetchedAt": "2026-12-19T11:27:57",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:28:00"
+          "checkedAt": "2026-12-19T11:27:57"
         },
         "listPrice": 580,
         "priceBasis": "history",
@@ -5011,7 +5048,21 @@
         "postedAt": "2026-12-17",
         "bumpedAt": "2026-12-17T16:27:52",
         "lastSeen": "2026-12-19",
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "手帳やカードを飾る人",
+          "problem": "シールの買い足し",
+          "hook": "ぷくぷく立体シール、観測54日で一番安い今が40%引き",
+          "name": "ぷっくりシール 立体ドロップシール",
+          "body": "おはじきみたいな立体のドロップシール。手帳やカードの飾りに使うシールです。",
+          "note": "観測54日で、いまが一番安いタイミングです。",
+          "features": [
+            "立体のドロップシール",
+            "ぷくぷく質感"
+          ]
+        },
+        "pitch_status": "ready"
       }
     },
     {
@@ -5039,9 +5090,9 @@
           "rate": 20,
           "start": "2026-12-18 11:00",
           "end": "2026-12-21 06:59",
-          "fetchedAt": "2026-12-19T07:30:52",
+          "fetchedAt": "2026-12-19T11:30:46",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:30:52"
+          "checkedAt": "2026-12-19T11:30:46"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5094,16 +5145,30 @@
         "postedAt": "2026-12-19",
         "bumpedAt": "2026-12-19T00:00:00",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 5,
           "start": "2026-12-19 20:00",
           "end": "2026-12-20 01:59",
-          "fetchedAt": "2026-12-19T07:35:09",
+          "fetchedAt": "2026-12-19T11:28:11",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:35:09"
+          "checkedAt": "2026-12-19T11:28:11"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "2台目の掃除機を探している人",
+          "problem": "車内や階段の掃除",
+          "hook": "コードレスのハンディクリーナー、観測38日で一番安い今が22%引き",
+          "name": "ハンディクリーナー コードレス",
+          "body": "ブラシレスモーターで吸引力15kPaのコードレスクリーナー。車の中や階段など、場所を絞って使うタイプです。",
+          "note": "観測38日で、いまが一番安いタイミングです。",
+          "features": [
+            "吸引力15kPa",
+            "ブラシレスモーター",
+            "コードレス"
+          ]
+        }
       }
     },
     {
@@ -5131,9 +5196,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:30:20",
+          "fetchedAt": "2026-12-19T11:30:15",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:30:20"
+          "checkedAt": "2026-12-19T11:30:15"
         },
         "listPrice": 740,
         "priceBasis": "history",
@@ -5147,8 +5212,21 @@
         "postedAt": "2026-12-19",
         "bumpedAt": "2026-12-19T07:30:38",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "犬を飼っている家庭",
+          "problem": "犬服の買い替え",
+          "hook": "犬用のタンクトップ、観測60日で一番安い今が32%引き",
+          "name": "ドッグウェア タンクトップ",
+          "body": "袖なしタンクトップ型の犬服です。",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "features": [
+            "袖なしタンクトップ型",
+            "犬用のペットウェア"
+          ]
+        }
       }
     },
     {
@@ -5174,7 +5252,7 @@
         "endTime": "",
         "listPrice": 6490,
         "priceBasis": "history",
-        "caption": "7,490円のアレティの2WAYヘアアイロンが4,980円。20mm、35段階の温度調整、送料無料。",
+        "caption": "6,490円のアレティの2WAYヘアアイロンが4,980円。20mm、35段階の温度調整、送料無料。",
         "points": [
           "20mm・2WAY",
           "35段階の温度調整・海外対応"
@@ -5187,34 +5265,28 @@
         "postedAt": "2026-12-19",
         "bumpedAt": "2026-12-19T00:00:00",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:35:07",
+          "fetchedAt": "2026-12-19T11:28:07",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:35:07"
+          "checkedAt": "2026-12-19T11:28:07"
         },
         "marketing": {
-          "ask": "ヘアアイロン、ストレートとカールどっちで使うことが多いですか？",
-          "benefits": [
-            "1本でストレートとカール"
-          ],
-          "body": "20mmの2WAYで、温度は35段階（最高230℃）から選べます。\nセラミックコーティングで、海外でも使える対応です。",
+          "hook_type": "price",
+          "target": "ヘアアイロンを探している人",
+          "problem": "ストレートとカールで2本持ちになっている",
+          "hook": "アレティの2WAYヘアアイロン、観測60日で一番安い今が23%引き",
+          "name": "アレティ 2WAYヘアアイロン",
+          "body": "ストレートとカールの両方に使える2WAY。20mmプレートで、温度は35段階に調整できます。",
+          "note": "観測60日で、いまが一番安いタイミングです。",
           "features": [
-            "ストレート/カール 2WAY",
-            "20mm",
-            "35段階の温度調整（最高230℃）",
-            "セラミックコーティング",
-            "海外対応"
-          ],
-          "hook": "ストレートとカール、1本で済むやつ。",
-          "hook_type": "look",
-          "problem": "ストレート用とカール用で、アイロンを2本持ちにしている",
-          "target": "ストレートとカールの両方をやる人",
-          "use_case": "毎朝のスタイリング",
-          "ask_type": "choice"
+            "ストレート・カールの2WAY",
+            "20mmプレート",
+            "35段階の温度調整"
+          ]
         }
       }
     },
@@ -5256,9 +5328,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:33:06",
+          "fetchedAt": "2026-12-19T11:32:57",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:33:06"
+          "checkedAt": "2026-12-19T11:32:57"
         },
         "captionAuto": true
       }
@@ -5288,9 +5360,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-19T07:31:47",
+          "fetchedAt": "2026-12-19T11:31:39",
           "status": "ok",
-          "checkedAt": "2026-12-19T07:31:47"
+          "checkedAt": "2026-12-19T11:31:39"
         },
         "listPrice": 6990,
         "priceBasis": "history",
@@ -5304,37 +5376,33 @@
         "postedAt": "2026-12-18",
         "bumpedAt": "2026-12-18T21:32:50",
         "lastSeen": "2026-12-19",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "hook_type": "price",
+          "target": "モバイルバッテリーを探している人",
+          "problem": "ケーブルの持ち歩き",
+          "hook": "ケーブル内蔵のAnkerモバイルバッテリー、観測34日で一番安い今が36%引き",
+          "name": "Anker Nano Power Bank 30W",
+          "body": "USB-Cケーブルが本体に付いた、30W出力のモバイルバッテリー。ケーブルを別に持たなくて済む形です。",
+          "note": "観測34日で、いまが一番安いタイミングです。",
+          "features": [
+            "USB-Cケーブル内蔵",
+            "30W出力",
+            "Anker Nano"
+          ]
+        }
       }
     }
   ],
   "automation": {
-    "applied_at": "2026-12-19T07:35:20+09:00",
-    "products_count": 1084,
-    "history_entries": 412837,
-    "added": [
-      "raf3c7fe93",
-      "rbe7ed51dd",
-      "r65af34ff4",
-      "r9598a3d07",
-      "r344ef5304"
-    ],
-    "expired": [
-      "rc5761547a",
-      "rc5eb592e7",
-      "rf994cdd4f"
-    ],
+    "applied_at": "2026-12-19T11:34:59+09:00",
+    "products_count": 1085,
+    "history_entries": 412784,
+    "added": [],
+    "expired": [],
     "point_added": [],
-    "point_expired": [
-      "r0182f8ae9",
-      "r54ef45a99",
-      "r74e2950a4",
-      "r7dfa6596d",
-      "r9325496d1",
-      "rc91c7a080",
-      "rcdb27da90"
-    ],
+    "point_expired": [],
     "forced": false
   }
 }
