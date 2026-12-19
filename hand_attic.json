@@ -110,7 +110,7 @@
     "_stashedAt": "2026-09-14"
   },
   "darkangel:10036348": {
-    "caption": "1,999円のワイドパンツが1,960円。センタープレス入り・ウエストゴム。",
+    "caption": "5,990円のワイドパンツが1,999円。センタープレス入り・ウエストゴム。",
     "points": [
       "梨地のストレッチ生地",
       "M・Lの2サイズ・レビュー2,301件"
@@ -2387,32 +2387,12 @@
     "_stashedAt": "2026-10-09"
   },
   "levante:10000379": {
-    "caption": "2,970円のNMN4800mgが1,485円。30日分、成分量分析済の国内製造。",
     "tags": [
       "送料無料"
     ],
     "listPrice": 2970,
-    "marketing": {
-      "hook_type": "compare",
-      "target": "NMNを試してみたい人",
-      "problem": "配合量も純度も表記がまちまち",
-      "use_case": "毎日1回",
-      "features": [
-        "NMN 4800mg",
-        "1袋30日分",
-        "高純度100%",
-        "成分量分析済",
-        "国内製造"
-      ],
-      "benefits": [
-        "分析済みの数字が出ている"
-      ],
-      "hook": "NMN、値段の幅が広すぎて何を基準にすればいいのか分からない。",
-      "body": "1袋30日分でNMN4800mgです。高純度100%で成分量は分析済み。\n国内製造。",
-      "cta": "compare"
-    },
-    "pitch_status": "ready",
-    "_stashedAt": "2026-09-17"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-19"
   },
   "levante:10000284": {
     "tags": [
@@ -4835,6 +4815,9 @@
       "レビュー9,045件・★4.21"
     ],
     "description": "ハイウエストのストレッチスキニーです。腰の位置が上がるぶん、脚が長く見えます。\n白と黒の無地なので、合わせるものを選びません。",
+    "tags": [
+      "送料無料"
+    ],
     "listPrice": 3990,
     "_stashedAt": "2026-12-19"
   },
@@ -8975,7 +8958,7 @@
     ],
     "listPrice": 6980,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-11"
+    "_stashedAt": "2026-12-19"
   },
   "yamagoiida:10000084": {
     "caption": "6,980円の北欧産骨取りさば1kgが3,490円。有塩、訳あり。",
@@ -8999,7 +8982,7 @@
       "cta_text": null
     },
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-11"
+    "_stashedAt": "2026-12-19"
   },
   "sfd-ymt:10000712": {
     "caption": "2,998円のミョウバン不使用の天然生ウニ100gが1,499円。",
@@ -12254,7 +12237,7 @@
     ],
     "listPrice": 1500,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-14"
+    "_stashedAt": "2026-12-19"
   },
   "yokolee:10000656": {
     "tags": [
@@ -16115,9 +16098,9 @@
     "tags": [
       "訳あり"
     ],
-    "listPrice": 7980,
+    "listPrice": 12980,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-11"
+    "_stashedAt": "2026-12-19"
   },
   "starshipai:10000087": {
     "tags": [
@@ -20445,8 +20428,8 @@
       "problem": "稲庭うどんは贈答の定番だが、普段は手を出しにくい価格帯",
       "target": "年末年始のストックや贈り物を探す人"
     },
-    "pitch_status": "ready",
-    "_stashedAt": "2026-12-11"
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-19"
   },
   "kingfoods:10000059": {
     "tags": [
@@ -22825,7 +22808,7 @@
     ],
     "listPrice": 2180,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-18"
+    "_stashedAt": "2026-12-19"
   },
   "men-tabushi:10000005": {
     "tags": [
@@ -23143,6 +23126,21 @@
   "jiggys-shop:10011867": {
     "listPrice": 2995,
     "pitch_status": "pending",
+    "_stashedAt": "2026-12-19"
+  },
+  "honjien-3:10000720": {
+    "tags": [
+      "ウォッチ中",
+      "送料無料"
+    ],
+    "_stashedAt": "2026-12-19"
+  },
+  "kanbun:10000037": {
+    "tags": [
+      "ウォッチ中",
+      "送料無料",
+      "訳あり"
+    ],
     "_stashedAt": "2026-12-19"
   }
 }
