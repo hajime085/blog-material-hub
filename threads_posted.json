@@ -1179,18 +1179,10 @@
     "product:rea6268a48",
     "report:2026-12-18",
     "product:r1683fe294",
-    "product:rad889e06c"
+    "product:rad889e06c",
+    "product:rb1b29fab5"
   ],
   "log": [
-    {
-      "key": "skip:23",
-      "id": null,
-      "at": "2026-11-03 23:20",
-      "kind": "skip",
-      "slot": 23,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:0",
       "id": null,
@@ -6938,6 +6930,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "kaden",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rb1b29fab5",
+      "id": "17987997588133537",
+      "at": "2026-12-19 09:21",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "fashion",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
