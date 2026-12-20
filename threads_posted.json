@@ -1195,18 +1195,10 @@
     "feature:osechi:2026-12-24",
     "schedule:2026-W50-0",
     "page:kaimawari:2026-12-19",
-    "product:r71c7ccfbe"
+    "product:r71c7ccfbe",
+    "product:rb6c639a2e"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-11-05 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:7",
       "id": null,
@@ -7087,12 +7079,29 @@
       "link_arm": "site",
       "form": "flat",
       "burst": true
+    },
+    {
+      "key": "product:rb6c639a2e",
+      "id": "18122066290823809",
+      "at": "2026-12-20 20:11",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pet",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-20",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r845a962d3"
+    "form_key": "product:rb6c639a2e"
   }
 }
