@@ -1199,18 +1199,10 @@
     "product:rb6c639a2e",
     "product:ra8cc6596f",
     "product:r207dbbbf6",
-    "product:r6a31534cf"
+    "product:r6a31534cf",
+    "product:rb1b29fab5"
   ],
   "log": [
-    {
-      "key": "skip:13",
-      "id": null,
-      "at": "2026-11-05 13:00",
-      "kind": "skip",
-      "slot": 13,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:14",
       "id": null,
@@ -7123,12 +7115,29 @@
       "link_arm": "site",
       "form": "flat",
       "burst": true
+    },
+    {
+      "key": "product:rb1b29fab5",
+      "id": "18225694426343432",
+      "at": "2026-12-20 20:51",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-20",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r845a962d3"
+    "form_key": "product:rb1b29fab5"
   }
 }
