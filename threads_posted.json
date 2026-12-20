@@ -1193,18 +1193,10 @@
     "flash:daikansha-1220",
     "product:rea6268a48",
     "feature:osechi:2026-12-24",
-    "schedule:2026-W50-0"
+    "schedule:2026-W50-0",
+    "page:kaimawari:2026-12-19"
   ],
   "log": [
-    {
-      "key": "skip:23",
-      "id": null,
-      "at": "2026-11-04 23:20",
-      "kind": "skip",
-      "slot": 23,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:0",
       "id": null,
@@ -7059,6 +7051,23 @@
       "at": "2026-12-20 17:21",
       "kind": "schedule",
       "slot": 17,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "page:kaimawari:2026-12-19",
+      "id": "18113562896255754",
+      "at": "2026-12-20 19:00",
+      "kind": "page",
+      "slot": 19,
       "catchup": false,
       "cap": null,
       "hook_type": null,
