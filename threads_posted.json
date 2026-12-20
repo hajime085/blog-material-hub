@@ -1191,18 +1191,10 @@
     "product:r4b41a8ec7",
     "product:rf3cd56567",
     "flash:daikansha-1220",
-    "product:rea6268a48"
+    "product:rea6268a48",
+    "feature:osechi:2026-12-24"
   ],
   "log": [
-    {
-      "key": "skip:21",
-      "id": null,
-      "at": "2026-11-04 21:00",
-      "kind": "skip",
-      "slot": 21,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:22",
       "id": null,
@@ -7051,12 +7043,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "feature:osechi:2026-12-24",
+      "id": "18133383719305109",
+      "at": "2026-12-20 14:00",
+      "kind": "feature",
+      "slot": 14,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-20",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rea6268a48"
+    "form_key": "product:r845a962d3"
   }
 }
