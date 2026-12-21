@@ -1206,18 +1206,10 @@
     "product:r65af34ff4",
     "flash:osechi-deadline-20261221",
     "schedule:2026-W51-1",
-    "product:r845a962d3"
+    "product:r845a962d3",
+    "product:r6fc06acf2"
   ],
   "log": [
-    {
-      "key": "skip:22",
-      "id": null,
-      "at": "2026-11-05 22:00",
-      "kind": "skip",
-      "slot": 22,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:23",
       "id": null,
@@ -7186,12 +7178,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": true
+    },
+    {
+      "key": "product:r6fc06acf2",
+      "id": "18123288227074159",
+      "at": "2026-12-21 20:21",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-21",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r845a962d3"
+    "form_key": "product:r6fc06acf2"
   }
 }
