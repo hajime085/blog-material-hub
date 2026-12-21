@@ -1203,18 +1203,10 @@
     "product:rb1b29fab5",
     "product:r12934c00c",
     "product:rbe7ed51dd",
-    "product:r65af34ff4"
+    "product:r65af34ff4",
+    "flash:osechi-deadline-20261221"
   ],
   "log": [
-    {
-      "key": "skip:19",
-      "id": null,
-      "at": "2026-11-05 19:20",
-      "kind": "skip",
-      "slot": 19,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:20",
       "id": null,
@@ -7157,6 +7149,23 @@
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "flash:osechi-deadline-20261221",
+      "id": "18138271567771794",
+      "at": "2026-12-21 17:21",
+      "kind": "page",
+      "slot": 17,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
       "form": "flat",
       "burst": false
     }
