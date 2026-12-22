@@ -7255,6 +7255,21 @@
       "link_arm": "site",
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "skip:17",
+      "id": null,
+      "at": "2026-12-22 17:21",
+      "kind": "skip",
+      "slot": 17,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 34,
+        "mk2_ready": 24,
+        "mk2_missing": 10
+      }
     }
   ],
   "tree_test": {
