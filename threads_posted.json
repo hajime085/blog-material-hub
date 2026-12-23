@@ -1228,18 +1228,10 @@
     "schedule:2026-W51-3",
     "product:r71c7ccfbe",
     "product:rb6c639a2e",
-    "product:ra8cc6596f"
+    "product:ra8cc6596f",
+    "product:r207dbbbf6"
   ],
   "log": [
-    {
-      "key": "skip:19",
-      "id": null,
-      "at": "2026-11-07 19:21",
-      "kind": "skip",
-      "slot": 19,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:20",
       "id": null,
@@ -7393,12 +7385,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": true
+    },
+    {
+      "key": "product:r207dbbbf6",
+      "id": "18123243667811233",
+      "at": "2026-12-23 20:40",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-23",
     "done": true,
     "target_tried": true,
-    "form_key": "product:ra8cc6596f"
+    "form_key": "product:r207dbbbf6"
   }
 }
