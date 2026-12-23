@@ -1222,18 +1222,10 @@
     "product:rd429b31ad",
     "product:r4b41a8ec7",
     "product:rf3cd56567",
-    "report:2026-12-23"
+    "report:2026-12-23",
+    "product:rea6268a48"
   ],
   "log": [
-    {
-      "key": "skip:7",
-      "id": null,
-      "at": "2026-11-07 07:21",
-      "kind": "skip",
-      "slot": 7,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:9",
       "id": null,
@@ -7333,12 +7325,29 @@
       "link_arm": null,
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "product:rea6268a48",
+      "id": "18081786956767664",
+      "at": "2026-12-23 09:21",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kitchen",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-23",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r9598a3d07"
+    "form_key": "product:rea6268a48"
   }
 }
