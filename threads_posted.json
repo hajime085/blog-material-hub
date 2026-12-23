@@ -1224,27 +1224,10 @@
     "product:rf3cd56567",
     "report:2026-12-23",
     "product:rea6268a48",
-    "feature:osechi:2026-12-24"
+    "feature:osechi:2026-12-24",
+    "schedule:2026-W51-3"
   ],
   "log": [
-    {
-      "key": "skip:12",
-      "id": null,
-      "at": "2026-11-07 12:21",
-      "kind": "skip",
-      "slot": 12,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:13",
-      "id": null,
-      "at": "2026-11-07 13:00",
-      "kind": "skip",
-      "slot": 13,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:14",
       "id": null,
@@ -7366,6 +7349,23 @@
         "mk2_ready": 21,
         "mk2_missing": 12
       }
+    },
+    {
+      "key": "schedule:2026-W51-3",
+      "id": "18162291556516056",
+      "at": "2026-12-23 19:00",
+      "kind": "schedule",
+      "slot": 19,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
