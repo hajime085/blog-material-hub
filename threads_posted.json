@@ -1226,18 +1226,10 @@
     "product:rea6268a48",
     "feature:osechi:2026-12-24",
     "schedule:2026-W51-3",
-    "product:r71c7ccfbe"
+    "product:r71c7ccfbe",
+    "product:rb6c639a2e"
   ],
   "log": [
-    {
-      "key": "skip:17",
-      "id": null,
-      "at": "2026-11-07 17:21",
-      "kind": "skip",
-      "slot": 17,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:18",
       "id": null,
@@ -7375,12 +7367,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": true
+    },
+    {
+      "key": "product:rb6c639a2e",
+      "id": "18475398007139441",
+      "at": "2026-12-23 20:20",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pet",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": true
     }
   ],
   "tree_test": {
     "date": "2026-12-23",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r71c7ccfbe"
+    "form_key": "product:rb6c639a2e"
   }
 }
