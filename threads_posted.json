@@ -7438,6 +7438,36 @@
       "link_arm": "site",
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "skip:19",
+      "id": null,
+      "at": "2026-12-24 19:20",
+      "kind": "skip",
+      "slot": 19,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 26,
+        "mk2_ready": 19,
+        "mk2_missing": 7
+      }
+    },
+    {
+      "key": "skip:20",
+      "id": null,
+      "at": "2026-12-24 20:00",
+      "kind": "skip",
+      "slot": 20,
+      "catchup": false,
+      "link": "none",
+      "why": "empty",
+      "supply": {
+        "feed": 26,
+        "mk2_ready": 19,
+        "mk2_missing": 7
+      }
     }
   ],
   "tree_test": {
