@@ -1232,18 +1232,10 @@
     "product:r207dbbbf6",
     "report:2026-12-24",
     "product:r12934c00c",
-    "product:rbe7ed51dd"
+    "product:rbe7ed51dd",
+    "product:r65af34ff4"
   ],
   "log": [
-    {
-      "key": "skip:23",
-      "id": null,
-      "at": "2026-11-07 23:21",
-      "kind": "skip",
-      "slot": 23,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:0",
       "id": null,
@@ -7424,6 +7416,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r65af34ff4",
+      "id": "18100639979648952",
+      "at": "2026-12-24 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pet",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
