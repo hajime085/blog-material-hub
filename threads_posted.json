@@ -1233,36 +1233,10 @@
     "report:2026-12-24",
     "product:r12934c00c",
     "product:rbe7ed51dd",
-    "product:r65af34ff4"
+    "product:r65af34ff4",
+    "product:r9598a3d07"
   ],
   "log": [
-    {
-      "key": "skip:0",
-      "id": null,
-      "at": "2026-11-08 00:01",
-      "kind": "skip",
-      "slot": 0,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-11-08 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:7",
-      "id": null,
-      "at": "2026-11-08 07:21",
-      "kind": "skip",
-      "slot": 7,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:9",
       "id": null,
@@ -7468,12 +7442,29 @@
         "mk2_ready": 19,
         "mk2_missing": 7
       }
+    },
+    {
+      "key": "product:r9598a3d07",
+      "id": "18076585643496275",
+      "at": "2026-12-25 07:20",
+      "kind": "product",
+      "slot": 7,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kaden",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r9598a3d07"
+    "form_key": "product:r875847375"
   }
 }
