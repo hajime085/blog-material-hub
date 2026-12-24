@@ -1231,18 +1231,10 @@
     "product:ra8cc6596f",
     "product:r207dbbbf6",
     "report:2026-12-24",
-    "product:r12934c00c"
+    "product:r12934c00c",
+    "product:rbe7ed51dd"
   ],
   "log": [
-    {
-      "key": "skip:22",
-      "id": null,
-      "at": "2026-11-07 22:00",
-      "kind": "skip",
-      "slot": 22,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:23",
       "id": null,
@@ -7415,6 +7407,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "beauty",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rbe7ed51dd",
+      "id": "18003769343825929",
+      "at": "2026-12-24 14:20",
+      "kind": "product",
+      "slot": 14,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pc",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
