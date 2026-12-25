@@ -15864,9 +15864,7 @@
     "_stashedAt": "2026-12-25"
   },
   "que-bath:10000006": {
-    "tags": [
-      "ウォッチ中"
-    ],
+    "listPrice": 2200,
     "_stashedAt": "2026-12-25"
   },
   "genki21:10000053": {
@@ -16426,6 +16424,7 @@
       "ウォッチ中",
       "送料無料"
     ],
+    "listPrice": 8269,
     "_stashedAt": "2026-12-25"
   },
   "next-online:10000140": {
@@ -23403,6 +23402,19 @@
       "ウォッチ中",
       "送料無料"
     ],
+    "_stashedAt": "2026-12-25"
+  },
+  "auc-ky-honpo:10006379": {
+    "tags": [
+      "送料無料"
+    ],
+    "listPrice": 2980,
+    "pitch_status": "pending",
+    "_stashedAt": "2026-12-25"
+  },
+  "honkakuha:10034504": {
+    "listPrice": 2970,
+    "pitch_status": "pending",
     "_stashedAt": "2026-12-25"
   }
 }
