@@ -1238,18 +1238,10 @@
     "product:r875847375",
     "product:r13bfd51d1",
     "product:rf202882a4",
-    "report:2026-12-25"
+    "report:2026-12-25",
+    "product:r1683fe294"
   ],
   "log": [
-    {
-      "key": "skip:17",
-      "id": null,
-      "at": "2026-11-08 17:21",
-      "kind": "skip",
-      "slot": 17,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:18",
       "id": null,
@@ -7494,6 +7486,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r1683fe294",
+      "id": "18137403298811527",
+      "at": "2026-12-25 20:00",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
