@@ -1236,18 +1236,10 @@
     "product:r65af34ff4",
     "product:r9598a3d07",
     "product:r875847375",
-    "product:r13bfd51d1"
+    "product:r13bfd51d1",
+    "product:rf202882a4"
   ],
   "log": [
-    {
-      "key": "skip:13",
-      "id": null,
-      "at": "2026-11-08 13:00",
-      "kind": "skip",
-      "slot": 13,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:14",
       "id": null,
@@ -7477,12 +7469,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:rf202882a4",
+      "id": "17975497424960090",
+      "at": "2026-12-25 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "beauty",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-25",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r13bfd51d1"
+    "form_key": "product:rf202882a4"
   }
 }
