@@ -1242,18 +1242,10 @@
     "product:r1683fe294",
     "product:r90f7305f2",
     "product:r914b16f10",
-    "feature:osechi:2026-12-28"
+    "feature:osechi:2026-12-28",
+    "product:r75530ba04"
   ],
   "log": [
-    {
-      "key": "skip:21",
-      "id": null,
-      "at": "2026-11-08 21:00",
-      "kind": "skip",
-      "slot": 21,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:22",
       "id": null,
@@ -7529,6 +7521,23 @@
       "logic_version": null,
       "link": "reply",
       "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r75530ba04",
+      "id": "17927538330537359",
+      "at": "2026-12-26 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
       "form": "flat",
       "burst": false
     }
