@@ -1240,18 +1240,10 @@
     "product:rf202882a4",
     "report:2026-12-25",
     "product:r1683fe294",
-    "product:r90f7305f2"
+    "product:r90f7305f2",
+    "product:r914b16f10"
   ],
   "log": [
-    {
-      "key": "skip:19",
-      "id": null,
-      "at": "2026-11-08 19:21",
-      "kind": "skip",
-      "slot": 19,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:20",
       "id": null,
@@ -7508,6 +7500,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "kaden",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r914b16f10",
+      "id": "17913424920333848",
+      "at": "2026-12-26 09:20",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kitchen",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
