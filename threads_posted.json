@@ -1247,18 +1247,10 @@
     "report:2026-12-26",
     "product:rd429b31ad",
     "product:ra8cc6596f",
-    "product:r207dbbbf6"
+    "product:r207dbbbf6",
+    "schedule:2026-W51-0"
   ],
   "log": [
-    {
-      "key": "skip:7",
-      "id": null,
-      "at": "2026-11-09 07:21",
-      "kind": "skip",
-      "slot": 7,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:9",
       "id": null,
@@ -7576,12 +7568,29 @@
       "link_arm": "site",
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "schedule:2026-W51-0",
+      "id": "18116204441579061",
+      "at": "2026-12-27 14:20",
+      "kind": "schedule",
+      "slot": 14,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-27",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rb6c639a2e"
+    "form_key": "product:rea6268a48"
   }
 }
