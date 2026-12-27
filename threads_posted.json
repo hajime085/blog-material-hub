@@ -1246,18 +1246,10 @@
     "product:r75530ba04",
     "report:2026-12-26",
     "product:rd429b31ad",
-    "product:ra8cc6596f"
+    "product:ra8cc6596f",
+    "product:r207dbbbf6"
   ],
   "log": [
-    {
-      "key": "skip:1",
-      "id": null,
-      "at": "2026-11-09 01:00",
-      "kind": "skip",
-      "slot": 1,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:7",
       "id": null,
@@ -7562,6 +7554,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "baby-toy",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r207dbbbf6",
+      "id": "18151294168606778",
+      "at": "2026-12-27 09:20",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pc",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
