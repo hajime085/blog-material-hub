@@ -1250,27 +1250,10 @@
     "product:r207dbbbf6",
     "schedule:2026-W51-0",
     "product:rea6268a48",
-    "report:2026-12-27"
+    "report:2026-12-27",
+    "report:2026-12-28"
   ],
   "log": [
-    {
-      "key": "skip:13",
-      "id": null,
-      "at": "2026-11-09 13:00",
-      "kind": "skip",
-      "slot": 13,
-      "catchup": false,
-      "link": "none"
-    },
-    {
-      "key": "skip:14",
-      "id": null,
-      "at": "2026-11-09 14:20",
-      "kind": "skip",
-      "slot": 14,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:17",
       "id": null,
@@ -7618,10 +7601,27 @@
         "mk2_ready": 10,
         "mk2_missing": 12
       }
+    },
+    {
+      "key": "report:2026-12-28",
+      "id": "17951848941363068",
+      "at": "2026-12-28 07:21",
+      "kind": "report",
+      "slot": 7,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "done": true,
     "target_tried": true,
     "form_key": "product:r71c7ccfbe"
