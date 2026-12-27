@@ -1249,18 +1249,10 @@
     "product:ra8cc6596f",
     "product:r207dbbbf6",
     "schedule:2026-W51-0",
-    "product:rea6268a48"
+    "product:rea6268a48",
+    "report:2026-12-27"
   ],
   "log": [
-    {
-      "key": "skip:12",
-      "id": null,
-      "at": "2026-11-09 12:20",
-      "kind": "skip",
-      "slot": 12,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:13",
       "id": null,
@@ -7594,12 +7586,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "report:2026-12-27",
+      "id": "18112553417571063",
+      "at": "2026-12-27 19:20",
+      "kind": "report",
+      "slot": 19,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-27",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rea6268a48"
+    "form_key": "product:r71c7ccfbe"
   }
 }
