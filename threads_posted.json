@@ -1253,18 +1253,10 @@
     "report:2026-12-27",
     "report:2026-12-28",
     "product:r71c7ccfbe",
-    "product:r12934c00c"
+    "product:r12934c00c",
+    "product:r65af34ff4"
   ],
   "log": [
-    {
-      "key": "skip:19",
-      "id": null,
-      "at": "2026-11-09 19:20",
-      "kind": "skip",
-      "slot": 19,
-      "catchup": false,
-      "link": "none"
-    },
     {
       "key": "skip:20",
       "id": null,
@@ -7636,12 +7628,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r65af34ff4",
+      "id": "17922334644263280",
+      "at": "2026-12-28 17:21",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pet",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-28",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r12934c00c"
+    "form_key": "product:r65af34ff4"
   }
 }
