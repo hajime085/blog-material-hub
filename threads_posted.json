@@ -1258,25 +1258,10 @@
     "product:r90f7305f2",
     "product:r914b16f10",
     "feature:osechi:2026-12-28",
-    "product:r472b024c2"
+    "product:r472b024c2",
+    "report:2026-12-29"
   ],
   "log": [
-    {
-      "key": "tip:07",
-      "id": "17873852895642950",
-      "at": "2026-11-10 07:20",
-      "kind": "tip",
-      "slot": 7,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "cta_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "none",
-      "link_arm": null,
-      "cta_arm": null
-    },
     {
       "key": "tip:04",
       "id": "18650874334004132",
@@ -7672,12 +7657,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "report:2026-12-29",
+      "id": "17921048331484499",
+      "at": "2026-12-29 19:21",
+      "kind": "report",
+      "slot": 19,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-29",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r472b024c2"
+    "form_key": "product:r0725416bb"
   }
 }
