@@ -1440,64 +1440,64 @@
       "note": "型カタログ T3（画像・動画が主役）の検証。前提が整うまで 待ち。始める条件がそろったら status を running にする。 started は登録日（2026-11-10）。実施開始時に実際の開始日へ直す。"
     }
   ],
-  "lastRun": "2026-12-29",
+  "lastRun": "2026-12-30",
   "snapshot": {
-    "date": "2026-12-29",
-    "posts": 353,
-    "views": 24522,
+    "date": "2026-12-30",
+    "posts": 354,
+    "views": 24779,
     "replies": 6,
     "followers": 79,
     "cuts": {
       "投稿の種類": {
-        "schedule": {
-          "n": 28,
-          "median": 95.5,
-          "mean": 124.5,
-          "max": 293
-        },
-        "tip": {
-          "n": 72,
-          "median": 4.5,
-          "mean": 6.7,
-          "max": 60
-        },
         "feature": {
           "n": 22,
-          "median": 27.0,
-          "mean": 65.4,
+          "median": 28.5,
+          "mean": 66.8,
           "max": 337
         },
+        "tip": {
+          "n": 68,
+          "median": 4.5,
+          "mean": 6.3,
+          "max": 60
+        },
         "product": {
-          "n": 190,
-          "median": 29.0,
+          "n": 193,
+          "median": 29,
           "mean": 93.1,
           "max": 1777
         },
+        "schedule": {
+          "n": 28,
+          "median": 95.5,
+          "mean": 126.5,
+          "max": 293
+        },
         "report": {
-          "n": 19,
-          "median": 8,
-          "mean": 14.2,
-          "max": 52
+          "n": 20,
+          "median": 9.0,
+          "mean": 19.4,
+          "max": 116
         },
         "page": {
           "n": 13,
           "median": 16,
-          "mean": 29.5,
-          "max": 101
+          "mean": 29.9,
+          "max": 103
         }
       },
       "リンクの位置": {
-        "none": {
-          "n": 9,
-          "median": 10,
-          "mean": 11.9,
-          "max": 40
-        },
         "reply": {
-          "n": 335,
-          "median": 20,
-          "mean": 70.6,
+          "n": 340,
+          "median": 21.0,
+          "mean": 71.0,
           "max": 1777
+        },
+        "none": {
+          "n": 4,
+          "median": 9.5,
+          "mean": 9.8,
+          "max": 15
         }
       },
       "問いの型": {
@@ -1514,17 +1514,17 @@
           "max": 13
         },
         "（なし）": {
-          "n": 181,
-          "median": 30,
-          "mean": 96.4,
+          "n": 184,
+          "median": 30.0,
+          "mean": 96.3,
           "max": 1777
         }
       },
       "入口の型": {
         "price": {
-          "n": 94,
-          "median": 41.0,
-          "mean": 118.5,
+          "n": 97,
+          "median": 40,
+          "mean": 117.5,
           "max": 1777
         },
         "look": {
@@ -1542,15 +1542,15 @@
         "scene": {
           "n": 88,
           "median": 25.5,
-          "mean": 73.7,
+          "mean": 73.9,
           "max": 462
         }
       },
       "売場": {
         "pc": {
-          "n": 34,
-          "median": 16.0,
-          "mean": 104.1,
+          "n": 35,
+          "median": 17,
+          "mean": 107.0,
           "max": 1777
         },
         "food": {
@@ -1560,72 +1560,60 @@
           "max": 692
         },
         "kitchen": {
-          "n": 11,
-          "median": 16,
-          "mean": 35.9,
+          "n": 12,
+          "median": 17.5,
+          "mean": 35.2,
           "max": 154
         },
         "kaden": {
           "n": 21,
           "median": 28,
-          "mean": 72.5,
-          "max": 312
+          "mean": 72.6,
+          "max": 313
         },
         "fashion": {
           "n": 43,
           "median": 25,
-          "mean": 43.2,
+          "mean": 43.3,
           "max": 225
         },
         "baby-toy": {
-          "n": 9,
-          "median": 58,
-          "mean": 123.7,
-          "max": 314
+          "n": 10,
+          "median": 56.5,
+          "mean": 113.6,
+          "max": 319
         },
         "beauty": {
           "n": 13,
-          "median": 50,
-          "mean": 79.6,
+          "median": 51,
+          "mean": 80.1,
           "max": 276
         },
         "pet": {
           "n": 14,
           "median": 270.0,
-          "mean": 338.1,
+          "mean": 338.5,
           "max": 681
         }
       },
       "時刻（豆知識）": {
-        "0": {
-          "n": 1,
-          "median": 40,
-          "mean": 40.0,
-          "max": 40
-        },
-        "1": {
-          "n": 1,
-          "median": 1,
-          "mean": 1.0,
-          "max": 1
-        },
-        "7": {
-          "n": 21,
-          "median": 3,
-          "mean": 6.5,
-          "max": 60
-        },
-        "9": {
-          "n": 5,
-          "median": 6,
-          "mean": 7.0,
-          "max": 14
-        },
         "19": {
           "n": 5,
           "median": 10,
           "mean": 11.8,
           "max": 19
+        },
+        "7": {
+          "n": 20,
+          "median": 3.5,
+          "mean": 6.8,
+          "max": 60
+        },
+        "9": {
+          "n": 4,
+          "median": 5.0,
+          "mean": 5.2,
+          "max": 9
         },
         "14": {
           "n": 5,
@@ -1660,33 +1648,33 @@
           "max": 692
         },
         "9": {
-          "n": 30,
-          "median": 17.5,
-          "mean": 43.3,
+          "n": 31,
+          "median": 19,
+          "mean": 48.6,
           "max": 225
         },
         "14": {
           "n": 13,
-          "median": 23,
-          "mean": 174.0,
+          "median": 24,
+          "mean": 174.2,
           "max": 1777
         },
         "17": {
-          "n": 19,
-          "median": 68,
-          "mean": 152.0,
-          "max": 596
+          "n": 20,
+          "median": 50.5,
+          "mean": 145.9,
+          "max": 600
         },
         "19": {
           "n": 9,
           "median": 35,
-          "mean": 62.6,
+          "mean": 62.7,
           "max": 291
         },
         "7": {
-          "n": 17,
-          "median": 70,
-          "mean": 104.4,
+          "n": 18,
+          "median": 62.0,
+          "mean": 99.9,
           "max": 375
         },
         "21": {
@@ -1699,13 +1687,8 @@
     },
     "linkClicks7d": {
       "direct": 0,
-      "site": 49,
+      "site": 42,
       "byDay": [
-        {
-          "date": "2026-12-22",
-          "direct": 0,
-          "site": 36
-        },
         {
           "date": "2026-12-23",
           "direct": 0,
@@ -1735,6 +1718,11 @@
           "date": "2026-12-28",
           "direct": 0,
           "site": 1
+        },
+        {
+          "date": "2026-12-29",
+          "direct": 0,
+          "site": 0
         }
       ]
     }
