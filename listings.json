@@ -37,30 +37,29 @@
         "postedAt": "2026-12-26",
         "bumpedAt": "2026-12-26T00:00:00",
         "lastSeen": "2026-12-29",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 5,
           "start": "2026-12-25 20:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2026-12-29T07:31:45",
+          "fetchedAt": "2026-12-29T16:31:37",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:31:45"
+          "checkedAt": "2026-12-29T16:31:37"
         },
         "marketing": {
-          "ask": "イヤホン、ワイヤレス派？ 有線も持ってる派？",
-          "body": "カナル型の有線イヤホンです。プラグはL字型で、iPhoneとAndroidに対応します。",
+          "body": "カナル型の有線イヤホン。プラグは3.5mmのL字型で、重低音タイプです。",
           "features": [
-            "カナル型の有線イヤホン",
-            "L字プラグ",
-            "iPhone・Android対応",
+            "カナル型",
+            "3.5mm L字プラグ",
+            "重低音タイプ",
             "送料無料"
           ],
-          "hook": "ワイヤレスの充電、切れた日に限って代わりがないんだよね",
-          "hook_type": "scene",
-          "name": "有線イヤホン（カナル型）",
-          "note": "充電がいらないから、カバンの予備に1つ",
-          "problem": "ワイヤレスイヤホンの充電が切れた日に限って、代わりがなくて困る",
-          "target": "通勤・通学でイヤホンを使う人"
+          "hook": "カナル型の有線イヤホン、観測60日で一番安い今が22%引き",
+          "hook_type": "price",
+          "name": "有線イヤホン revol（カナル型）",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "problem": "イヤホンの買い替え・予備",
+          "target": "有線イヤホンを使う人"
         },
         "captionAuto": true
       }
@@ -622,9 +621,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:27:07",
+          "fetchedAt": "2026-12-29T16:27:09",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:27:07"
+          "checkedAt": "2026-12-29T16:27:09"
         },
         "captionAuto": true,
         "marketing": {
@@ -2104,9 +2103,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:31:00",
+          "fetchedAt": "2026-12-29T16:30:55",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:31:00"
+          "checkedAt": "2026-12-29T16:30:55"
         },
         "captionAuto": true,
         "marketing": {
@@ -2222,9 +2221,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:28:41",
+          "fetchedAt": "2026-12-29T16:28:40",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:41"
+          "checkedAt": "2026-12-29T16:28:40"
         },
         "captionAuto": true,
         "marketing": {
@@ -2476,9 +2475,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:32:51",
+          "fetchedAt": "2026-12-29T16:32:42",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:32:51"
+          "checkedAt": "2026-12-29T16:32:42"
         },
         "listPrice": 1599,
         "priceBasis": "history",
@@ -2697,9 +2696,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:34:51",
+          "fetchedAt": "2026-12-29T16:34:38",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:34:51"
+          "checkedAt": "2026-12-29T16:34:38"
         },
         "captionAuto": true
       }
@@ -2729,9 +2728,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:28:41",
+          "fetchedAt": "2026-12-29T16:28:40",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:41"
+          "checkedAt": "2026-12-29T16:28:40"
         },
         "listPrice": 5380,
         "priceBasis": "history",
@@ -3290,44 +3289,44 @@
       "id": "r682b6fbf6",
       "listed_on": "2026-12-14",
       "theme": "kaden",
-      "last_seen": "2026-12-28",
-      "snapshot_updated": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "snapshot_updated": "2026-12-29",
       "snapshot": {
         "id": "r682b6fbf6",
         "category": "kaden",
         "title": "超音波 アイロン トリートメント ヘアアイロン 【ヤーマン公式】《シャインプロ HC21》 グレージュ…",
-        "rawTitle": "超音波 アイロン トリートメント ヘアアイロン 【ヤーマン公式】《シャインプロ HC21》 グレージュ ｜ヘアケア 浸透 LED 温熱 防水仕様 お風呂 コードレス ヘアカラー インバス アウトバス プレゼント ギフト 女性",
-        "price": 27500,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ya-man/cabinet/square500/ytj_hair/r2110a/r2110a_img01_2510.jpg?_ex=600x600",
+        "rawTitle": "【50%オフ★12/29 14:00から1/4 23:59まで】超音波 アイロン トリートメント ヘアアイロン 【ヤーマン公式】《シャインプロ HC21》 グレージュ ｜ヘアケア 浸透 LED 温熱 防水仕様 お風呂 コードレス ヘアカラー インバス アウトバス プレゼント ギフト 女性",
+        "price": 13750,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ya-man/cabinet/06031355/ny/r2110a-ny50off.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ruto7.jeifo418.g00ruto7.jeifp95e/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fya-man%2Fr2110a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fya-man%2Fi%2F10002464%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "ヤーマン公式ストア楽天市場店",
         "reviewAverage": 4.35,
-        "reviewCount": 5004,
+        "reviewCount": 5005,
         "itemCode": "ya-man:10002464",
         "genreId": "509412",
-        "startTime": "",
-        "endTime": "",
-        "listPrice": 27500,
-        "priceBasis": null,
-        "caption": "観測42日の中央値27,500円のところ27,500円。いまが観測期間の最安値です。",
-        "points": [],
-        "description": "",
-        "tags": [
-          "送料無料"
-        ],
-        "unitNote": null,
-        "postedAt": "2026-12-28",
-        "bumpedAt": "2026-12-28T00:00:00",
-        "lastSeen": "2026-12-28",
-        "pitch_status": "pending",
+        "startTime": "2026-12-29 14:00",
+        "endTime": "2027-01-04 23:59",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-28T11:34:43",
+          "fetchedAt": "2026-12-29T16:28:25",
           "status": "ok",
-          "checkedAt": "2026-12-28T11:34:43"
+          "checkedAt": "2026-12-29T16:28:25"
         },
+        "listPrice": 27500,
+        "priceBasis": "history",
+        "caption": "観測43日の中央値27,500円のところ13,750円。いまが観測期間の最安値です。",
+        "tags": [
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-12-29",
+        "bumpedAt": "2026-12-29T16:28:42",
+        "lastSeen": "2026-12-29",
+        "pitch_status": "pending",
         "captionAuto": true
       }
     },
@@ -3445,9 +3444,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:28:41",
+          "fetchedAt": "2026-12-29T16:28:40",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:41"
+          "checkedAt": "2026-12-29T16:28:40"
         },
         "listPrice": 2580,
         "priceBasis": "history",
@@ -3504,9 +3503,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:29:13",
+          "fetchedAt": "2026-12-29T16:29:11",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:29:13"
+          "checkedAt": "2026-12-29T16:29:11"
         },
         "listPrice": 3980,
         "priceBasis": "history",
@@ -3554,7 +3553,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l7.jeifoe7b.g00qb0l7.jeifp104/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fwin20oct27h03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015766%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "インテリアショップ roomy",
         "reviewAverage": 4.69,
-        "reviewCount": 24756,
+        "reviewCount": 24761,
         "itemCode": "roomy:10015766",
         "genreId": "565076",
         "startTime": "",
@@ -3576,9 +3575,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-29T07:28:23",
+          "fetchedAt": "2026-12-29T16:28:22",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:23"
+          "checkedAt": "2026-12-29T16:28:22"
         }
       },
       "axis": "point",
@@ -3600,7 +3599,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pz5q7.jeifod77.g00pz5q7.jeifpbfd/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2Frclt-cc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10002910%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "セレクトショップ・AQUA(アクア)",
         "reviewAverage": 4.64,
-        "reviewCount": 15858,
+        "reviewCount": 15859,
         "itemCode": "importshopaqua:10002910",
         "genreId": "212416",
         "listPrice": null,
@@ -3626,9 +3625,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-29T07:28:23",
+          "fetchedAt": "2026-12-29T16:28:22",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:23"
+          "checkedAt": "2026-12-29T16:28:22"
         }
       },
       "axis": "point",
@@ -3712,7 +3711,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q57p7.jeifo93c.g00q57p7.jeifp069/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmishin-shop%2Fms201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmishin-shop%2Fi%2F10000156%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "ミシン買うならミシンジャパン",
         "reviewAverage": 4.56,
-        "reviewCount": 43357,
+        "reviewCount": 43359,
         "itemCode": "mishin-shop:10000156",
         "genreId": "212607",
         "startTime": "",
@@ -3734,9 +3733,9 @@
           "rate": 5,
           "start": "2026-12-24 14:00",
           "end": "2027-01-09 11:59",
-          "fetchedAt": "2026-12-29T07:28:35",
+          "fetchedAt": "2026-12-29T16:28:34",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:35"
+          "checkedAt": "2026-12-29T16:28:34"
         }
       },
       "axis": "point",
@@ -3887,9 +3886,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:28:12",
+          "fetchedAt": "2026-12-29T16:28:13",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:12"
+          "checkedAt": "2026-12-29T16:28:13"
         },
         "listPrice": 580,
         "priceBasis": "history",
@@ -3945,9 +3944,9 @@
           "rate": 10,
           "start": "2026-12-16 10:00",
           "end": "2026-12-31 11:59",
-          "fetchedAt": "2026-12-29T07:34:23",
+          "fetchedAt": "2026-12-29T16:34:09",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:34:23"
+          "checkedAt": "2026-12-29T16:34:09"
         },
         "listPrice": 2330,
         "priceBasis": "history",
@@ -4282,16 +4281,31 @@
         "postedAt": "2026-12-20",
         "bumpedAt": "2026-12-20T00:00:00",
         "lastSeen": "2026-12-29",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:28:53",
+          "fetchedAt": "2026-12-29T16:28:51",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:53"
+          "checkedAt": "2026-12-29T16:28:51"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "body": "ラブブ用のケース。キーホルダー・バッグチャームとしてバッグに付けられるタイプで、リボンの飾り付きです。",
+          "features": [
+            "ラブブ用ケース",
+            "キーホルダー・バッグチャーム型",
+            "リボン付き",
+            "送料無料"
+          ],
+          "hook": "ラブブ用のケース、観測40日で一番安い今が21%引き",
+          "hook_type": "price",
+          "name": "ラブブ用ケース（バッグチャーム）",
+          "note": "観測40日で、いまが一番安いタイミングです。",
+          "problem": "ラブブの持ち歩き用ケース探し",
+          "target": "ラブブを持ち歩く人"
+        }
       }
     },
     {
@@ -4450,28 +4464,29 @@
         "postedAt": "2026-12-28",
         "bumpedAt": "2026-12-28T00:00:00",
         "lastSeen": "2026-12-29",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:33:49",
+          "fetchedAt": "2026-12-29T16:33:37",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:33:49"
+          "checkedAt": "2026-12-29T16:33:37"
         },
         "marketing": {
-          "ask": "ブラトップ、冬のインナーにも使ってる？",
-          "body": "カップ付きのブラトップキャミソールで、オールインワンタイプのインナー",
+          "body": "カップが縫い付けられたブラトップ。ブラを別に着けずに着られるインナーで、ナイトブラとしても使えます。",
           "features": [
-            "カップ付きブラトップ",
-            "キャミソールタイプ"
+            "カップ付きでブラ不要",
+            "昼も夜も着られる",
+            "脇高の設計",
+            "送料無料"
           ],
-          "hook": "カップ付きインナーの買い足し候補だよ。1枚で済むインナー、枚数そろえてる？",
-          "hook_type": "scene",
-          "name": "ブラトップ キャミソール（カップ付き）",
-          "note": "スーパーSALE中に価格を確かめたところだった",
-          "problem": "インナーは消耗品なのに、買い足しの優先度が下がりがち",
-          "target": "カップ付きインナーを探す人"
+          "hook": "カップ付きのブラトップ、観測60日で一番安い今が25%引き",
+          "hook_type": "price",
+          "name": "ブラトップ カップ付きインナー",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "problem": "インナーの買い足し",
+          "target": "カップ付きインナーを使う人"
         }
       }
     },
@@ -4500,9 +4515,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:34:28",
+          "fetchedAt": "2026-12-29T16:34:14",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:34:28"
+          "checkedAt": "2026-12-29T16:34:14"
         },
         "listPrice": 9460,
         "priceBasis": "history",
@@ -4516,8 +4531,23 @@
         "postedAt": "2026-12-21",
         "bumpedAt": "2026-12-21T19:34:16",
         "lastSeen": "2026-12-29",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "body": "スチール製のハンガーラック。アイリスオーヤマのメタルラックで、幅は91cmです。",
+          "features": [
+            "アイリスオーヤマのメタルラック",
+            "幅91cm",
+            "スチール製",
+            "送料無料"
+          ],
+          "hook": "幅91cmのハンガーラック、観測43日で一番安い今が37%引き",
+          "hook_type": "price",
+          "name": "ハンガーラック メタルラック 幅91cm",
+          "note": "観測43日で、いまが一番安いタイミングです。",
+          "problem": "服の掛け場所の不足",
+          "target": "衣類の収納を増やしたい人"
+        }
       }
     },
     {
@@ -4553,16 +4583,31 @@
         "postedAt": "2026-12-23",
         "bumpedAt": "2026-12-23T00:00:00",
         "lastSeen": "2026-12-29",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:34:45",
+          "fetchedAt": "2026-12-29T16:34:31",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:34:45"
+          "checkedAt": "2026-12-29T16:34:31"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "body": "すき家の牛丼の具の冷凍ストック。20パックセットで、レンジで温めるタイプです。",
+          "features": [
+            "すき家の牛丼の具",
+            "20パックセット",
+            "冷凍食品・レンジ調理",
+            "送料無料"
+          ],
+          "hook": "すき家の牛丼の具20パック、観測50日で一番安い今が26%引き",
+          "hook_type": "price",
+          "name": "すき家 牛丼の具 20パックセット",
+          "note": "観測50日で、いまが一番安いタイミングです。",
+          "problem": "ごはんを作れない日の備え",
+          "target": "冷凍ストックを置く家庭"
+        }
       }
     },
     {
@@ -4718,7 +4763,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plxi7.jeifo1f4.g00plxi7.jeifp55b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F4562129938344-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcrops%2Fi%2F10008581%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "会津CROPS米直販・楽天市場店",
         "reviewAverage": 4.79,
-        "reviewCount": 9966,
+        "reviewCount": 9970,
         "itemCode": "jcrops:10008581",
         "genreId": "201184",
         "startTime": "",
@@ -4727,9 +4772,9 @@
           "rate": 7,
           "start": "2026-12-25 00:00",
           "end": "2026-12-31 23:59",
-          "fetchedAt": "2026-12-29T07:27:41",
+          "fetchedAt": "2026-12-29T16:27:42",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:27:41"
+          "checkedAt": "2026-12-29T16:27:42"
         },
         "listPrice": 2799,
         "priceBasis": "history",
@@ -4782,16 +4827,32 @@
         "postedAt": "2026-12-25",
         "bumpedAt": "2026-12-25T00:00:00",
         "lastSeen": "2026-12-29",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:33:22",
+          "fetchedAt": "2026-12-29T16:33:12",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:33:22"
+          "checkedAt": "2026-12-29T16:33:12"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "body": "汗染み防止とUVカットのTシャツ。生地は綿100%で、サイズはMから3Lまであります。",
+          "features": [
+            "汗染み防止",
+            "UVカット",
+            "綿100%",
+            "M／L／LL／3Lのサイズ展開",
+            "送料無料"
+          ],
+          "hook": "汗染み防止のTシャツ、観測60日で一番安い今が29%引き",
+          "hook_type": "price",
+          "name": "汗染み防止Tシャツ（綿100%）",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "problem": "Tシャツの買い替え",
+          "target": "汗染みが気になる季節のTシャツを探す人"
+        }
       }
     },
     {
@@ -4810,7 +4871,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pqec7.jeifo156.g00pqec7.jeifp286/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-zakkamania%2F32665-1800699%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-zakkamania%2Fi%2F10082500%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "イーザッカマニアストアーズ",
         "reviewAverage": 4.35,
-        "reviewCount": 3229,
+        "reviewCount": 3230,
         "itemCode": "e-zakkamania:10082500",
         "genreId": "303656",
         "startTime": "2026-12-24 18:00",
@@ -4832,9 +4893,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:33:24",
+          "fetchedAt": "2026-12-29T16:33:13",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:33:24"
+          "checkedAt": "2026-12-29T16:33:13"
         },
         "captionAuto": true
       }
@@ -4864,9 +4925,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-29T07:33:25",
+          "fetchedAt": "2026-12-29T16:33:15",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:33:25"
+          "checkedAt": "2026-12-29T16:33:15"
         },
         "listPrice": 1790,
         "priceBasis": "history",
@@ -4880,8 +4941,23 @@
         "postedAt": "2026-12-24",
         "bumpedAt": "2026-12-24T16:33:21",
         "lastSeen": "2026-12-29",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "body": "半袖のカットソー。サイズはMから3Lまであり、体型カバーのデザインです。",
+          "features": [
+            "半袖カットソー",
+            "M／L／LL／3Lのサイズ展開",
+            "体型カバーのデザイン",
+            "送料無料"
+          ],
+          "hook": "半袖カットソー、観測60日で一番安い今が37%引き",
+          "hook_type": "price",
+          "name": "半袖カットソー",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "problem": "夏のトップスの買い足し",
+          "target": "半袖トップスを探す人"
+        }
       }
     },
     {
@@ -4900,7 +4976,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plxi7.jeifo1f4.g00plxi7.jeifp55b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F10001511%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcrops%2Fi%2F10001511%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "会津CROPS米直販・楽天市場店",
         "reviewAverage": 4.75,
-        "reviewCount": 22257,
+        "reviewCount": 22258,
         "itemCode": "jcrops:10001511",
         "genreId": "201184",
         "startTime": "",
@@ -4922,9 +4998,9 @@
           "rate": 7,
           "start": "2026-12-25 00:00",
           "end": "2026-12-31 23:59",
-          "fetchedAt": "2026-12-29T07:27:41",
+          "fetchedAt": "2026-12-29T16:27:42",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:27:41"
+          "checkedAt": "2026-12-29T16:27:42"
         },
         "captionAuto": true
       },
@@ -4947,7 +5023,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plxi7.jeifo1f4.g00plxi7.jeifp55b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F677723%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcrops%2Fi%2F10000347%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "会津CROPS米直販・楽天市場店",
         "reviewAverage": 4.71,
-        "reviewCount": 40037,
+        "reviewCount": 40039,
         "itemCode": "jcrops:10000347",
         "genreId": "201184",
         "startTime": "",
@@ -4969,9 +5045,9 @@
           "rate": 7,
           "start": "2026-12-25 00:00",
           "end": "2026-12-31 23:59",
-          "fetchedAt": "2026-12-29T07:34:45",
+          "fetchedAt": "2026-12-29T16:34:31",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:34:45"
+          "checkedAt": "2026-12-29T16:34:31"
         },
         "captionAuto": true
       },
@@ -5098,7 +5174,7 @@
         "title": "加湿器 特許取得 大容量 6.5L ハイブリッド 上から給水 W除菌 UV除菌機能 最大19畳…",
         "rawTitle": "[P15倍／1月3日まで] [レビュー6100件超／高評価4.37点] 加湿器 特許取得 大容量 6.5L ハイブリッド 上から給水 W除菌 UV除菌機能 最大19畳 最大加湿700ml/h ハイブリッド式 約100℃加熱 上部給水式加湿器 ハイブリッド加湿器 乾燥対策 寝室 アロマ 節電",
         "price": 12999,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dondon/cabinet/sku02/jxh003j_wh.jpg?_ex=600x600",
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dondon/cabinet/jxh003j_11.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qqpq7.jeifo37e.g00qqpq7.jeifp771/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdondon%2Fjxh-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdondon%2Fi%2F10005072%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "モダンデコ",
         "reviewAverage": 4.36,
@@ -5111,9 +5187,9 @@
           "rate": 15,
           "start": "2026-12-26 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2026-12-29T07:28:24",
+          "fetchedAt": "2026-12-29T16:28:24",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:28:24"
+          "checkedAt": "2026-12-29T16:28:24"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5202,9 +5278,9 @@
           "rate": 20,
           "start": "2026-12-28 14:00",
           "end": "2026-12-30 06:59",
-          "fetchedAt": "2026-12-29T07:31:05",
+          "fetchedAt": "2026-12-29T16:30:59",
           "status": "ok",
-          "checkedAt": "2026-12-29T07:31:05"
+          "checkedAt": "2026-12-29T16:30:59"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5223,20 +5299,111 @@
       },
       "axis": "point",
       "point_end": "2026-12-30T06:59:00+09:00"
+    },
+    {
+      "id": "r1d7b1c3b4",
+      "listed_on": "2026-12-29",
+      "theme": null,
+      "last_seen": "2026-12-29",
+      "snapshot_updated": "2026-12-29",
+      "snapshot": {
+        "id": "r1d7b1c3b4",
+        "category": "kaden",
+        "title": "ヘアアイロン ストレート アイロン 2way 【ヤーマン公式】《スムースアイロンフォトイオン…",
+        "rawTitle": "【P10倍★12/29 14:00から1/4 23:59まで】ヘアアイロン ストレート アイロン 2way 【ヤーマン公式】《スムースアイロンフォトイオン プラス》｜ヘアケア 保水ヘアアイロン 低温 キープ ダメージ ヘアアレンジ ワンカール カラー退色抑制 プレゼント 女性",
+        "price": 24200,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ya-man/cabinet/06031355/ny/r2207b-ny10x.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ruto7.jeifo418.g00ruto7.jeifp95e/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fya-man%2Fr2207b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fya-man%2Fi%2F10002535%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "ヤーマン公式ストア楽天市場店",
+        "reviewAverage": 4.59,
+        "reviewCount": 3670,
+        "itemCode": "ya-man:10002535",
+        "genreId": "562667",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 10,
+          "start": "2026-12-29 14:00",
+          "end": "2027-01-04 23:59",
+          "fetchedAt": "2026-12-29T16:28:28",
+          "status": "ok",
+          "checkedAt": "2026-12-29T16:28:28"
+        },
+        "listPrice": null,
+        "priceBasis": null,
+        "caption": "ヤーマンのヘアアイロンは11/25限定でショップポイント10倍。獲得目安は約2,200ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-20",
+        "bumpedAt": "2026-11-20T00:00:00",
+        "lastSeen": "2026-12-29"
+      },
+      "axis": "point",
+      "point_end": "2027-01-04T23:59:00+09:00"
+    },
+    {
+      "id": "ra5563bec4",
+      "listed_on": "2026-12-29",
+      "theme": null,
+      "last_seen": "2026-12-29",
+      "snapshot_updated": "2026-12-29",
+      "snapshot": {
+        "id": "ra5563bec4",
+        "category": "food",
+        "title": "ワインセット 2015年 2016年 ボルドー 当り年 3本セット ギフト お年賀 新春 プレゼント…",
+        "rawTitle": "【送料無料】ワインセット 2015年 2016年 ボルドー 当り年 3本セット ギフト お年賀 新春 プレゼント 赤ワイン ビッグ・ヴィンテージ ソムリエ厳選 御祝 誕生日 送別 記念日 第104弾【Pup】",
+        "price": 5918,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tamaki-web/cabinet/dragee35/104bigvt3hon-kago1.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q08z7.jeifo818.g00q08z7.jeifp690/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftamaki-web%2F1494679%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftamaki-web%2Fi%2F10003465%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "ワインショップ ドラジェ",
+        "reviewAverage": 4.36,
+        "reviewCount": 2119,
+        "itemCode": "tamaki-web:10003465",
+        "genreId": "567661",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2026-12-29 12:00",
+          "end": "2027-01-06 11:59",
+          "fetchedAt": "2026-12-29T16:27:12",
+          "status": "ok",
+          "checkedAt": "2026-12-29T16:27:12"
+        },
+        "listPrice": null,
+        "priceBasis": null,
+        "caption": "12月5日までの期間限定でショップポイント5倍。獲得目安は約269ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-20",
+        "bumpedAt": "2026-11-20T00:00:00",
+        "lastSeen": "2026-12-29",
+        "captionAuto": true
+      },
+      "axis": "point",
+      "point_end": "2027-01-06T11:59:00+09:00"
     }
   ],
   "automation": {
-    "applied_at": "2026-12-29T07:35:26+09:00",
-    "products_count": 1083,
-    "history_entries": 428510,
+    "applied_at": "2026-12-29T16:35:11+09:00",
+    "products_count": 1073,
+    "history_entries": 428506,
     "added": [],
-    "expired": [
-      "r1683fe294",
-      "r75530ba04",
-      "rcff52e306",
-      "rea8390b8f"
+    "expired": [],
+    "point_added": [
+      "r1d7b1c3b4",
+      "ra5563bec4"
     ],
-    "point_added": [],
     "point_expired": [],
     "forced": false
   }
