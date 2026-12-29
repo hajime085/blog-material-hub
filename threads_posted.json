@@ -1255,25 +1255,10 @@
     "product:r71c7ccfbe",
     "product:r12934c00c",
     "product:r65af34ff4",
-    "product:r90f7305f2"
+    "product:r90f7305f2",
+    "product:r914b16f10"
   ],
   "log": [
-    {
-      "key": "schedule:2026-W45-1",
-      "id": "18131556862835523",
-      "at": "2026-11-09 23:20",
-      "kind": "schedule",
-      "slot": 23,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "cta_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "none",
-      "link_arm": null,
-      "cta_arm": null
-    },
     {
       "key": "tip:26",
       "id": "18140350777711730",
@@ -7666,12 +7651,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r914b16f10",
+      "id": "18122764124327782",
+      "at": "2026-12-29 09:21",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kitchen",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-29",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r90f7305f2"
+    "form_key": "product:r914b16f10"
   }
 }
