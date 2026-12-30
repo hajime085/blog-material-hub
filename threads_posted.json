@@ -1266,24 +1266,10 @@
     "schedule:2026-W52-3",
     "product:r8c04efa77",
     "report:2026-12-30",
-    "product:rf202882a4"
+    "product:rf202882a4",
+    "product:rea6268a48"
   ],
   "log": [
-    {
-      "key": "product:r841f65348",
-      "id": "17891982741686458",
-      "at": "2026-11-11 14:20",
-      "kind": "product",
-      "slot": 14,
-      "catchup": false,
-      "cap": true,
-      "hook_type": "look",
-      "ask_type": "choice",
-      "category": "kitchen",
-      "logic_version": "pattern_v3",
-      "link": "reply",
-      "link_arm": "direct"
-    },
     {
       "key": "product:rb482690c5",
       "id": "18119225078036327",
@@ -7694,10 +7680,27 @@
       "link_arm": "site",
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "product:rea6268a48",
+      "id": "18167536342497096",
+      "at": "2026-12-31 07:21",
+      "kind": "product",
+      "slot": 7,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kitchen",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "done": true,
     "target_tried": true,
     "form_key": "product:rd429b31ad"
