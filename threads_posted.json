@@ -1263,24 +1263,10 @@
     "product:r0725416bb",
     "product:r8a34f9f95",
     "product:r4a1673064",
-    "schedule:2026-W52-3"
+    "schedule:2026-W52-3",
+    "product:r8c04efa77"
   ],
   "log": [
-    {
-      "key": "product:red6052d5f",
-      "id": "18106905209326812",
-      "at": "2026-11-10 20:20",
-      "kind": "product",
-      "slot": 20,
-      "catchup": false,
-      "cap": true,
-      "hook_type": "price",
-      "ask_type": "choice",
-      "category": "pc",
-      "logic_version": "pattern_v3",
-      "link": "reply",
-      "link_arm": "site"
-    },
     {
       "key": "tip:29",
       "id": "18171962413484235",
@@ -7683,6 +7669,23 @@
       "logic_version": null,
       "link": "reply",
       "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r8c04efa77",
+      "id": "18346026649273759",
+      "at": "2026-12-30 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "fashion",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
       "form": "flat",
       "burst": false
     }
