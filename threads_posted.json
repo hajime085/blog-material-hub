@@ -1265,24 +1265,10 @@
     "product:r4a1673064",
     "schedule:2026-W52-3",
     "product:r8c04efa77",
-    "report:2026-12-30"
+    "report:2026-12-30",
+    "product:rf202882a4"
   ],
   "log": [
-    {
-      "key": "product:rd429b31ad",
-      "id": "18109893509260654",
-      "at": "2026-11-11 09:20",
-      "kind": "product",
-      "slot": 9,
-      "catchup": false,
-      "cap": true,
-      "hook_type": "look",
-      "ask_type": "usage",
-      "category": "food",
-      "logic_version": "pattern_v3",
-      "link": "reply",
-      "link_arm": "site"
-    },
     {
       "key": "product:r841f65348",
       "id": "17891982741686458",
@@ -7689,6 +7675,23 @@
       "logic_version": null,
       "link": "reply",
       "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:rf202882a4",
+      "id": "18001907187052713",
+      "at": "2026-12-30 20:00",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "beauty",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
       "form": "flat",
       "burst": false
     }
