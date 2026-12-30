@@ -1261,24 +1261,10 @@
     "product:r472b024c2",
     "report:2026-12-29",
     "product:r0725416bb",
-    "product:r8a34f9f95"
+    "product:r8a34f9f95",
+    "product:r4a1673064"
   ],
   "log": [
-    {
-      "key": "feature:osechi:2026-11-30",
-      "id": "18083479826355673",
-      "at": "2026-11-10 17:20",
-      "kind": "feature",
-      "slot": 17,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "ask_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "reply",
-      "link_arm": null
-    },
     {
       "key": "tip:31",
       "id": "17966022012229314",
@@ -7674,6 +7660,23 @@
       "hook_type": "price",
       "ask_type": null,
       "category": "baby-toy",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r4a1673064",
+      "id": "18024169448961043",
+      "at": "2026-12-30 09:20",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pc",
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
