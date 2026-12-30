@@ -1262,24 +1262,10 @@
     "report:2026-12-29",
     "product:r0725416bb",
     "product:r8a34f9f95",
-    "product:r4a1673064"
+    "product:r4a1673064",
+    "schedule:2026-W52-3"
   ],
   "log": [
-    {
-      "key": "tip:31",
-      "id": "17966022012229314",
-      "at": "2026-11-10 19:20",
-      "kind": "tip",
-      "slot": 19,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "ask_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "none",
-      "link_arm": null
-    },
     {
       "key": "product:red6052d5f",
       "id": "18106905209326812",
@@ -7680,6 +7666,23 @@
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "schedule:2026-W52-3",
+      "id": "18021888284994553",
+      "at": "2026-12-30 14:20",
+      "kind": "schedule",
+      "slot": 14,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
       "form": "flat",
       "burst": false
     }
