@@ -5,66 +5,6 @@
   "generated_by": "stream-model seed 2026-11-11（curated.json の feed 16件から移行。listed_on は curated.json の git 履歴で各商品が初めて feed に現れたコミットの日付。プール外の商品の snapshot は products.json のgit 履歴から最後に残っていた版を復元した）",
   "listings": [
     {
-      "id": "r4a1673064",
-      "listed_on": "2026-12-01",
-      "theme": "pc",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
-      "snapshot": {
-        "id": "r4a1673064",
-        "category": "pc",
-        "title": "イヤホン 有線 有線イヤホン revol 重低音 高音質 カナル型 3.5mm おしゃれ かわいい…",
-        "rawTitle": "【1/3まで限定★1,000円ポッキリ】イヤホン 有線 有線イヤホン revol 重低音 高音質 カナル型 3.5mm おしゃれ かわいい 買い回り 送料無料",
-        "price": 1000,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/axes0317/cabinet/06759928/09165496/2026_revol/imgrc0112977803.jpg?_ex=600x600",
-        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sub77.jeifo893.g00sub77.jeifp57d/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faxes0317%2Frevol%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faxes0317%2Fi%2F10000002%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
-        "shop": "AXES LAND公式 楽天市場店",
-        "reviewAverage": 4.38,
-        "reviewCount": 1718,
-        "itemCode": "axes0317:10000002",
-        "genreId": "502835",
-        "startTime": "",
-        "endTime": "",
-        "listPrice": 1280,
-        "priceBasis": "history",
-        "caption": "観測60日の中央値1,280円のところ1,000円。いまが観測期間の最安値です。",
-        "points": [],
-        "description": "",
-        "tags": [
-          "送料無料"
-        ],
-        "unitNote": null,
-        "postedAt": "2026-12-26",
-        "bumpedAt": "2026-12-26T00:00:00",
-        "lastSeen": "2026-12-31",
-        "pitch_status": "ready",
-        "pointInfo": {
-          "rate": 5,
-          "start": "2026-12-25 20:00",
-          "end": "2027-01-03 23:59",
-          "fetchedAt": "2026-12-31T21:25:54",
-          "status": "ok",
-          "checkedAt": "2026-12-31T21:25:54"
-        },
-        "marketing": {
-          "body": "カナル型の有線イヤホン。プラグは3.5mmのL字型で、重低音タイプです。",
-          "features": [
-            "カナル型",
-            "3.5mm L字プラグ",
-            "重低音タイプ",
-            "送料無料"
-          ],
-          "hook": "カナル型の有線イヤホン、観測60日で一番安い今が22%引き",
-          "hook_type": "price",
-          "name": "有線イヤホン revol（カナル型）",
-          "note": "観測60日で、いまが一番安いタイミングです。",
-          "problem": "イヤホンの買い替え・予備",
-          "target": "有線イヤホンを使う人"
-        },
-        "captionAuto": true
-      }
-    },
-    {
       "id": "r0405fd331",
       "listed_on": "2026-12-02",
       "theme": "pc",
@@ -186,8 +126,8 @@
       "id": "r2f4220434",
       "listed_on": "2026-12-02",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r2f4220434",
         "category": "fashion",
@@ -207,9 +147,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:41",
+          "fetchedAt": "2027-01-01T07:32:56",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:41"
+          "checkedAt": "2027-01-01T07:32:56"
         },
         "listPrice": 1498,
         "priceBasis": "history",
@@ -222,7 +162,7 @@
         "unitNote": null,
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T16:33:14",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "marketing": {
           "ask": "無地ロンT、何色を買い足すこと多い？",
@@ -529,7 +469,7 @@
       "listed_on": "2026-12-02",
       "theme": "fashion",
       "last_seen": "2026-12-05",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r69a7992a4",
         "category": "fashion",
@@ -587,8 +527,8 @@
       "id": "r71c7ccfbe",
       "listed_on": "2026-12-02",
       "theme": "food",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r71c7ccfbe",
         "category": "food",
@@ -615,15 +555,15 @@
         "unitNote": null,
         "postedAt": "2026-12-02",
         "bumpedAt": "2026-12-02T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:21:18",
+          "fetchedAt": "2027-01-01T07:26:34",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:21:18"
+          "checkedAt": "2027-01-01T07:26:34"
         },
         "captionAuto": true,
         "marketing": {
@@ -2069,8 +2009,8 @@
       "id": "r12934c00c",
       "listed_on": "2026-12-04",
       "theme": "beauty",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r12934c00c",
         "category": "beauty",
@@ -2097,15 +2037,15 @@
         "unitNote": null,
         "postedAt": "2026-12-04",
         "bumpedAt": "2026-12-04T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:25:11",
+          "fetchedAt": "2027-01-01T07:30:29",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:25:11"
+          "checkedAt": "2027-01-01T07:30:29"
         },
         "captionAuto": true,
         "marketing": {
@@ -2187,8 +2127,8 @@
       "id": "rad889e06c",
       "listed_on": "2026-12-04",
       "theme": "kaden",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "rad889e06c",
         "category": "kaden",
@@ -2215,15 +2155,15 @@
         "unitNote": null,
         "postedAt": "2026-11-13",
         "bumpedAt": "2026-11-13T21:27:26",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:22:52",
+          "fetchedAt": "2027-01-01T07:28:11",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:52"
+          "checkedAt": "2027-01-01T07:28:11"
         },
         "captionAuto": true,
         "marketing": {
@@ -2454,8 +2394,8 @@
       "id": "r207dbbbf6",
       "listed_on": "2026-12-06",
       "theme": "pc",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r207dbbbf6",
         "category": "pc",
@@ -2475,9 +2415,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:26:59",
+          "fetchedAt": "2027-01-01T07:32:14",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:26:59"
+          "checkedAt": "2027-01-01T07:32:14"
         },
         "listPrice": 1599,
         "priceBasis": "history",
@@ -2490,7 +2430,7 @@
         "unitNote": null,
         "postedAt": "2026-12-05",
         "bumpedAt": "2026-12-05T04:32:39",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "captionAuto": true,
         "marketing": {
@@ -2514,7 +2454,7 @@
       "listed_on": "2026-12-06",
       "theme": "kitchen",
       "last_seen": "2026-12-21",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "rea6268a48",
         "category": "kitchen",
@@ -2573,7 +2513,7 @@
       "listed_on": "2026-12-07",
       "theme": "food",
       "last_seen": "2026-12-08",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "re6dca7069",
         "category": "food",
@@ -2662,8 +2602,8 @@
       "id": "r12b2f4138",
       "listed_on": "2026-12-09",
       "theme": "seasonal",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r12b2f4138",
         "category": "seasonal",
@@ -2690,15 +2630,15 @@
         "unitNote": null,
         "postedAt": "2026-12-09",
         "bumpedAt": "2026-12-09T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:28:54",
+          "fetchedAt": "2027-01-01T07:34:06",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:28:54"
+          "checkedAt": "2027-01-01T07:34:06"
         },
         "captionAuto": true
       }
@@ -2707,8 +2647,8 @@
       "id": "r90f7305f2",
       "listed_on": "2026-12-09",
       "theme": "kaden",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r90f7305f2",
         "category": "kaden",
@@ -2728,9 +2668,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:22:52",
+          "fetchedAt": "2027-01-01T07:28:11",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:52"
+          "checkedAt": "2027-01-01T07:28:11"
         },
         "listPrice": 5380,
         "priceBasis": "history",
@@ -2743,7 +2683,7 @@
         "unitNote": null,
         "postedAt": "2026-12-17",
         "bumpedAt": "2026-12-17T21:28:33",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "captionAuto": true,
         "marketing": {
@@ -3046,7 +2986,7 @@
       "listed_on": "2026-12-11",
       "theme": "pet",
       "last_seen": "2026-12-27",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "rb6c639a2e",
         "category": "pet",
@@ -3106,7 +3046,7 @@
       "listed_on": "2026-12-11",
       "theme": "food",
       "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "rd429b31ad",
         "category": "food",
@@ -3168,7 +3108,7 @@
       "listed_on": "2026-12-12",
       "theme": "food",
       "last_seen": "2026-12-11",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r58b64002e",
         "category": "food",
@@ -3231,7 +3171,7 @@
       "listed_on": "2026-12-12",
       "theme": "beauty",
       "last_seen": "2026-12-23",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "rf202882a4",
         "category": "beauty",
@@ -3289,8 +3229,8 @@
       "id": "r682b6fbf6",
       "listed_on": "2026-12-14",
       "theme": "kaden",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r682b6fbf6",
         "category": "kaden",
@@ -3310,9 +3250,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:22:37",
+          "fetchedAt": "2027-01-01T07:27:56",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:37"
+          "checkedAt": "2027-01-01T07:27:56"
         },
         "listPrice": 27500,
         "priceBasis": "history",
@@ -3325,7 +3265,7 @@
         "unitNote": null,
         "postedAt": "2026-12-29",
         "bumpedAt": "2026-12-29T16:28:42",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "captionAuto": true
       }
@@ -3423,8 +3363,8 @@
       "id": "r710df4dde",
       "listed_on": "2026-12-16",
       "theme": "kaden",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r710df4dde",
         "category": "kaden",
@@ -3444,9 +3384,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:22:52",
+          "fetchedAt": "2027-01-01T07:28:11",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:52"
+          "checkedAt": "2027-01-01T07:28:11"
         },
         "listPrice": 2580,
         "priceBasis": "history",
@@ -3459,7 +3399,7 @@
         "unitNote": null,
         "postedAt": "2026-12-03",
         "bumpedAt": "2026-12-03T16:22:42",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "captionAuto": true,
         "marketing": {
@@ -3482,8 +3422,8 @@
       "id": "ra8cc6596f",
       "listed_on": "2026-12-16",
       "theme": "baby-toy",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "ra8cc6596f",
         "category": "baby-toy",
@@ -3493,8 +3433,8 @@
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/valueprice/cabinet/13251569/imgrc0135040581.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tost7.jeifo609.g00tost7.jeifp7d2/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvalueprice%2Ftransformpanel%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvalueprice%2Fi%2F10000161%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "BabyGoo(ベビーグー)楽天市場店",
-        "reviewAverage": 4.62,
-        "reviewCount": 269,
+        "reviewAverage": 4.63,
+        "reviewCount": 273,
         "itemCode": "valueprice:10000161",
         "genreId": "200840",
         "startTime": "",
@@ -3503,9 +3443,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:23:24",
+          "fetchedAt": "2027-01-01T07:28:42",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:23:24"
+          "checkedAt": "2027-01-01T07:28:42"
         },
         "listPrice": 3980,
         "priceBasis": "history",
@@ -3518,7 +3458,7 @@
         "unitNote": null,
         "postedAt": "2026-12-16",
         "bumpedAt": "2026-12-16T11:29:59",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "captionAuto": true,
         "marketing": {
@@ -3541,8 +3481,8 @@
       "id": "r6dc752387",
       "listed_on": "2026-12-17",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r6dc752387",
         "category": "kaden",
@@ -3553,7 +3493,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l7.jeifoe7b.g00qb0l7.jeifp104/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fwin20oct27h03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015766%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "インテリアショップ roomy",
         "reviewAverage": 4.69,
-        "reviewCount": 24811,
+        "reviewCount": 24817,
         "itemCode": "roomy:10015766",
         "genreId": "565076",
         "startTime": "",
@@ -3570,14 +3510,14 @@
         "unitNote": null,
         "postedAt": "2026-11-14",
         "bumpedAt": "2026-11-14T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pointInfo": {
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-31T21:22:33",
+          "fetchedAt": "2027-01-01T07:27:53",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:33"
+          "checkedAt": "2027-01-01T07:27:53"
         }
       },
       "axis": "point",
@@ -3587,8 +3527,8 @@
       "id": "r6f8e71132",
       "listed_on": "2026-12-17",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r6f8e71132",
         "category": "kaden",
@@ -3617,7 +3557,7 @@
         "description": "recolteのフードプロセッサーです。刻む、混ぜる、砕く、泡立てるなど7つの役目をこなします。\n容量は500ml。大根おろしから離乳食、氷を砕くところまで1台で回せます。",
         "unitNote": null,
         "postedAt": "2026-08-20",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "startTime": "",
         "endTime": "",
         "bumpedAt": "2026-08-20T00:00:00",
@@ -3625,9 +3565,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2026-12-31T21:22:33",
+          "fetchedAt": "2027-01-01T07:27:53",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:33"
+          "checkedAt": "2027-01-01T07:27:53"
         }
       },
       "axis": "point",
@@ -3699,8 +3639,8 @@
       "id": "r913a8aa80",
       "listed_on": "2026-12-17",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r913a8aa80",
         "category": "kaden",
@@ -3711,7 +3651,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q57p7.jeifo93c.g00q57p7.jeifp069/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmishin-shop%2Fms201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmishin-shop%2Fi%2F10000156%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "ミシン買うならミシンジャパン",
         "reviewAverage": 4.56,
-        "reviewCount": 43362,
+        "reviewCount": 43363,
         "itemCode": "mishin-shop:10000156",
         "genreId": "212607",
         "startTime": "",
@@ -3728,14 +3668,14 @@
         "unitNote": null,
         "postedAt": "2026-11-14",
         "bumpedAt": "2026-11-14T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pointInfo": {
           "rate": 5,
           "start": "2026-12-24 14:00",
           "end": "2027-01-09 11:59",
-          "fetchedAt": "2026-12-31T21:22:46",
+          "fetchedAt": "2027-01-01T07:28:05",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:46"
+          "checkedAt": "2027-01-01T07:28:05"
         }
       },
       "axis": "point",
@@ -3865,8 +3805,8 @@
       "id": "r914b16f10",
       "listed_on": "2026-12-18",
       "theme": "kitchen",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r914b16f10",
         "category": "kitchen",
@@ -3886,9 +3826,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:22:23",
+          "fetchedAt": "2027-01-01T07:27:42",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:23"
+          "checkedAt": "2027-01-01T07:27:42"
         },
         "listPrice": 580,
         "priceBasis": "history",
@@ -3901,7 +3841,7 @@
         "unitNote": null,
         "postedAt": "2026-12-17",
         "bumpedAt": "2026-12-17T16:27:52",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "captionAuto": true,
         "marketing": {
           "hook_type": "price",
@@ -3923,8 +3863,8 @@
       "id": "r0e6436fba",
       "listed_on": "2026-12-19",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r0e6436fba",
         "category": "interior",
@@ -3935,7 +3875,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tspi7.jeifo3f0.g00tspi7.jeifp5fc/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fryos-shop%2F10000060%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fryos-shop%2Fi%2F10000024%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "エアロシルク やさしいシルク",
         "reviewAverage": 4.5,
-        "reviewCount": 15113,
+        "reviewCount": 15114,
         "itemCode": "ryos-shop:10000024",
         "genreId": "215663",
         "startTime": "",
@@ -3944,9 +3884,9 @@
           "rate": 10,
           "start": "2026-12-31 15:00",
           "end": "2027-01-12 12:59",
-          "fetchedAt": "2026-12-31T21:28:27",
+          "fetchedAt": "2027-01-01T07:33:40",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:28:27"
+          "checkedAt": "2027-01-01T07:33:40"
         },
         "listPrice": 2330,
         "priceBasis": "history",
@@ -3959,7 +3899,7 @@
         "unitNote": null,
         "postedAt": "2026-12-19",
         "bumpedAt": "2026-12-19T20:34:29",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "captionAuto": true
       },
@@ -4030,7 +3970,7 @@
       "listed_on": "2026-12-19",
       "theme": "pet",
       "last_seen": "2026-12-20",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r65af34ff4",
         "category": "pet",
@@ -4252,8 +4192,8 @@
       "id": "r8a34f9f95",
       "listed_on": "2026-12-20",
       "theme": "baby-toy",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r8a34f9f95",
         "category": "baby-toy",
@@ -4280,15 +4220,15 @@
         "unitNote": null,
         "postedAt": "2026-12-20",
         "bumpedAt": "2026-12-20T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:23:04",
+          "fetchedAt": "2027-01-01T07:28:22",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:23:04"
+          "checkedAt": "2027-01-01T07:28:22"
         },
         "captionAuto": true,
         "marketing": {
@@ -4372,7 +4312,7 @@
       "listed_on": "2026-12-21",
       "theme": "food",
       "last_seen": "2026-12-24",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r6a31534cf",
         "category": "food",
@@ -4430,19 +4370,19 @@
       "id": "r83d99a75f",
       "listed_on": "2026-12-21",
       "theme": "fashion",
-      "last_seen": "2026-12-30",
-      "snapshot_updated": "2026-12-30",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r83d99a75f",
         "category": "fashion",
         "title": "ブラトップ キャミソール タンクトップ カップ付きインナー オールインワンブラトップ…",
-        "rawTitle": "【24%OFF★1990円→1500円！今年最後の0のつく日★本日迄】＼楽天1位★新色追加／ブラトップ キャミソール タンクトップ カップ付きインナー オールインワンブラトップ リブフィットタンクリブフィットキャミソールナイトブラ脇高脇肉スッキリ垂れ胸産後寄せ谷間ラディアンヌ",
+        "rawTitle": "【24%OFF★1990円→1500円！新春お年玉特価】＼楽天1位★新色追加／ブラトップ キャミソール タンクトップ カップ付きインナー オールインワンブラトップ リブフィットタンク リブフィットキャミソール ナイトブラ 脇高 脇肉 スッキリ 垂れ胸 産後 寄せ 谷間 ラディアンヌ",
         "price": 1500,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/radianne/cabinet/mg2/sale/24off_cm26.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rzxt7.jeifob5f.g00rzxt7.jeifp48b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fradianne%2Fcm00026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fradianne%2Fi%2F10000736%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "ラディアンヌ 楽天市場店",
         "reviewAverage": 4.17,
-        "reviewCount": 9943,
+        "reviewCount": 9945,
         "itemCode": "radianne:10000736",
         "genreId": "566018",
         "startTime": "",
@@ -4461,17 +4401,17 @@
           "まとめ買い"
         ],
         "unitNote": null,
-        "postedAt": "2026-12-28",
-        "bumpedAt": "2026-12-28T00:00:00",
-        "lastSeen": "2026-12-30",
-        "pitch_status": "ready",
+        "postedAt": "2027-01-01",
+        "bumpedAt": "2027-01-01T00:00:00",
+        "lastSeen": "2027-01-01",
+        "pitch_status": "pending",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-30T16:32:44",
+          "fetchedAt": "2027-01-01T07:34:39",
           "status": "ok",
-          "checkedAt": "2026-12-30T16:32:44"
+          "checkedAt": "2027-01-01T07:34:39"
         },
         "marketing": {
           "body": "カップが縫い付けられたブラトップ。ブラを別に着けずに着られるインナーで、ナイトブラとしても使えます。",
@@ -4554,8 +4494,8 @@
       "id": "r0725416bb",
       "listed_on": "2026-12-23",
       "theme": "seasonal",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r0725416bb",
         "category": "seasonal",
@@ -4582,15 +4522,15 @@
         "unitNote": null,
         "postedAt": "2026-12-23",
         "bumpedAt": "2026-12-23T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:28:48",
+          "fetchedAt": "2027-01-01T07:34:00",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:28:48"
+          "checkedAt": "2027-01-01T07:34:00"
         },
         "captionAuto": true,
         "marketing": {
@@ -4614,8 +4554,8 @@
       "id": "r9e741d73c",
       "listed_on": "2026-12-23",
       "theme": "interior",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r9e741d73c",
         "category": "interior",
@@ -4635,9 +4575,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:28:44",
+          "fetchedAt": "2027-01-01T07:33:56",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:28:44"
+          "checkedAt": "2027-01-01T07:33:56"
         },
         "listPrice": 2750,
         "priceBasis": "history",
@@ -4650,7 +4590,7 @@
         "unitNote": null,
         "postedAt": "2026-12-31",
         "bumpedAt": "2026-12-31T16:28:50",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "captionAuto": true
       }
@@ -4707,7 +4647,7 @@
       "listed_on": "2026-12-25",
       "theme": "pc",
       "last_seen": "2026-12-28",
-      "snapshot_updated": "2026-12-31",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r2df3acc5f",
         "category": "pc",
@@ -4748,58 +4688,11 @@
       }
     },
     {
-      "id": "r396d1bb7a",
-      "listed_on": "2026-12-25",
-      "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
-      "snapshot": {
-        "id": "r396d1bb7a",
-        "category": "food",
-        "title": "新春 1/1(金)0：00～クーポンで最大900円OFF 8年産米100％使用 きらっとごはん 白米…",
-        "rawTitle": "新春！1/1(金)0：00～クーポンで最大900円OFF！8年産米100％使用 きらっとごはん 白米 長期保存米 無洗米 玄米 送料無料 5kg 10kg 15kg 20kg 30kg 60kg 120kg 米 お米 白米 無洗米 玄米 コメ こめ 白米 5kg 白米 10kg 白米 15kg 白米 20kg 白米 30kg",
-        "price": 2399,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcrops/cabinet/14-ra.jpg?_ex=600x600",
-        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plxi7.jeifo1f4.g00plxi7.jeifp55b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F4562129938344-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcrops%2Fi%2F10008581%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
-        "shop": "会津CROPS米直販・楽天市場店",
-        "reviewAverage": 4.79,
-        "reviewCount": 9993,
-        "itemCode": "jcrops:10008581",
-        "genreId": "201184",
-        "startTime": "",
-        "endTime": "",
-        "pointInfo": {
-          "rate": 7,
-          "start": "2026-12-25 00:00",
-          "end": "2026-12-31 23:59",
-          "fetchedAt": "2026-12-31T21:21:51",
-          "status": "ok",
-          "checkedAt": "2026-12-31T21:21:51"
-        },
-        "listPrice": 2799,
-        "priceBasis": "history",
-        "caption": "12月15日までの期間限定でショップポイント5倍。獲得目安は約109ptです。",
-        "tags": [
-          "ウォッチ中",
-          "送料無料"
-        ],
-        "points": [],
-        "description": "",
-        "unitNote": null,
-        "postedAt": "2026-11-26",
-        "bumpedAt": "2026-11-26T00:00:00",
-        "lastSeen": "2026-12-31",
-        "captionAuto": true
-      },
-      "axis": "point",
-      "point_end": "2026-12-31T23:59:00+09:00"
-    },
-    {
       "id": "r472b024c2",
       "listed_on": "2026-12-25",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r472b024c2",
         "category": "fashion",
@@ -4826,15 +4719,15 @@
         "unitNote": null,
         "postedAt": "2026-12-25",
         "bumpedAt": "2026-12-25T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:29",
+          "fetchedAt": "2027-01-01T07:32:44",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:29"
+          "checkedAt": "2027-01-01T07:32:44"
         },
         "captionAuto": true,
         "marketing": {
@@ -4859,8 +4752,8 @@
       "id": "r5e1ebbc1c",
       "listed_on": "2026-12-25",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r5e1ebbc1c",
         "category": "fashion",
@@ -4887,15 +4780,15 @@
         "unitNote": null,
         "postedAt": "2026-12-25",
         "bumpedAt": "2026-12-25T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:31",
+          "fetchedAt": "2027-01-01T07:32:45",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:31"
+          "checkedAt": "2027-01-01T07:32:45"
         },
         "captionAuto": true
       }
@@ -4904,8 +4797,8 @@
       "id": "r8c04efa77",
       "listed_on": "2026-12-25",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r8c04efa77",
         "category": "fashion",
@@ -4925,9 +4818,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:32",
+          "fetchedAt": "2027-01-01T07:32:47",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:32"
+          "checkedAt": "2027-01-01T07:32:47"
         },
         "listPrice": 1790,
         "priceBasis": "history",
@@ -4940,7 +4833,7 @@
         "unitNote": null,
         "postedAt": "2026-12-24",
         "bumpedAt": "2026-12-24T16:33:21",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "ready",
         "captionAuto": true,
         "marketing": {
@@ -4959,100 +4852,6 @@
           "target": "半袖トップスを探す人"
         }
       }
-    },
-    {
-      "id": "rea38b4e0e",
-      "listed_on": "2026-12-25",
-      "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
-      "snapshot": {
-        "id": "rea38b4e0e",
-        "category": "food",
-        "title": "新春 1/1(金)0：00～クーポンで最大900円OFF 【新米】令和8年産 福島県産ひとめぼれ 白米…",
-        "rawTitle": "新春！1/1(金)0：00～クーポンで最大900円OFF！【新米】令和8年産 福島県産ひとめぼれ 白米 送料無料 5kg 10kg 20kg 30kg 米 お米 白米 コメ こめ 白米 5kg 白米 10kg 白米 20kg 白米 30kg",
-        "price": 2999,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcrops/cabinet/2-ra-1.jpg?_ex=600x600",
-        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plxi7.jeifo1f4.g00plxi7.jeifp55b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F10001511%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcrops%2Fi%2F10001511%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
-        "shop": "会津CROPS米直販・楽天市場店",
-        "reviewAverage": 4.75,
-        "reviewCount": 22271,
-        "itemCode": "jcrops:10001511",
-        "genreId": "201184",
-        "startTime": "",
-        "endTime": "",
-        "listPrice": null,
-        "priceBasis": null,
-        "caption": "12月15日までの期間限定でショップポイント5倍。獲得目安は約136ptです。",
-        "tags": [
-          "ウォッチ中",
-          "送料無料"
-        ],
-        "points": [],
-        "description": "",
-        "unitNote": null,
-        "postedAt": "2026-11-15",
-        "bumpedAt": "2026-11-15T00:00:00",
-        "lastSeen": "2026-12-31",
-        "pointInfo": {
-          "rate": 7,
-          "start": "2026-12-25 00:00",
-          "end": "2026-12-31 23:59",
-          "fetchedAt": "2026-12-31T21:21:51",
-          "status": "ok",
-          "checkedAt": "2026-12-31T21:21:51"
-        },
-        "captionAuto": true
-      },
-      "axis": "point",
-      "point_end": "2026-12-31T23:59:00+09:00"
-    },
-    {
-      "id": "reebc66fef",
-      "listed_on": "2026-12-25",
-      "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
-      "snapshot": {
-        "id": "reebc66fef",
-        "category": "seasonal",
-        "title": "新春 1/1(金)0：00～クーポンで最大900円OFF 【新米】令和8年産 福島県産コシヒカリ 白米…",
-        "rawTitle": "新春！1/1(金)0：00～クーポンで最大900円OFF！【新米】令和8年産 福島県産コシヒカリ 白米 送料無料 5kg 10kg 20kg 30kg 米 お米 白米 コメ こめ 白米 5kg 白米 10kg 白米 20kg 白米 30kg",
-        "price": 3099,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcrops/cabinet/1-ra.jpg?_ex=600x600",
-        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plxi7.jeifo1f4.g00plxi7.jeifp55b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F677723%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcrops%2Fi%2F10000347%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
-        "shop": "会津CROPS米直販・楽天市場店",
-        "reviewAverage": 4.71,
-        "reviewCount": 40060,
-        "itemCode": "jcrops:10000347",
-        "genreId": "201184",
-        "startTime": "",
-        "endTime": "",
-        "listPrice": null,
-        "priceBasis": null,
-        "caption": "12月15日までの期間限定でショップポイント5倍。獲得目安は約141ptです。",
-        "tags": [
-          "ウォッチ中",
-          "送料無料"
-        ],
-        "points": [],
-        "description": "",
-        "unitNote": null,
-        "postedAt": "2026-11-14",
-        "bumpedAt": "2026-11-14T00:00:00",
-        "lastSeen": "2026-12-31",
-        "pointInfo": {
-          "rate": 7,
-          "start": "2026-12-25 00:00",
-          "end": "2026-12-31 23:59",
-          "fetchedAt": "2026-12-31T21:29:00",
-          "status": "ok",
-          "checkedAt": "2026-12-31T21:29:00"
-        },
-        "captionAuto": true
-      },
-      "axis": "point",
-      "point_end": "2026-12-31T23:59:00+09:00"
     },
     {
       "id": "r6403ba755",
@@ -5166,8 +4965,8 @@
       "id": "rf574234d5",
       "listed_on": "2026-12-26",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "rf574234d5",
         "category": "kaden",
@@ -5187,9 +4986,9 @@
           "rate": 15,
           "start": "2026-12-26 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2026-12-31T21:22:35",
+          "fetchedAt": "2027-01-01T07:27:54",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:35"
+          "checkedAt": "2027-01-01T07:27:54"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5203,7 +5002,7 @@
         "unitNote": null,
         "postedAt": "2026-11-17",
         "bumpedAt": "2026-11-17T00:00:00",
-        "lastSeen": "2026-12-31"
+        "lastSeen": "2027-01-01"
       },
       "axis": "point",
       "point_end": "2027-01-03T23:59:00+09:00"
@@ -5257,8 +5056,8 @@
       "id": "r1d7b1c3b4",
       "listed_on": "2026-12-29",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r1d7b1c3b4",
         "category": "kaden",
@@ -5278,9 +5077,9 @@
           "rate": 10,
           "start": "2026-12-29 14:00",
           "end": "2027-01-04 23:59",
-          "fetchedAt": "2026-12-31T21:22:40",
+          "fetchedAt": "2027-01-01T07:27:59",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:40"
+          "checkedAt": "2027-01-01T07:27:59"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5294,7 +5093,7 @@
         "unitNote": null,
         "postedAt": "2026-11-20",
         "bumpedAt": "2026-11-20T00:00:00",
-        "lastSeen": "2026-12-31"
+        "lastSeen": "2027-01-01"
       },
       "axis": "point",
       "point_end": "2027-01-04T23:59:00+09:00"
@@ -5303,8 +5102,8 @@
       "id": "ra5563bec4",
       "listed_on": "2026-12-29",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "ra5563bec4",
         "category": "food",
@@ -5324,9 +5123,9 @@
           "rate": 5,
           "start": "2026-12-29 12:00",
           "end": "2027-01-06 11:59",
-          "fetchedAt": "2026-12-31T21:21:21",
+          "fetchedAt": "2027-01-01T07:26:37",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:21:21"
+          "checkedAt": "2027-01-01T07:26:37"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5340,7 +5139,7 @@
         "unitNote": null,
         "postedAt": "2026-11-20",
         "bumpedAt": "2026-11-20T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "captionAuto": true
       },
       "axis": "point",
@@ -5350,8 +5149,8 @@
       "id": "r1b2bb1d56",
       "listed_on": "2026-12-30",
       "theme": "food",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r1b2bb1d56",
         "category": "food",
@@ -5371,9 +5170,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:21:10",
+          "fetchedAt": "2027-01-01T07:26:27",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:21:10"
+          "checkedAt": "2027-01-01T07:26:27"
         },
         "listPrice": 798,
         "priceBasis": "history",
@@ -5386,7 +5185,7 @@
         "unitNote": null,
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T16:26:57",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "captionAuto": true
       }
@@ -5395,8 +5194,8 @@
       "id": "r37d016d47",
       "listed_on": "2026-12-30",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r37d016d47",
         "category": "kaden",
@@ -5416,9 +5215,9 @@
           "rate": 6,
           "start": "2026-12-30 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2026-12-31T21:22:38",
+          "fetchedAt": "2027-01-01T07:27:58",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:38"
+          "checkedAt": "2027-01-01T07:27:58"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5432,7 +5231,7 @@
         "unitNote": null,
         "postedAt": "2026-11-20",
         "bumpedAt": "2026-11-20T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "captionAuto": true
       },
       "axis": "point",
@@ -5442,8 +5241,8 @@
       "id": "r397cb1d56",
       "listed_on": "2026-12-30",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r397cb1d56",
         "category": "fashion",
@@ -5470,15 +5269,15 @@
         "unitNote": null,
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:41",
+          "fetchedAt": "2027-01-01T07:32:56",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:41"
+          "checkedAt": "2027-01-01T07:32:56"
         },
         "captionAuto": true
       }
@@ -5487,8 +5286,8 @@
       "id": "r567602096",
       "listed_on": "2026-12-30",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r567602096",
         "category": "fashion",
@@ -5515,15 +5314,15 @@
         "unitNote": null,
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:31",
+          "fetchedAt": "2027-01-01T07:32:45",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:31"
+          "checkedAt": "2027-01-01T07:32:45"
         },
         "marketing": {
           "body": "裏起毛のデニムパンツ。丈は2種類から選べて、ストレッチ入りです。",
@@ -5547,8 +5346,8 @@
       "id": "r580c2a732",
       "listed_on": "2026-12-30",
       "theme": "kaden",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "r580c2a732",
         "category": "kaden",
@@ -5568,9 +5367,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:22:52",
+          "fetchedAt": "2027-01-01T07:28:11",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:52"
+          "checkedAt": "2027-01-01T07:28:11"
         },
         "listPrice": 5980,
         "priceBasis": "title",
@@ -5583,7 +5382,7 @@
         "unitNote": null,
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T11:27:22",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "captionAuto": true
       }
@@ -5592,8 +5391,8 @@
       "id": "ra24bd7228",
       "listed_on": "2026-12-30",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "ra24bd7228",
         "category": "fashion",
@@ -5620,15 +5419,15 @@
         "unitNote": "1枚あたり333円",
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:55",
+          "fetchedAt": "2027-01-01T07:33:09",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:55"
+          "checkedAt": "2027-01-01T07:33:09"
         },
         "captionAuto": true
       }
@@ -5637,8 +5436,8 @@
       "id": "ra48e7b82d",
       "listed_on": "2026-12-30",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "ra48e7b82d",
         "category": "fashion",
@@ -5658,9 +5457,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:57",
+          "fetchedAt": "2027-01-01T07:33:11",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:57"
+          "checkedAt": "2027-01-01T07:33:11"
         },
         "listPrice": 2690,
         "priceBasis": "history",
@@ -5676,7 +5475,7 @@
         "unitNote": null,
         "postedAt": "2026-12-29",
         "bumpedAt": "2026-12-29T21:34:04",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "marketing": {
           "hook_type": "discovery",
@@ -5700,58 +5499,11 @@
       }
     },
     {
-      "id": "rdba04890e",
-      "listed_on": "2026-12-30",
-      "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
-      "snapshot": {
-        "id": "rdba04890e",
-        "category": "beauty",
-        "title": "【サイズ交換無料】腰用ベルト 3DサポートPRO 腰サポーター コルセット 骨盤ベルト 腰 ベルト…",
-        "rawTitle": "【楽天1位】【サイズ交換無料】腰用ベルト 3DサポートPRO 腰サポーター コルセット 骨盤ベルト 腰 ベルト サポーター 腰ベルト ベルト 腰用 姿勢 腰椎 夏用 冬用 大きいサイズ 簡単 スポーツ メッシュ 座り仕事 立ち仕事 女性用 男性用 スポーツ 薄い",
-        "price": 1780,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/life-mart/cabinet/13852649/imgrc0122159504.jpg?_ex=600x600",
-        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2zp7.jeifo163.g00s2zp7.jeifpe87/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flife-mart%2F10000224%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flife-mart%2Fi%2F10000224%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
-        "shop": "LifeMart",
-        "reviewAverage": 4.19,
-        "reviewCount": 2368,
-        "itemCode": "life-mart:10000224",
-        "genreId": "204754",
-        "startTime": "",
-        "endTime": "",
-        "pointInfo": {
-          "rate": 20,
-          "start": "2026-12-30 13:00",
-          "end": "2027-01-01 06:59",
-          "fetchedAt": "2026-12-31T21:25:15",
-          "status": "ok",
-          "checkedAt": "2026-12-31T21:25:15"
-        },
-        "listPrice": null,
-        "priceBasis": null,
-        "caption": "12月4日までの期間限定でショップポイント20倍。獲得目安は約324ptです。",
-        "tags": [
-          "ウォッチ中",
-          "送料無料"
-        ],
-        "points": [],
-        "description": "",
-        "unitNote": null,
-        "postedAt": "2026-11-21",
-        "bumpedAt": "2026-11-21T00:00:00",
-        "lastSeen": "2026-12-31",
-        "captionAuto": true
-      },
-      "axis": "point",
-      "point_end": "2027-01-01T06:59:00+09:00"
-    },
-    {
       "id": "re147f94f0",
       "listed_on": "2026-12-30",
       "theme": "fashion",
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "re147f94f0",
         "category": "fashion",
@@ -5762,7 +5514,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pqec7.jeifo156.g00pqec7.jeifp286/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-zakkamania%2F32136-1600515%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-zakkamania%2Fi%2F10070545%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "イーザッカマニアストアーズ",
         "reviewAverage": 4.33,
-        "reviewCount": 9117,
+        "reviewCount": 9118,
         "itemCode": "e-zakkamania:10070545",
         "genreId": "303656",
         "startTime": "2026-12-24 18:00",
@@ -5778,15 +5530,15 @@
         "unitNote": null,
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pitch_status": "pending",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2026-12-31T21:27:27",
+          "fetchedAt": "2027-01-01T07:32:42",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:27:27"
+          "checkedAt": "2027-01-01T07:32:42"
         },
         "captionAuto": true
       }
@@ -5795,8 +5547,8 @@
       "id": "rebb6aee96",
       "listed_on": "2026-12-30",
       "theme": null,
-      "last_seen": "2026-12-31",
-      "snapshot_updated": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
       "snapshot": {
         "id": "rebb6aee96",
         "category": "kaden",
@@ -5824,29 +5576,525 @@
         "unitNote": null,
         "postedAt": "2026-11-15",
         "bumpedAt": "2026-11-15T00:00:00",
-        "lastSeen": "2026-12-31",
+        "lastSeen": "2027-01-01",
         "pointInfo": {
           "rate": 6,
           "start": "2026-12-30 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2026-12-31T21:22:46",
+          "fetchedAt": "2027-01-01T07:28:05",
           "status": "ok",
-          "checkedAt": "2026-12-31T21:22:46"
+          "checkedAt": "2027-01-01T07:28:05"
         },
         "captionAuto": true
       },
       "axis": "point",
       "point_end": "2027-01-03T23:59:00+09:00"
+    },
+    {
+      "id": "r0182f8ae9",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "r0182f8ae9",
+        "category": "food",
+        "title": "1/1〜1/3までP5倍 【送料無料】キリン 淡麗グリーンラベル 350ml×2ケース/48本YTR…",
+        "rawTitle": "1/1〜1/3までP5倍 【送料無料】キリン 淡麗グリーンラベル 350ml×2ケース/48本YTR ビール 発泡酒 キリンビール",
+        "price": 7996,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/261225_1/2174c2.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryx7.jeifo2ab.g00rryx7.jeifpb8b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F2174c2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2Fi%2F10003361%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "リカーBOSS 楽天市場店",
+        "reviewAverage": 4.82,
+        "reviewCount": 2243,
+        "itemCode": "liquor-boss:10003361",
+        "genreId": "110632",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2027-01-01 00:00",
+          "end": "2027-01-03 23:59",
+          "fetchedAt": "2027-01-01T07:26:37",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:26:37"
+        },
+        "listPrice": 8209,
+        "priceBasis": "history",
+        "caption": "キリン淡麗グリーンラベルは11/25までの期間限定でショップポイント5倍。獲得目安は約373ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-19",
+        "bumpedAt": "2026-11-19T00:00:00",
+        "lastSeen": "2027-01-01"
+      },
+      "axis": "point",
+      "point_end": "2027-01-03T23:59:00+09:00"
+    },
+    {
+      "id": "r4a1673064",
+      "listed_on": "2027-01-01",
+      "theme": "pc",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "r4a1673064",
+        "category": "pc",
+        "title": "イヤホン 有線 有線イヤホン revol 重低音 高音質 カナル型 3.5mm おしゃれ かわいい…",
+        "rawTitle": "【1/3まで限定★1,000円ポッキリ】イヤホン 有線 有線イヤホン revol 重低音 高音質 カナル型 3.5mm おしゃれ かわいい 買い回り 送料無料",
+        "price": 1000,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/axes0317/cabinet/06759928/09165496/2026_revol/imgrc0112977803.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sub77.jeifo893.g00sub77.jeifp57d/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faxes0317%2Frevol%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faxes0317%2Fi%2F10000002%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "AXES LAND公式 楽天市場店",
+        "reviewAverage": 4.38,
+        "reviewCount": 1718,
+        "itemCode": "axes0317:10000002",
+        "genreId": "502835",
+        "startTime": "",
+        "endTime": "",
+        "listPrice": 1280,
+        "priceBasis": "history",
+        "caption": "観測60日の中央値1,280円のところ1,000円。いまが観測期間の最安値です。",
+        "points": [],
+        "description": "",
+        "tags": [
+          "送料無料"
+        ],
+        "unitNote": null,
+        "postedAt": "2026-12-26",
+        "bumpedAt": "2026-12-26T00:00:00",
+        "lastSeen": "2027-01-01",
+        "pitch_status": "ready",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2026-12-25 20:00",
+          "end": "2027-01-03 23:59",
+          "fetchedAt": "2027-01-01T07:31:11",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:31:11"
+        },
+        "marketing": {
+          "body": "カナル型の有線イヤホン。プラグは3.5mmのL字型で、重低音タイプです。",
+          "features": [
+            "カナル型",
+            "3.5mm L字プラグ",
+            "重低音タイプ",
+            "送料無料"
+          ],
+          "hook": "カナル型の有線イヤホン、観測60日で一番安い今が22%引き",
+          "hook_type": "price",
+          "name": "有線イヤホン revol（カナル型）",
+          "note": "観測60日で、いまが一番安いタイミングです。",
+          "problem": "イヤホンの買い替え・予備",
+          "target": "有線イヤホンを使う人"
+        },
+        "captionAuto": true
+      }
+    },
+    {
+      "id": "r54ef45a99",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "r54ef45a99",
+        "category": "food",
+        "title": "1/1〜1/3までP5倍 【送料無料】 キリン 本麒麟 350ml×2ケース/48本 生ビール…",
+        "rawTitle": "1/1〜1/3までP5倍 【送料無料】 キリン 本麒麟 350ml×2ケース/48本 生ビール キリンビール",
+        "price": 8100,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/261225_2/21083c2_261103.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryx7.jeifo2ab.g00rryx7.jeifpb8b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F21083c2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2Fi%2F10004104%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "リカーBOSS 楽天市場店",
+        "reviewAverage": 4.81,
+        "reviewCount": 1538,
+        "itemCode": "liquor-boss:10004104",
+        "genreId": "110626",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2027-01-01 00:00",
+          "end": "2027-01-03 23:59",
+          "fetchedAt": "2027-01-01T07:26:38",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:26:38"
+        },
+        "listPrice": 8236,
+        "priceBasis": "history",
+        "caption": "キリン本麒麟は11/25までの期間限定でショップポイント5倍。獲得目安は約368ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-20",
+        "bumpedAt": "2026-11-20T00:00:00",
+        "lastSeen": "2027-01-01"
+      },
+      "axis": "point",
+      "point_end": "2027-01-03T23:59:00+09:00"
+    },
+    {
+      "id": "r7dfa6596d",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "r7dfa6596d",
+        "category": "food",
+        "title": "【公式】 選べる7箱セット | DRIP POD 専用カプセル カプセルコーヒー カプセル式…",
+        "rawTitle": "【P5倍 1/1(金)~1/3(日)&6600円以上購入カプセル1箱プレゼント対象】【公式】 選べる7箱セット | DRIP POD 専用カプセル カプセルコーヒー カプセル式 ドリップポッドカプセル",
+        "price": 7616,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/drip-pod/cabinet/06141944/12425857/thumb/selectset_1v.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t6tk7.jeifo0e5.g00t6tk7.jeifp6e9/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdrip-pod%2Fselectset%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdrip-pod%2Fi%2F10000603%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "公式 UCC ドリップポッドストア",
+        "reviewAverage": 4.8,
+        "reviewCount": 4320,
+        "itemCode": "drip-pod:10000603",
+        "genreId": "565602",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2027-01-01 00:00",
+          "end": "2027-01-03 23:59",
+          "fetchedAt": "2027-01-01T07:26:32",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:26:32"
+        },
+        "listPrice": null,
+        "priceBasis": null,
+        "caption": "12月15日までの期間限定でショップポイント5倍。獲得目安は約346ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-12-11",
+        "bumpedAt": "2026-12-11T00:00:00",
+        "lastSeen": "2027-01-01",
+        "captionAuto": true
+      },
+      "axis": "point",
+      "point_end": "2027-01-03T23:59:00+09:00"
+    },
+    {
+      "id": "r9325496d1",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "r9325496d1",
+        "category": "food",
+        "title": "1/1〜1/3までP6倍 【送料無料】アサヒ スタイルフリー 350ml×2ケース/48本 YTR…",
+        "rawTitle": "1/1〜1/3までP6倍 【送料無料】アサヒ スタイルフリー 350ml×2ケース/48本 YTR 発泡酒 アサヒビール",
+        "price": 8124,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/261225_1/1019c2.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryx7.jeifo2ab.g00rryx7.jeifpb8b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F1019c2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2Fi%2F10003336%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "リカーBOSS 楽天市場店",
+        "reviewAverage": 4.81,
+        "reviewCount": 2150,
+        "itemCode": "liquor-boss:10003336",
+        "genreId": "110632",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 6,
+          "start": "2027-01-01 00:00",
+          "end": "2027-01-03 23:59",
+          "fetchedAt": "2027-01-01T07:26:37",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:26:37"
+        },
+        "listPrice": 8269,
+        "priceBasis": "history",
+        "caption": "アサヒ スタイルフリーは11/25までの期間限定でショップポイント6倍。獲得目安は約446ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-19",
+        "bumpedAt": "2026-11-19T00:00:00",
+        "lastSeen": "2027-01-01"
+      },
+      "axis": "point",
+      "point_end": "2027-01-03T23:59:00+09:00"
+    },
+    {
+      "id": "r9e5e0d285",
+      "listed_on": "2027-01-01",
+      "theme": "beauty",
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "r9e5e0d285",
+        "category": "beauty",
+        "title": "ホワイトニング 歯磨き粉 ホワイトニング 自宅 天然アパタイト配合 キラルンペースト 100g…",
+        "rawTitle": "ホワイトニング 歯磨き粉 ホワイトニング 自宅 天然アパタイト配合 キラルンペースト 100g RUKEN 送料無料 セルフホワイトニング 歯",
+        "price": 649,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ru-collagen/cabinet/kilalun_n/paste_ok_08.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qk8a7.jeifoed2.g00qk8a7.jeifp04f/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fru-collagen%2Ftoothp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fru-collagen%2Fi%2F10000131%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "コラーゲンのルウ研究所楽天市場店",
+        "reviewAverage": 4.3,
+        "reviewCount": 11142,
+        "itemCode": "ru-collagen:10000131",
+        "genreId": "204759",
+        "startTime": "2027-01-01 00:00",
+        "endTime": "2027-01-03 23:59",
+        "pointInfo": {
+          "rate": 20,
+          "start": "2027-01-09 20:00",
+          "end": "2027-01-18 23:59",
+          "fetchedAt": "2027-01-01T07:30:30",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:30:30"
+        },
+        "listPrice": 1298,
+        "priceBasis": "history",
+        "caption": "観測60日の中央値1,298円のところ649円。いまが観測期間の最安値です。",
+        "tags": [
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2027-01-01",
+        "bumpedAt": "2027-01-01T07:30:59",
+        "lastSeen": "2027-01-01",
+        "pitch_status": "pending",
+        "captionAuto": true
+      }
+    },
+    {
+      "id": "raff6a955f",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "raff6a955f",
+        "category": "food",
+        "title": "1/1〜1/3までP6倍 【送料無料】キリン 本搾り レモン 350ml×2ケース/48本 YTR…",
+        "rawTitle": "1/1〜1/3までP6倍 【送料無料】キリン 本搾り レモン 350ml×2ケース/48本 YTR syn ssyn",
+        "price": 6761,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/261225_1/3459c2.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryx7.jeifo2ab.g00rryx7.jeifpb8b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F3459c2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2Fi%2F10004350%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "リカーBOSS 楽天市場店",
+        "reviewAverage": 4.79,
+        "reviewCount": 923,
+        "itemCode": "liquor-boss:10004350",
+        "genreId": "408186",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 6,
+          "start": "2027-01-01 00:00",
+          "end": "2027-01-03 23:59",
+          "fetchedAt": "2027-01-01T07:26:39",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:26:39"
+        },
+        "listPrice": null,
+        "priceBasis": null,
+        "caption": "12月30日までの期間限定でショップポイント6倍。獲得目安は約369ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-12-14",
+        "bumpedAt": "2026-12-14T00:00:00",
+        "lastSeen": "2027-01-01",
+        "captionAuto": true
+      },
+      "axis": "point",
+      "point_end": "2027-01-03T23:59:00+09:00"
+    },
+    {
+      "id": "rbb23ea817",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2026-12-30",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "rbb23ea817",
+        "category": "kaden",
+        "title": "EMS ヘッドスパ ヘッドマッサージ 電動 ヘッドマッサージャー 赤色LED 振動 電気ブラシ…",
+        "rawTitle": "【1000円OFFクーポン+P2倍】EMS ヘッドスパ ヘッドマッサージ 電動 ヘッドマッサージャー 赤色LED 振動 電気ブラシ リフトアップ 美顔器 頭皮 スカルプ フェイス 顔 頭 頭皮ケア 防水 リフトケア マッサージ 電動頭皮ブラシ 男性 プレゼント 妻 夫 父 母 彼女",
+        "price": 13200,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/wavewave/cabinet/wave012/wave012-rk-0224.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ts6x7.jeifo396.g00ts6x7.jeifpe1e/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwavewave%2Fwave002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwavewave%2Fi%2F10000010%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "WAVEWAVE 楽天市場店",
+        "reviewAverage": 4.58,
+        "reviewCount": 2723,
+        "itemCode": "wavewave:10000010",
+        "genreId": "208527",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2027-01-01 00:00",
+          "end": "2027-01-03 23:59",
+          "fetchedAt": "2026-12-30T07:28:25",
+          "status": "ok",
+          "checkedAt": "2026-12-30T07:28:25"
+        },
+        "listPrice": null,
+        "priceBasis": null,
+        "caption": "1月3日までの期間限定でショップポイント5倍。獲得目安は約600ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-26",
+        "bumpedAt": "2026-11-26T00:00:00",
+        "lastSeen": "2026-12-30",
+        "captionAuto": true
+      },
+      "axis": "point",
+      "point_end": "2027-01-03T23:59:00+09:00"
+    },
+    {
+      "id": "rcdb27da90",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "rcdb27da90",
+        "category": "food",
+        "title": "1/1〜1/3までP5倍 【送料無料】サントリー 新 金麦 糖質75％オフ…",
+        "rawTitle": "1/1〜1/3までP5倍 【送料無料】サントリー 新 金麦 糖質75％オフ 350ml×2ケース/48本 新発売 生ビール 【北海道・沖縄県・東北・四国・九州地方は必ず送料がかかります】",
+        "price": 7948,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/261225_1/9094c2.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryx7.jeifo2ab.g00rryx7.jeifpb8b/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F09094c2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2Fi%2F10003369%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "リカーBOSS 楽天市場店",
+        "reviewAverage": 4.84,
+        "reviewCount": 2739,
+        "itemCode": "liquor-boss:10003369",
+        "genreId": "110626",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2027-01-01 00:00",
+          "end": "2027-01-03 23:59",
+          "fetchedAt": "2027-01-01T07:26:37",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:26:37"
+        },
+        "listPrice": 7998,
+        "priceBasis": "history",
+        "caption": "サントリー新・金麦は11/25までの期間限定でショップポイント6倍。獲得目安は約434ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-18",
+        "bumpedAt": "2026-11-18T00:00:00",
+        "lastSeen": "2027-01-01"
+      },
+      "axis": "point",
+      "point_end": "2027-01-03T23:59:00+09:00"
+    },
+    {
+      "id": "rfd7b158d3",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "rfd7b158d3",
+        "category": "food",
+        "title": "今夜23:59まで 新春初売りP5倍 お試し送料無料2,490円～ 骨取りサバ切身 1kg…",
+        "rawTitle": "今夜23:59まで★新春初売りP5倍！お試し送料無料2,490円～ 骨取りサバ切身 1kg 無塩or有塩が選べる♪骨とり 骨なし 鯖 さば 冷凍食品 お中元 ギフト 【P】",
+        "price": 2490,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0114997850.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r77t7.jeifo486.g00r77t7.jeifpcad/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F201175%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkouragumi%2Fi%2F10001520%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "越前かに職人甲羅組(DENSHOKU)",
+        "reviewAverage": 4.5,
+        "reviewCount": 21542,
+        "itemCode": "kouragumi:10001520",
+        "genreId": "304578",
+        "startTime": "",
+        "endTime": "",
+        "listPrice": null,
+        "priceBasis": null,
+        "caption": "12月3日までの期間限定でショップポイント10倍。獲得目安は約226ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-15",
+        "bumpedAt": "2026-11-15T00:00:00",
+        "lastSeen": "2027-01-01",
+        "pointInfo": {
+          "rate": 5,
+          "start": "2027-01-01 00:00",
+          "end": "2027-01-01 23:59",
+          "fetchedAt": "2027-01-01T07:26:23",
+          "status": "ok",
+          "checkedAt": "2027-01-01T07:26:23"
+        },
+        "captionAuto": true
+      },
+      "axis": "point",
+      "point_end": "2027-01-01T23:59:00+09:00"
     }
   ],
   "automation": {
-    "applied_at": "2026-12-31T21:29:44+09:00",
-    "products_count": 1090,
-    "history_entries": 431569,
-    "added": [],
-    "expired": [],
-    "point_added": [],
-    "point_expired": [],
+    "applied_at": "2027-01-01T07:34:51+09:00",
+    "products_count": 1097,
+    "history_entries": 433245,
+    "added": [
+      "r9e5e0d285",
+      "r4a1673064"
+    ],
+    "expired": [
+      "r4a1673064"
+    ],
+    "point_added": [
+      "rfd7b158d3",
+      "r7dfa6596d",
+      "rcdb27da90",
+      "rbb23ea817",
+      "r0182f8ae9",
+      "r9325496d1",
+      "r54ef45a99",
+      "raff6a955f"
+    ],
+    "point_expired": [
+      "r396d1bb7a",
+      "rea38b4e0e",
+      "reebc66fef",
+      "rdba04890e"
+    ],
     "forced": false
   }
 }
