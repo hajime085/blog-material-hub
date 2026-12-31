@@ -1268,24 +1268,10 @@
     "report:2026-12-30",
     "product:rf202882a4",
     "product:rea6268a48",
-    "product:ra8cc6596f"
+    "product:ra8cc6596f",
+    "product:r207dbbbf6"
   ],
   "log": [
-    {
-      "key": "tip:13",
-      "id": "18142757386618229",
-      "at": "2026-11-11 19:20",
-      "kind": "tip",
-      "slot": 19,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "ask_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "none",
-      "link_arm": null
-    },
     {
       "key": "product:rc67a0d0c5",
       "id": "18076829321733531",
@@ -7700,12 +7686,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r207dbbbf6",
+      "id": "18516325621100674",
+      "at": "2026-12-31 14:21",
+      "kind": "product",
+      "slot": 14,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "pc",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-31",
     "done": true,
     "target_tried": true,
-    "form_key": "product:ra8cc6596f"
+    "form_key": "product:r207dbbbf6"
   }
 }
