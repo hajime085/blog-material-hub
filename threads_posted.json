@@ -1271,39 +1271,10 @@
     "product:ra8cc6596f",
     "product:r207dbbbf6",
     "product:r65af34ff4",
-    "report:2026-12-31"
+    "report:2026-12-31",
+    "report:2027-01-01"
   ],
   "log": [
-    {
-      "key": "product:r8550b30d9",
-      "id": "18340610527281128",
-      "at": "2026-11-12 09:20",
-      "kind": "product",
-      "slot": 9,
-      "catchup": false,
-      "cap": true,
-      "hook_type": "scene",
-      "ask_type": "usage",
-      "category": "food",
-      "logic_version": "pattern_v3",
-      "link": "reply",
-      "link_arm": "site"
-    },
-    {
-      "key": "schedule:2026-W45-4",
-      "id": "17946553425089600",
-      "at": "2026-11-12 14:20",
-      "kind": "schedule",
-      "slot": 14,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "ask_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "reply",
-      "link_arm": null
-    },
     {
       "key": "product:rd5df705a4",
       "id": "18397290649160783",
@@ -7724,10 +7695,27 @@
         "mk2_ready": 13,
         "mk2_missing": 6
       }
+    },
+    {
+      "key": "report:2027-01-01",
+      "id": "18082354004746495",
+      "at": "2027-01-01 07:20",
+      "kind": "report",
+      "slot": 7,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "done": true,
     "target_tried": true,
     "form_key": "product:r12934c00c"
