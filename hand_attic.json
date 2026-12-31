@@ -12721,7 +12721,7 @@
       "target": "りんごをジュースやスムージーにする人",
       "use_case": "ジュース・スムージー"
     },
-    "pitch_status": "ready",
+    "pitch_status": "pending",
     "_stashedAt": "2026-12-31"
   },
   "nayamikaiketsulab:10000038": {
@@ -14392,6 +14392,7 @@
       "ウォッチ中",
       "送料無料"
     ],
+    "listPrice": 1000,
     "_stashedAt": "2026-12-31"
   },
   "ohs-supply:10000032": {
@@ -20392,7 +20393,7 @@
   "caizu-corporation:10003806": {
     "listPrice": 3850,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-25"
+    "_stashedAt": "2026-12-31"
   },
   "drwanwan:10000292": {
     "tags": [
@@ -20469,7 +20470,7 @@
   "caizu-corporation:10003660": {
     "listPrice": 4730,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-25"
+    "_stashedAt": "2026-12-31"
   },
   "wishsun:10000273": {
     "tags": [
@@ -20530,7 +20531,7 @@
     ],
     "listPrice": 2750,
     "pitch_status": "pending",
-    "_stashedAt": "2026-12-25"
+    "_stashedAt": "2026-12-31"
   },
   "rooibosfactory:10000067": {
     "tags": [
