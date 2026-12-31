@@ -1270,24 +1270,10 @@
     "product:rea6268a48",
     "product:ra8cc6596f",
     "product:r207dbbbf6",
-    "product:r65af34ff4"
+    "product:r65af34ff4",
+    "report:2026-12-31"
   ],
   "log": [
-    {
-      "key": "tip:27",
-      "id": "18015499361763316",
-      "at": "2026-11-12 07:20",
-      "kind": "tip",
-      "slot": 7,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "ask_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "none",
-      "link_arm": null
-    },
     {
       "key": "product:r8550b30d9",
       "id": "18340610527281128",
@@ -7704,6 +7690,23 @@
       "logic_version": "pattern_v4",
       "link": "reply",
       "link_arm": "site",
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "report:2026-12-31",
+      "id": "18066580169534396",
+      "at": "2026-12-31 19:21",
+      "kind": "report",
+      "slot": 19,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
       "form": "flat",
       "burst": false
     }
