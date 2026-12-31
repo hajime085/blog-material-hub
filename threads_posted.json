@@ -1267,24 +1267,10 @@
     "product:r8c04efa77",
     "report:2026-12-30",
     "product:rf202882a4",
-    "product:rea6268a48"
+    "product:rea6268a48",
+    "product:ra8cc6596f"
   ],
   "log": [
-    {
-      "key": "product:rb482690c5",
-      "id": "18119225078036327",
-      "at": "2026-11-11 17:20",
-      "kind": "product",
-      "slot": 17,
-      "catchup": false,
-      "cap": true,
-      "hook_type": "price",
-      "ask_type": "choice",
-      "category": "kaden",
-      "logic_version": "pattern_v3",
-      "link": "reply",
-      "link_arm": "site"
-    },
     {
       "key": "tip:13",
       "id": "18142757386618229",
@@ -7697,12 +7683,29 @@
       "link_arm": "site",
       "form": "flat",
       "burst": false
+    },
+    {
+      "key": "product:ra8cc6596f",
+      "id": "17972545278212901",
+      "at": "2026-12-31 09:21",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "baby-toy",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
     "date": "2026-12-31",
     "done": true,
     "target_tried": true,
-    "form_key": "product:rd429b31ad"
+    "form_key": "product:ra8cc6596f"
   }
 }
