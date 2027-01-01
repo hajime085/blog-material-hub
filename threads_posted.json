@@ -1272,24 +1272,10 @@
     "product:r207dbbbf6",
     "product:r65af34ff4",
     "report:2026-12-31",
-    "report:2027-01-01"
+    "report:2027-01-01",
+    "product:r90f7305f2"
   ],
   "log": [
-    {
-      "key": "product:rd5df705a4",
-      "id": "18397290649160783",
-      "at": "2026-11-12 17:20",
-      "kind": "product",
-      "slot": 17,
-      "catchup": false,
-      "cap": true,
-      "hook_type": "count",
-      "ask_type": "usage",
-      "category": "fashion",
-      "logic_version": "pattern_v3",
-      "link": "reply",
-      "link_arm": "site"
-    },
     {
       "key": "report:2026-11-12",
       "id": "18018445013955695",
@@ -7710,6 +7696,23 @@
       "logic_version": null,
       "link": "reply",
       "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r90f7305f2",
+      "id": "18492180154118109",
+      "at": "2027-01-01 09:20",
+      "kind": "product",
+      "slot": 9,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kaden",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
       "form": "flat",
       "burst": false
     }
