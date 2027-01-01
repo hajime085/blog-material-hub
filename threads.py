@@ -599,6 +599,47 @@ def event_posts(site, ev, n_kaimawari):
     return out
 
 
+def event_notice_posts(site, reply_link=False, now=None):
+    """開催中・開始直前の確定イベントの告知。日替わりで1本。
+
+    予定の投稿（schedule_post）は日程の一覧で、間隔の門があるため
+    実質1日1本まで。イベント週に19時・14時枠を告知へ振り替えても、
+    候補が空では商品に落ちる（2027-01-01 夜に実証：14時台が予定を
+    使い切り、振り替えた19:20は商品になった）。催しそのものの中身
+    （events.json の note。裏取り済みの事実だけ）を日替わりキーで
+    候補に足し、告知の材料を確保する。
+
+    長い催しで同じ文面を毎日出さないよう、出すのは開始48時間前〜
+    開始後3日と、終了48時間前〜終了まで。締切（deadline）は
+    特集のカウントダウン側で扱うので入れない。
+    """
+    if now is None:
+        now = datetime.now(JST).replace(tzinfo=None)
+    out = []
+    for a, b, ev in _confirmed_events():
+        if ev.get("kind") == "deadline":
+            continue
+        near_start = a - timedelta(hours=48) <= now <= a + timedelta(days=3)
+        near_end = b - timedelta(hours=48) <= now <= b
+        if not (near_start or near_end):
+            continue
+        name = ev.get("name") or ""
+        note = (ev.get("note") or "").strip()
+        if not name or not note:
+            continue
+        if now < a:
+            title = "%sは、%d月%d日 %02d:%02dからです。" % (
+                name, a.month, a.day, a.hour, a.minute)
+        else:
+            title = "%s、開催中です（%d月%d日 %02d:%02dまで）。" % (
+                name, b.month, b.day, b.hour, b.minute)
+        x = {"key": "notice:%s:%s" % (name, now.strftime("%Y-%m-%d")),
+             "title": title, "lead": note,
+             "path": schedule_link([(a, b, ev)])}
+        out.append((x["key"], compose_page(x, site, "", reply_link)))
+    return out
+
+
 def active_event(now=None):
     doc = load("events.json", {}) or {}
     if now is None:
@@ -1523,6 +1564,9 @@ def pick(cfg, posted, want, slot_hour=None, live_heads=None, burst=False):
     for x in (schedule_post() if not schedule_recent(posted, days=gap) else []):
         if x["key"] not in done:
             pools["event"].append((x["key"], compose_plain(x, site)))
+    for k, v in event_notice_posts(site, reply_link):
+        if k not in done:
+            pools["event"].append((k, v))
     for e in event_posts(site, ev, n_km):
         if e["key"] not in done:
             if e.get("parent") is not None:
