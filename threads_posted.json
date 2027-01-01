@@ -1274,24 +1274,10 @@
     "report:2026-12-31",
     "report:2027-01-01",
     "product:r90f7305f2",
-    "schedule:2027-W00-5"
+    "schedule:2027-W00-5",
+    "product:r1b2bb1d56"
   ],
   "log": [
-    {
-      "key": "product:rc2e11945a",
-      "id": "18092690927263201",
-      "at": "2026-11-12 20:00",
-      "kind": "product",
-      "slot": 20,
-      "catchup": false,
-      "cap": true,
-      "hook_type": "look",
-      "ask_type": "usage",
-      "category": "baby-toy",
-      "logic_version": "pattern_v3",
-      "link": "reply",
-      "link_arm": "site"
-    },
     {
       "key": "tip:16",
       "id": "18119888720069772",
@@ -7717,6 +7703,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r1b2bb1d56",
+      "id": "18122798549593183",
+      "at": "2027-01-01 17:20",
+      "kind": "product",
+      "slot": 17,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "food",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
