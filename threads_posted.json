@@ -1277,24 +1277,10 @@
     "schedule:2027-W00-5",
     "product:r1b2bb1d56",
     "product:r9e5e0d285",
-    "product:r9e741d73c"
+    "product:r9e741d73c",
+    "product:r580c2a732"
   ],
   "log": [
-    {
-      "key": "feature:cake:2026-11-30",
-      "id": "18449315536134243",
-      "at": "2026-11-13 14:20",
-      "kind": "feature",
-      "slot": 14,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "ask_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "reply",
-      "link_arm": null
-    },
     {
       "key": "feature:osechi:2026-11-30",
       "id": "18120131302803765",
@@ -7727,12 +7713,29 @@
       "link_arm": "site",
       "form": "tree",
       "burst": false
+    },
+    {
+      "key": "product:r580c2a732",
+      "id": "18010622817009808",
+      "at": "2027-01-02 07:20",
+      "kind": "product",
+      "slot": 7,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kaden",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
+      "burst": false
     }
   ],
   "tree_test": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "done": true,
     "target_tried": true,
-    "form_key": "product:r9e741d73c"
+    "form_key": "product:r580c2a732"
   }
 }
