@@ -37,8 +37,21 @@
       "postedAt": "2027-01-01",
       "bumpedAt": "2027-01-01T07:30:59",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
-      "captionAuto": true
+      "pitch_status": "ready",
+      "captionAuto": true,
+      "marketing": {
+        "body": "天然アパタイト配合のペーストで、内容量は100gです。",
+        "features": [
+          "天然アパタイト配合",
+          "100g"
+        ],
+        "hook": "歯磨き粉、観測60日で一番安い今が半額だった",
+        "hook_type": "price",
+        "name": "ホワイトニング歯磨き粉（キラルンペースト）",
+        "note": "毎日使うものは、下がった時に買い置きする派？",
+        "problem": "毎日使う消耗品は、値段が下がった時に気づきにくい",
+        "target": "歯磨き粉を買い置きする人"
+      }
     },
     {
       "id": "rf6e19b46e",
@@ -449,7 +462,7 @@
       "postedAt": "2027-01-01",
       "bumpedAt": "2027-01-01T00:00:00",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
+      "pitch_status": "ready",
       "pointInfo": {
         "rate": 1,
         "start": "",
@@ -669,8 +682,22 @@
       "postedAt": "2026-12-31",
       "bumpedAt": "2026-12-31T16:28:50",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
-      "captionAuto": true
+      "pitch_status": "ready",
+      "captionAuto": true,
+      "marketing": {
+        "body": "布製で折りたためる収納ボックス。おもちゃやおむつの収納にも使える形です。",
+        "features": [
+          "布製",
+          "折りたたみ",
+          "おもちゃ・おむつ収納"
+        ],
+        "hook": "布の収納ボックス、観測38日で一番安い今が半額",
+        "hook_type": "price",
+        "name": "折りたたみ収納ボックス（布）",
+        "note": "使わない時は畳んでしまえるのが布のいいところ。",
+        "problem": "収納は増えるほど場所を取る",
+        "target": "おもちゃや小物の収納を探す人"
+      }
     },
     {
       "id": "r59025b445",
@@ -942,8 +969,23 @@
       "postedAt": "2026-12-30",
       "bumpedAt": "2026-12-30T16:26:57",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
-      "captionAuto": true
+      "pitch_status": "ready",
+      "captionAuto": true,
+      "marketing": {
+        "body": "生麺300g×3袋で9食分。冷やしも温うどんも両対応と書いてあります。",
+        "features": [
+          "生麺9食分",
+          "300g×3袋",
+          "冷・温両対応",
+          "送料無料"
+        ],
+        "hook": "讃岐うどんの生麺9食、観測60日で一番安い今が30%引き",
+        "hook_type": "price",
+        "name": "讃岐うどん 生麺9食セット",
+        "note": "年末年始の麺もの、ストックは足りてる？",
+        "problem": "年末年始は買い物に出にくい日がある",
+        "target": "麺ものをストックする人"
+      }
     },
     {
       "id": "r59554b153",
@@ -1042,7 +1084,7 @@
       "postedAt": "2026-12-30",
       "bumpedAt": "2026-12-30T00:00:00",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
+      "pitch_status": "ready",
       "pointInfo": {
         "rate": 1,
         "start": "",
@@ -1051,7 +1093,21 @@
         "status": "ok",
         "checkedAt": "2027-01-01T07:33:09"
       },
-      "captionAuto": true
+      "captionAuto": true,
+      "marketing": {
+        "body": "ハイウエストでお腹周りまで覆う形。冬用の裏起毛タイツです。",
+        "features": [
+          "裏起毛",
+          "ハイウエスト",
+          "お腹周りまで"
+        ],
+        "hook": "お腹まで暖かい裏起毛タイツ、観測60日で一番安い今が23%引き",
+        "hook_type": "price",
+        "name": "元祖 裏起毛タイツ（腹巻タイプ）",
+        "note": "ハイウエストのタイツ、冬は手放せない人も多いはず。",
+        "problem": "お腹周りが冷えるタイツは冬に物足りない",
+        "target": "冬のタイツを探す人"
+      }
     },
     {
       "id": "r2f4220434",
@@ -1088,19 +1144,18 @@
       "postedAt": "2026-12-30",
       "bumpedAt": "2026-12-30T16:33:14",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
+      "pitch_status": "ready",
       "marketing": {
-        "ask": "無地ロンT、何色を買い足すこと多い？",
-        "body": "メンズの無地フライスVネック長袖Tシャツで、送料無料の定番タイプ",
+        "body": "メンズの無地フライスVネック長袖Tシャツ。送料無料の定番タイプです。",
         "features": [
           "無地・Vネック",
           "長袖Tシャツ",
           "送料無料"
         ],
-        "hook": "無地のロンTが3割以上下がってた。定番は下がった時に買い足すのが正解だよね。Vネック派いる？\n観測55日で一番安い今、989件・★4.32が33%引き",
-        "hook_type": "scene",
+        "hook": "無地のロンT、観測48日で一番安い今が33%引き。定番は下がった時に買い足す派？",
+        "hook_type": "price",
         "name": "無地フライス Vネック ロンT（メンズ）",
-        "note": "履歴を確かめたら、観測を始めてから一番安いところだった",
+        "note": "履歴を確かめたら、観測を始めてから一番安いところでした。",
         "problem": "無地のロンTは消耗するのに、買い足すタイミングを逃しがち",
         "target": "メンズの定番インナーを探す人"
       },
@@ -1168,7 +1223,7 @@
       "postedAt": "2026-12-30",
       "bumpedAt": "2026-12-30T00:00:00",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
+      "pitch_status": "ready",
       "pointInfo": {
         "rate": 1,
         "start": "",
@@ -1177,7 +1232,21 @@
         "status": "ok",
         "checkedAt": "2027-01-01T07:32:56"
       },
-      "captionAuto": true
+      "captionAuto": true,
+      "marketing": {
+        "body": "定番の無地フライス、クルーネックの7分袖です。送料無料。",
+        "features": [
+          "無地・クルーネック",
+          "7分袖",
+          "送料無料"
+        ],
+        "hook": "メンズの無地7分袖、観測54日で一番安い今が27%引き",
+        "hook_type": "price",
+        "name": "無地フライス クルーネック7分袖Tシャツ（メンズ）",
+        "note": "長袖と半袖のあいだ、7分袖の出番は意外と多い。",
+        "problem": "長袖と半袖のあいだの袖丈は選ぶ機会が少ない",
+        "target": "メンズの定番Tシャツを探す人"
+      }
     },
     {
       "id": "re147f94f0",
@@ -1206,7 +1275,7 @@
       "postedAt": "2026-12-30",
       "bumpedAt": "2026-12-30T00:00:00",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
+      "pitch_status": "ready",
       "pointInfo": {
         "rate": 1,
         "start": "",
@@ -1215,7 +1284,21 @@
         "status": "ok",
         "checkedAt": "2027-01-01T07:32:42"
       },
-      "captionAuto": true
+      "captionAuto": true,
+      "marketing": {
+        "body": "M・L・LLの3サイズ。裏起毛のハイネックインナーです。",
+        "features": [
+          "裏起毛",
+          "タートルネック",
+          "M・L・LL"
+        ],
+        "hook": "裏起毛のタートルネック、観測60日で一番安い今が29%引き",
+        "hook_type": "price",
+        "name": "裏起毛カットソー タートルネック",
+        "note": "首元まで暖かいインナー、冬の定番に入れてる？",
+        "problem": "首元が寒いと一枚多く着ることになる",
+        "target": "冬のインナーを探す人"
+      }
     },
     {
       "id": "rc928ca1b6",
@@ -1519,7 +1602,7 @@
       "postedAt": "2026-12-30",
       "bumpedAt": "2026-12-30T00:00:00",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
+      "pitch_status": "ready",
       "pointInfo": {
         "rate": 1,
         "start": "",
@@ -1529,17 +1612,17 @@
         "checkedAt": "2027-01-01T07:32:45"
       },
       "marketing": {
-        "body": "裏起毛のデニムパンツ。丈は2種類から選べて、ストレッチ入りです。",
+        "body": "丈は2種類から選べて、ストレッチ入りです。大きいサイズもあります。",
         "features": [
           "裏起毛",
           "2つの丈から選べる",
           "ストレッチデニム",
           "大きいサイズあり"
         ],
-        "hook": "冬の朝、冷たいデニムに足を通すの、地味に覚悟がいる",
-        "hook_type": "scene",
-        "name": "裏起毛の暖パンツ",
-        "note": "裏が起毛であったかい、冬のデニム",
+        "hook": "裏起毛のデニムパンツ、観測60日で一番安い今が20%引き",
+        "hook_type": "price",
+        "name": "裏起毛の暖パンツ（デニム）",
+        "note": "冬でもデニム派の人、裏起毛は試した？",
         "problem": "冬のデニムは冷たくて寒い",
         "target": "冬でもデニムをはきたい人"
       },
@@ -1615,8 +1698,23 @@
       "postedAt": "2026-12-30",
       "bumpedAt": "2026-12-30T11:27:22",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
-      "captionAuto": true
+      "pitch_status": "ready",
+      "captionAuto": true,
+      "marketing": {
+        "body": "温度は45度と55度の2段階。10000mAhでモバイルバッテリーとしても使えるタイプです。",
+        "features": [
+          "10000mAh",
+          "温度2段階",
+          "モバイルバッテリー兼用",
+          "1年保証"
+        ],
+        "hook": "充電式カイロ、観測31日で一番安い今が35%引き",
+        "hook_type": "price",
+        "name": "充電式カイロ 10000mAh（SEIMINA）",
+        "note": "使い捨てカイロ派と充電式派、どっちが多いんだろう。",
+        "problem": "使い捨てカイロは買うたびに減っていく",
+        "target": "冬の外出が多い人"
+      }
     },
     {
       "id": "ra48e7b82d",
@@ -1656,25 +1754,20 @@
       "postedAt": "2026-12-29",
       "bumpedAt": "2026-12-29T21:34:04",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
+      "pitch_status": "ready",
       "marketing": {
-        "hook_type": "discovery",
-        "target": "ワイドパンツを探している人",
-        "problem": "ウエストや丈が合うものを選びたい",
-        "use_case": "通勤・普段着",
+        "body": "ウエストはゴムと紐の2タイプ、丈は短めと普通から選べます。",
         "features": [
-          "ダブルタックのワイドパンツ",
-          "ウエストはゴムと紐の2タイプ",
-          "短め丈と普通丈",
-          "薄手・軽量"
+          "裏起毛・両面起毛",
+          "ウエスト2タイプ",
+          "丈2種類"
         ],
-        "benefits": [
-          "ウエストと丈を選べる"
-        ],
-        "hook": "ワイドパンツ、ウエストと丈を選べるものがあります。",
-        "body": "ダブルタックのワイドパンツです。\nウエストはゴムと紐の2タイプ、丈は短めと普通から選べます。",
-        "cta": "none",
-        "ask": "ワイドパンツを探している人、丈は短めと普通のどちらにしますか？"
+        "hook": "裏起毛のワイドパンツ、観測60日で一番安い今が54%引き",
+        "hook_type": "price",
+        "name": "裏起毛ワイドパンツ（タック入り）",
+        "note": "丈は短めと普通、どっちを選ぶことが多い？",
+        "problem": "ウエストや丈が合うものを選びたい",
+        "target": "ワイドパンツを探している人"
       }
     },
     {
@@ -2004,8 +2097,22 @@
       "postedAt": "2026-12-29",
       "bumpedAt": "2026-12-29T16:28:42",
       "lastSeen": "2027-01-01",
-      "pitch_status": "pending",
-      "captionAuto": true
+      "pitch_status": "ready",
+      "captionAuto": true,
+      "marketing": {
+        "body": "超音波アイロン トリートメントのヘアアイロン。色はグレージュです。",
+        "features": [
+          "超音波アイロン",
+          "ヤーマン公式",
+          "グレージュ"
+        ],
+        "hook": "ヤーマンのシャインプロ、観測43日で一番安い今が半額",
+        "hook_type": "price",
+        "name": "シャインプロ HC21（ヤーマン）",
+        "note": "公式の半額は、履歴を見ても一番安いところでした。",
+        "problem": "家電は値段の上下が大きく、買い時が分かりにくい",
+        "target": "ヘアアイロンを探す人"
+      }
     },
     {
       "id": "rc98af3a0e",
