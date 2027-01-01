@@ -731,7 +731,67 @@ def schedule_gap_days(th, day=None):
     p = pre_boost(th, day)
     if p:
         return int(p.get("scheduleGapDays", SCHEDULE_GAP_DAYS))
+    # 確定イベントのある週は、予定の投稿を1日間隔まで詰める
+    # （2027-01-01 furu 委任の枠振替とセット。19時・14時枠を告知に
+    # 振り替えても、間隔の門で告知の候補自体が空では意味がない。
+    # 残り日数が日替わりで変わるので、毎日出す価値がある）。
+    if event_week():
+        return 1
     return SCHEDULE_GAP_DAYS
+
+
+def _confirmed_events():
+    """events.json の確定イベント（開始・終了つき）だけを返す。
+
+    枠の振替判定用（2027-01-01 furu 委任）。「予想」の日程では
+    振り替えない。発表されていない日程を前提に編成を変えるのは、
+    告知文で予想を確定のように書くのと同じことになる。
+    kind=campaign（初売りのような買いまわりでない催し）も数える。
+    買いまわり案内（active_event）は従来どおり sale/marathon だけ。
+    """
+    doc = load("events.json", {}) or {}
+    out = []
+    for ev in doc.get("events", []):
+        if ev.get("status") != "確定":
+            continue
+        if ev.get("kind") not in ("sale", "marathon", "deadline", "campaign"):
+            continue
+        try:
+            a = datetime.strptime(ev["start"][:16], "%Y-%m-%d %H:%M")
+            b = datetime.strptime((ev.get("end") or ev["start"])[:16],
+                                  "%Y-%m-%d %H:%M")
+        except (ValueError, KeyError, TypeError):
+            continue
+        out.append((a, b, ev))
+    return out
+
+
+def event_week(now=None):
+    """確定イベントのある週か。開催中か、7日以内に始まるものがあるか。"""
+    now = (now or datetime.now(JST)).replace(tzinfo=None)
+    horizon = now + timedelta(days=7)
+    return any(a <= horizon and b >= now for a, b, _ev in _confirmed_events())
+
+
+def milestone_within(hours=48, now=None):
+    """確定イベントの開始が hours 時間以内に迫っているか。"""
+    now = (now or datetime.now(JST)).replace(tzinfo=None)
+    return any(now < a <= now + timedelta(hours=hours)
+               for a, _b, _ev in _confirmed_events())
+
+
+def report_recent(posted, days=6):
+    """直近 days 日以内に観測報告を出したか（週1回に絞る判定用）。"""
+    now = datetime.now(JST).replace(tzinfo=None)
+    for x in reversed(posted.get("log") or []):
+        if x.get("failed") or x.get("kind") != "report":
+            continue
+        try:
+            t = datetime.strptime(x["at"], "%Y-%m-%d %H:%M")
+        except (ValueError, KeyError):
+            continue
+        return (now - t).total_seconds() < days * 86400
+    return False
 
 
 def schedule_recent(posted, days=SCHEDULE_GAP_DAYS):
@@ -1559,6 +1619,20 @@ def pick(cfg, posted, want, slot_hour=None, live_heads=None, burst=False):
     # 候補が空の日は、埋め合わせの順で告知・特集・商品に落ちる。
     if not boost and str(hour) == "19" and kind == "tip":
         kind = "report"
+    # 枠の振替（2027-01-01 furu 委任）。告知型の表示中央値95.5が
+    # いちばん強く、報告9.0・豆知識4.0は1桁のままのため。
+    # ①確定イベントのある週は19時枠を告知に振り替え、報告は週1回まで
+    #   （直近6日に報告が出ていなければ、その日が週の1回）。
+    # ②節目（確定イベントの開始）の48時間以内は14時枠を告知に固定する。
+    #   エントリー前に買った分は対象外になる催しが多く、開始前日の
+    #   告知でないと間に合わない（2026-12-31 初売りで実証）。
+    # 告知の候補が空の日は、埋め合わせの順で特集・商品に落ちる。
+    if not boost and kind == "report" and event_week() \
+            and report_recent(posted):
+        kind = "event"
+    if not boost and str(hour) == "14" and kind == "feature" \
+            and milestone_within(48):
+        kind = "event"
     if kind not in pools:
         kind = "product"
 
