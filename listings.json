@@ -147,9 +147,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:32:56",
+          "fetchedAt": "2027-01-01T11:32:45",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:32:56"
+          "checkedAt": "2027-01-01T11:32:45"
         },
         "listPrice": 1498,
         "priceBasis": "history",
@@ -163,19 +163,18 @@
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T16:33:14",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "marketing": {
-          "ask": "無地ロンT、何色を買い足すこと多い？",
-          "body": "メンズの無地フライスVネック長袖Tシャツで、送料無料の定番タイプ",
+          "body": "メンズの無地フライスVネック長袖Tシャツ。送料無料の定番タイプです。",
           "features": [
             "無地・Vネック",
             "長袖Tシャツ",
             "送料無料"
           ],
-          "hook": "無地のロンTが3割以上下がってた。定番は下がった時に買い足すのが正解だよね。Vネック派いる？\n観測55日で一番安い今、989件・★4.32が33%引き",
-          "hook_type": "scene",
+          "hook": "無地のロンT、観測48日で一番安い今が33%引き。定番は下がった時に買い足す派？",
+          "hook_type": "price",
           "name": "無地フライス Vネック ロンT（メンズ）",
-          "note": "履歴を確かめたら、観測を始めてから一番安いところだった",
+          "note": "履歴を確かめたら、観測を始めてから一番安いところでした。",
           "problem": "無地のロンTは消耗するのに、買い足すタイミングを逃しがち",
           "target": "メンズの定番インナーを探す人"
         },
@@ -561,9 +560,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:26:34",
+          "fetchedAt": "2027-01-01T11:26:44",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:34"
+          "checkedAt": "2027-01-01T11:26:44"
         },
         "captionAuto": true,
         "marketing": {
@@ -2043,9 +2042,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:30:29",
+          "fetchedAt": "2027-01-01T11:30:21",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:30:29"
+          "checkedAt": "2027-01-01T11:30:21"
         },
         "captionAuto": true,
         "marketing": {
@@ -2161,9 +2160,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:28:11",
+          "fetchedAt": "2027-01-01T11:28:11",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:28:11"
+          "checkedAt": "2027-01-01T11:28:11"
         },
         "captionAuto": true,
         "marketing": {
@@ -2415,9 +2414,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:32:14",
+          "fetchedAt": "2027-01-01T11:32:04",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:32:14"
+          "checkedAt": "2027-01-01T11:32:04"
         },
         "listPrice": 1599,
         "priceBasis": "history",
@@ -2636,9 +2635,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:34:06",
+          "fetchedAt": "2027-01-01T11:34:09",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:34:06"
+          "checkedAt": "2027-01-01T11:34:09"
         },
         "captionAuto": true
       }
@@ -2668,9 +2667,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:28:11",
+          "fetchedAt": "2027-01-01T11:28:11",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:28:11"
+          "checkedAt": "2027-01-01T11:28:11"
         },
         "listPrice": 5380,
         "priceBasis": "history",
@@ -3250,9 +3249,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:27:56",
+          "fetchedAt": "2027-01-01T11:27:57",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:27:56"
+          "checkedAt": "2027-01-01T11:27:57"
         },
         "listPrice": 27500,
         "priceBasis": "history",
@@ -3266,8 +3265,22 @@
         "postedAt": "2026-12-29",
         "bumpedAt": "2026-12-29T16:28:42",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "body": "超音波アイロン トリートメントのヘアアイロン。色はグレージュです。",
+          "features": [
+            "超音波アイロン",
+            "ヤーマン公式",
+            "グレージュ"
+          ],
+          "hook": "ヤーマンのシャインプロ、観測43日で一番安い今が半額",
+          "hook_type": "price",
+          "name": "シャインプロ HC21（ヤーマン）",
+          "note": "公式の半額は、履歴を見ても一番安いところでした。",
+          "problem": "家電は値段の上下が大きく、買い時が分かりにくい",
+          "target": "ヘアアイロンを探す人"
+        }
       }
     },
     {
@@ -3384,9 +3397,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:28:11",
+          "fetchedAt": "2027-01-01T11:28:11",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:28:11"
+          "checkedAt": "2027-01-01T11:28:11"
         },
         "listPrice": 2580,
         "priceBasis": "history",
@@ -3443,9 +3456,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:28:42",
+          "fetchedAt": "2027-01-01T11:28:41",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:28:42"
+          "checkedAt": "2027-01-01T11:28:41"
         },
         "listPrice": 3980,
         "priceBasis": "history",
@@ -3515,9 +3528,9 @@
           "rate": 10,
           "start": "2025-09-30 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2027-01-01T07:27:53",
+          "fetchedAt": "2027-01-01T11:27:54",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:27:53"
+          "checkedAt": "2027-01-01T11:27:54"
         }
       },
       "axis": "point",
@@ -3565,9 +3578,9 @@
           "rate": 10,
           "start": "2026-03-19 13:00",
           "end": "9999-12-31 23:59",
-          "fetchedAt": "2027-01-01T07:27:53",
+          "fetchedAt": "2027-01-01T11:27:54",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:27:53"
+          "checkedAt": "2027-01-01T11:27:54"
         }
       },
       "axis": "point",
@@ -3673,9 +3686,9 @@
           "rate": 5,
           "start": "2026-12-24 14:00",
           "end": "2027-01-09 11:59",
-          "fetchedAt": "2027-01-01T07:28:05",
+          "fetchedAt": "2027-01-01T11:28:05",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:28:05"
+          "checkedAt": "2027-01-01T11:28:05"
         }
       },
       "axis": "point",
@@ -3826,9 +3839,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:27:42",
+          "fetchedAt": "2027-01-01T11:27:44",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:27:42"
+          "checkedAt": "2027-01-01T11:27:44"
         },
         "listPrice": 580,
         "priceBasis": "history",
@@ -3875,7 +3888,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tspi7.jeifo3f0.g00tspi7.jeifp5fc/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fryos-shop%2F10000060%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fryos-shop%2Fi%2F10000024%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "エアロシルク やさしいシルク",
         "reviewAverage": 4.5,
-        "reviewCount": 15114,
+        "reviewCount": 15115,
         "itemCode": "ryos-shop:10000024",
         "genreId": "215663",
         "startTime": "",
@@ -3884,9 +3897,9 @@
           "rate": 10,
           "start": "2026-12-31 15:00",
           "end": "2027-01-12 12:59",
-          "fetchedAt": "2027-01-01T07:33:40",
+          "fetchedAt": "2027-01-01T11:33:44",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:33:40"
+          "checkedAt": "2027-01-01T11:33:44"
         },
         "listPrice": 2330,
         "priceBasis": "history",
@@ -4226,9 +4239,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:28:22",
+          "fetchedAt": "2027-01-01T11:28:22",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:28:22"
+          "checkedAt": "2027-01-01T11:28:22"
         },
         "captionAuto": true,
         "marketing": {
@@ -4404,14 +4417,14 @@
         "postedAt": "2027-01-01",
         "bumpedAt": "2027-01-01T00:00:00",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:34:39",
+          "fetchedAt": "2027-01-01T11:32:58",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:34:39"
+          "checkedAt": "2027-01-01T11:32:58"
         },
         "marketing": {
           "body": "カップが縫い付けられたブラトップ。ブラを別に着けずに着られるインナーで、ナイトブラとしても使えます。",
@@ -4528,9 +4541,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:34:00",
+          "fetchedAt": "2027-01-01T11:34:04",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:34:00"
+          "checkedAt": "2027-01-01T11:34:04"
         },
         "captionAuto": true,
         "marketing": {
@@ -4575,9 +4588,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:33:56",
+          "fetchedAt": "2027-01-01T11:34:00",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:33:56"
+          "checkedAt": "2027-01-01T11:34:00"
         },
         "listPrice": 2750,
         "priceBasis": "history",
@@ -4591,8 +4604,22 @@
         "postedAt": "2026-12-31",
         "bumpedAt": "2026-12-31T16:28:50",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "body": "布製で折りたためる収納ボックス。おもちゃやおむつの収納にも使える形です。",
+          "features": [
+            "布製",
+            "折りたたみ",
+            "おもちゃ・おむつ収納"
+          ],
+          "hook": "布の収納ボックス、観測38日で一番安い今が半額",
+          "hook_type": "price",
+          "name": "折りたたみ収納ボックス（布）",
+          "note": "使わない時は畳んでしまえるのが布のいいところ。",
+          "problem": "収納は増えるほど場所を取る",
+          "target": "おもちゃや小物の収納を探す人"
+        }
       }
     },
     {
@@ -4725,9 +4752,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:32:44",
+          "fetchedAt": "2027-01-01T11:32:33",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:32:44"
+          "checkedAt": "2027-01-01T11:32:33"
         },
         "captionAuto": true,
         "marketing": {
@@ -4786,9 +4813,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:32:45",
+          "fetchedAt": "2027-01-01T11:32:35",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:32:45"
+          "checkedAt": "2027-01-01T11:32:35"
         },
         "captionAuto": true
       }
@@ -4818,9 +4845,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:32:47",
+          "fetchedAt": "2027-01-01T11:32:36",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:32:47"
+          "checkedAt": "2027-01-01T11:32:36"
         },
         "listPrice": 1790,
         "priceBasis": "history",
@@ -4986,9 +5013,9 @@
           "rate": 15,
           "start": "2026-12-26 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:27:54",
+          "fetchedAt": "2027-01-01T11:27:56",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:27:54"
+          "checkedAt": "2027-01-01T11:27:56"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5077,9 +5104,9 @@
           "rate": 10,
           "start": "2026-12-29 14:00",
           "end": "2027-01-04 23:59",
-          "fetchedAt": "2027-01-01T07:27:59",
+          "fetchedAt": "2027-01-01T11:28:00",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:27:59"
+          "checkedAt": "2027-01-01T11:28:00"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5123,9 +5150,9 @@
           "rate": 5,
           "start": "2026-12-29 12:00",
           "end": "2027-01-06 11:59",
-          "fetchedAt": "2027-01-01T07:26:37",
+          "fetchedAt": "2027-01-01T11:26:47",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:37"
+          "checkedAt": "2027-01-01T11:26:47"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5170,9 +5197,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:26:27",
+          "fetchedAt": "2027-01-01T11:26:37",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:27"
+          "checkedAt": "2027-01-01T11:26:37"
         },
         "listPrice": 798,
         "priceBasis": "history",
@@ -5186,8 +5213,23 @@
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T16:26:57",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "body": "生麺300g×3袋で9食分。冷やしも温うどんも両対応と書いてあります。",
+          "features": [
+            "生麺9食分",
+            "300g×3袋",
+            "冷・温両対応",
+            "送料無料"
+          ],
+          "hook": "讃岐うどんの生麺9食、観測60日で一番安い今が30%引き",
+          "hook_type": "price",
+          "name": "讃岐うどん 生麺9食セット",
+          "note": "年末年始の麺もの、ストックは足りてる？",
+          "problem": "年末年始は買い物に出にくい日がある",
+          "target": "麺ものをストックする人"
+        }
       }
     },
     {
@@ -5215,9 +5257,9 @@
           "rate": 6,
           "start": "2026-12-30 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:27:58",
+          "fetchedAt": "2027-01-01T11:27:58",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:27:58"
+          "checkedAt": "2027-01-01T11:27:58"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5270,16 +5312,30 @@
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T00:00:00",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:32:56",
+          "fetchedAt": "2027-01-01T11:32:45",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:32:56"
+          "checkedAt": "2027-01-01T11:32:45"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "body": "定番の無地フライス、クルーネックの7分袖です。送料無料。",
+          "features": [
+            "無地・クルーネック",
+            "7分袖",
+            "送料無料"
+          ],
+          "hook": "メンズの無地7分袖、観測54日で一番安い今が27%引き",
+          "hook_type": "price",
+          "name": "無地フライス クルーネック7分袖Tシャツ（メンズ）",
+          "note": "長袖と半袖のあいだ、7分袖の出番は意外と多い。",
+          "problem": "長袖と半袖のあいだの袖丈は選ぶ機会が少ない",
+          "target": "メンズの定番Tシャツを探す人"
+        }
       }
     },
     {
@@ -5315,27 +5371,27 @@
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T00:00:00",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:32:45",
+          "fetchedAt": "2027-01-01T11:32:35",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:32:45"
+          "checkedAt": "2027-01-01T11:32:35"
         },
         "marketing": {
-          "body": "裏起毛のデニムパンツ。丈は2種類から選べて、ストレッチ入りです。",
+          "body": "丈は2種類から選べて、ストレッチ入りです。大きいサイズもあります。",
           "features": [
             "裏起毛",
             "2つの丈から選べる",
             "ストレッチデニム",
             "大きいサイズあり"
           ],
-          "hook": "冬の朝、冷たいデニムに足を通すの、地味に覚悟がいる",
-          "hook_type": "scene",
-          "name": "裏起毛の暖パンツ",
-          "note": "裏が起毛であったかい、冬のデニム",
+          "hook": "裏起毛のデニムパンツ、観測60日で一番安い今が20%引き",
+          "hook_type": "price",
+          "name": "裏起毛の暖パンツ（デニム）",
+          "note": "冬でもデニム派の人、裏起毛は試した？",
           "problem": "冬のデニムは冷たくて寒い",
           "target": "冬でもデニムをはきたい人"
         },
@@ -5367,9 +5423,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:28:11",
+          "fetchedAt": "2027-01-01T11:28:11",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:28:11"
+          "checkedAt": "2027-01-01T11:28:11"
         },
         "listPrice": 5980,
         "priceBasis": "title",
@@ -5383,8 +5439,23 @@
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T11:27:22",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "body": "温度は45度と55度の2段階。10000mAhでモバイルバッテリーとしても使えるタイプです。",
+          "features": [
+            "10000mAh",
+            "温度2段階",
+            "モバイルバッテリー兼用",
+            "1年保証"
+          ],
+          "hook": "充電式カイロ、観測31日で一番安い今が35%引き",
+          "hook_type": "price",
+          "name": "充電式カイロ 10000mAh（SEIMINA）",
+          "note": "使い捨てカイロ派と充電式派、どっちが多いんだろう。",
+          "problem": "使い捨てカイロは買うたびに減っていく",
+          "target": "冬の外出が多い人"
+        }
       }
     },
     {
@@ -5397,8 +5468,8 @@
         "id": "ra24bd7228",
         "category": "fashion",
         "title": "元祖 裏起毛 タイツ レギンス レディース 冬 お腹周りまで暖かい 腹巻タイツ ハイウエスト…",
-        "rawTitle": "80%OFF【12/31 10時~24H限定：1枚あたり333円！3枚セット購入で】元祖 裏起毛 タイツ レギンス レディース 冬 お腹周りまで暖かい 腹巻タイツ ハイウエスト ヒートインナー Yラインカバー 腹巻 防寒 温かい 【 裏起毛タイツ＆レギンス 】 元祖裏起毛 ダークエンジェル",
-        "price": 999,
+        "rawTitle": "80%OFF【期間限定：1枚あたり336円！3枚セット購入で】元祖 裏起毛 タイツ レギンス レディース 冬 お腹周りまで暖かい 腹巻タイツ ハイウエスト ヒートインナー Yラインカバー 腹巻 防寒 温かい 【 裏起毛タイツ＆レギンス 】 元祖裏起毛 ダークエンジェル",
+        "price": 1009,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/darkangel/cabinet/12863863/10/01216-main-261006.jpg?_ex=600x600",
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8qj7.jeifo2ee.g00q8qj7.jeifpbbc/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2F312-535-01216%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2Fi%2F10002101%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "Dark Angel (ダークエンジェル)",
@@ -5406,8 +5477,8 @@
         "reviewCount": 132129,
         "itemCode": "darkangel:10002101",
         "genreId": "206440",
-        "startTime": "2026-12-31 10:00",
-        "endTime": "2027-01-01 09:59",
+        "startTime": "2027-01-01 10:00",
+        "endTime": "2027-01-02 09:59",
         "listPrice": 1299,
         "priceBasis": "history",
         "caption": "観測60日の中央値1,299円のところ999円。いまが観測期間の最安値です。",
@@ -5416,20 +5487,34 @@
         "tags": [
           "送料無料"
         ],
-        "unitNote": "1枚あたり333円",
+        "unitNote": "1枚あたり336円",
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T00:00:00",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:33:09",
+          "fetchedAt": "2027-01-01T11:32:58",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:33:09"
+          "checkedAt": "2027-01-01T11:32:58"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "body": "ハイウエストでお腹周りまで覆う形。冬用の裏起毛タイツです。",
+          "features": [
+            "裏起毛",
+            "ハイウエスト",
+            "お腹周りまで"
+          ],
+          "hook": "お腹まで暖かい裏起毛タイツ、観測60日で一番安い今が23%引き",
+          "hook_type": "price",
+          "name": "元祖 裏起毛タイツ（腹巻タイプ）",
+          "note": "ハイウエストのタイツ、冬は手放せない人も多いはず。",
+          "problem": "お腹周りが冷えるタイツは冬に物足りない",
+          "target": "冬のタイツを探す人"
+        }
       }
     },
     {
@@ -5457,9 +5542,9 @@
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:33:11",
+          "fetchedAt": "2027-01-01T11:32:59",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:33:11"
+          "checkedAt": "2027-01-01T11:32:59"
         },
         "listPrice": 2690,
         "priceBasis": "history",
@@ -5476,25 +5561,20 @@
         "postedAt": "2026-12-29",
         "bumpedAt": "2026-12-29T21:34:04",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "marketing": {
-          "hook_type": "discovery",
-          "target": "ワイドパンツを探している人",
-          "problem": "ウエストや丈が合うものを選びたい",
-          "use_case": "通勤・普段着",
+          "body": "ウエストはゴムと紐の2タイプ、丈は短めと普通から選べます。",
           "features": [
-            "ダブルタックのワイドパンツ",
-            "ウエストはゴムと紐の2タイプ",
-            "短め丈と普通丈",
-            "薄手・軽量"
+            "裏起毛・両面起毛",
+            "ウエスト2タイプ",
+            "丈2種類"
           ],
-          "benefits": [
-            "ウエストと丈を選べる"
-          ],
-          "hook": "ワイドパンツ、ウエストと丈を選べるものがあります。",
-          "body": "ダブルタックのワイドパンツです。\nウエストはゴムと紐の2タイプ、丈は短めと普通から選べます。",
-          "cta": "none",
-          "ask": "ワイドパンツを探している人、丈は短めと普通のどちらにしますか？"
+          "hook": "裏起毛のワイドパンツ、観測60日で一番安い今が54%引き",
+          "hook_type": "price",
+          "name": "裏起毛ワイドパンツ（タック入り）",
+          "note": "丈は短めと普通、どっちを選ぶことが多い？",
+          "problem": "ウエストや丈が合うものを選びたい",
+          "target": "ワイドパンツを探している人"
         }
       }
     },
@@ -5531,16 +5611,30 @@
         "postedAt": "2026-12-30",
         "bumpedAt": "2026-12-30T00:00:00",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
+        "pitch_status": "ready",
         "pointInfo": {
           "rate": 1,
           "start": "",
           "end": "",
-          "fetchedAt": "2027-01-01T07:32:42",
+          "fetchedAt": "2027-01-01T11:32:32",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:32:42"
+          "checkedAt": "2027-01-01T11:32:32"
         },
-        "captionAuto": true
+        "captionAuto": true,
+        "marketing": {
+          "body": "M・L・LLの3サイズ。裏起毛のハイネックインナーです。",
+          "features": [
+            "裏起毛",
+            "タートルネック",
+            "M・L・LL"
+          ],
+          "hook": "裏起毛のタートルネック、観測60日で一番安い今が29%引き",
+          "hook_type": "price",
+          "name": "裏起毛カットソー タートルネック",
+          "note": "首元まで暖かいインナー、冬の定番に入れてる？",
+          "problem": "首元が寒いと一枚多く着ることになる",
+          "target": "冬のインナーを探す人"
+        }
       }
     },
     {
@@ -5581,9 +5675,9 @@
           "rate": 6,
           "start": "2026-12-30 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:28:05",
+          "fetchedAt": "2027-01-01T11:28:05",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:28:05"
+          "checkedAt": "2027-01-01T11:28:05"
         },
         "captionAuto": true
       },
@@ -5615,9 +5709,9 @@
           "rate": 5,
           "start": "2027-01-01 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:26:37",
+          "fetchedAt": "2027-01-01T11:26:47",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:37"
+          "checkedAt": "2027-01-01T11:26:47"
         },
         "listPrice": 8209,
         "priceBasis": "history",
@@ -5674,9 +5768,9 @@
           "rate": 5,
           "start": "2026-12-25 20:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:31:11",
+          "fetchedAt": "2027-01-01T11:31:02",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:31:11"
+          "checkedAt": "2027-01-01T11:31:02"
         },
         "marketing": {
           "body": "カナル型の有線イヤホン。プラグは3.5mmのL字型で、重低音タイプです。",
@@ -5721,9 +5815,9 @@
           "rate": 5,
           "start": "2027-01-01 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:26:38",
+          "fetchedAt": "2027-01-01T11:26:48",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:38"
+          "checkedAt": "2027-01-01T11:26:48"
         },
         "listPrice": 8236,
         "priceBasis": "history",
@@ -5767,9 +5861,9 @@
           "rate": 5,
           "start": "2027-01-01 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:26:32",
+          "fetchedAt": "2027-01-01T11:26:43",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:32"
+          "checkedAt": "2027-01-01T11:26:43"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5814,9 +5908,9 @@
           "rate": 6,
           "start": "2027-01-01 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:26:37",
+          "fetchedAt": "2027-01-01T11:26:47",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:37"
+          "checkedAt": "2027-01-01T11:26:47"
         },
         "listPrice": 8269,
         "priceBasis": "history",
@@ -5860,9 +5954,9 @@
           "rate": 20,
           "start": "2027-01-09 20:00",
           "end": "2027-01-18 23:59",
-          "fetchedAt": "2027-01-01T07:30:30",
+          "fetchedAt": "2027-01-01T11:30:23",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:30:30"
+          "checkedAt": "2027-01-01T11:30:23"
         },
         "listPrice": 1298,
         "priceBasis": "history",
@@ -5876,8 +5970,21 @@
         "postedAt": "2027-01-01",
         "bumpedAt": "2027-01-01T07:30:59",
         "lastSeen": "2027-01-01",
-        "pitch_status": "pending",
-        "captionAuto": true
+        "pitch_status": "ready",
+        "captionAuto": true,
+        "marketing": {
+          "body": "天然アパタイト配合のペーストで、内容量は100gです。",
+          "features": [
+            "天然アパタイト配合",
+            "100g"
+          ],
+          "hook": "歯磨き粉、観測60日で一番安い今が半額だった",
+          "hook_type": "price",
+          "name": "ホワイトニング歯磨き粉（キラルンペースト）",
+          "note": "毎日使うものは、下がった時に買い置きする派？",
+          "problem": "毎日使う消耗品は、値段が下がった時に気づきにくい",
+          "target": "歯磨き粉を買い置きする人"
+        }
       }
     },
     {
@@ -5905,9 +6012,9 @@
           "rate": 6,
           "start": "2027-01-01 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:26:39",
+          "fetchedAt": "2027-01-01T11:26:49",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:39"
+          "checkedAt": "2027-01-01T11:26:49"
         },
         "listPrice": null,
         "priceBasis": null,
@@ -5999,9 +6106,9 @@
           "rate": 5,
           "start": "2027-01-01 00:00",
           "end": "2027-01-03 23:59",
-          "fetchedAt": "2027-01-01T07:26:37",
+          "fetchedAt": "2027-01-01T11:26:47",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:37"
+          "checkedAt": "2027-01-01T11:26:47"
         },
         "listPrice": 7998,
         "priceBasis": "history",
@@ -6021,6 +6128,53 @@
       "point_end": "2027-01-03T23:59:00+09:00"
     },
     {
+      "id": "rdba04890e",
+      "listed_on": "2027-01-01",
+      "theme": null,
+      "last_seen": "2027-01-01",
+      "snapshot_updated": "2027-01-01",
+      "snapshot": {
+        "id": "rdba04890e",
+        "category": "beauty",
+        "title": "【サイズ交換無料】腰用ベルト 3DサポートPRO 腰サポーター コルセット 骨盤ベルト 腰 ベルト…",
+        "rawTitle": "【楽天1位】【サイズ交換無料】腰用ベルト 3DサポートPRO 腰サポーター コルセット 骨盤ベルト 腰 ベルト サポーター 腰ベルト ベルト 腰用 姿勢 腰椎 夏用 冬用 大きいサイズ 簡単 スポーツ メッシュ 座り仕事 立ち仕事 女性用 男性用 スポーツ 薄い",
+        "price": 1780,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/life-mart/cabinet/13852649/imgrc0122159504.jpg?_ex=600x600",
+        "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2zp7.jeifo163.g00s2zp7.jeifpe87/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flife-mart%2F10000224%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flife-mart%2Fi%2F10000224%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
+        "shop": "LifeMart",
+        "reviewAverage": 4.19,
+        "reviewCount": 2368,
+        "itemCode": "life-mart:10000224",
+        "genreId": "204754",
+        "startTime": "",
+        "endTime": "",
+        "pointInfo": {
+          "rate": 20,
+          "start": "2027-01-01 11:00",
+          "end": "2027-01-04 06:59",
+          "fetchedAt": "2027-01-01T11:30:25",
+          "status": "ok",
+          "checkedAt": "2027-01-01T11:30:25"
+        },
+        "listPrice": null,
+        "priceBasis": null,
+        "caption": "12月4日までの期間限定でショップポイント20倍。獲得目安は約324ptです。",
+        "tags": [
+          "ウォッチ中",
+          "送料無料"
+        ],
+        "points": [],
+        "description": "",
+        "unitNote": null,
+        "postedAt": "2026-11-21",
+        "bumpedAt": "2026-11-21T00:00:00",
+        "lastSeen": "2027-01-01",
+        "captionAuto": true
+      },
+      "axis": "point",
+      "point_end": "2027-01-04T06:59:00+09:00"
+    },
+    {
       "id": "rfd7b158d3",
       "listed_on": "2027-01-01",
       "theme": null,
@@ -6036,7 +6190,7 @@
         "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r77t7.jeifo486.g00r77t7.jeifpcad/_RTLink162012?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F201175%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkouragumi%2Fi%2F10001520%2F&rafcid=wsc_i_is_7ab4e8d9-1b30-4f48-9985-839a72b3595d",
         "shop": "越前かに職人甲羅組(DENSHOKU)",
         "reviewAverage": 4.5,
-        "reviewCount": 21542,
+        "reviewCount": 21544,
         "itemCode": "kouragumi:10001520",
         "genreId": "304578",
         "startTime": "",
@@ -6058,9 +6212,9 @@
           "rate": 5,
           "start": "2027-01-01 00:00",
           "end": "2027-01-01 23:59",
-          "fetchedAt": "2027-01-01T07:26:23",
+          "fetchedAt": "2027-01-01T11:26:33",
           "status": "ok",
-          "checkedAt": "2027-01-01T07:26:23"
+          "checkedAt": "2027-01-01T11:26:33"
         },
         "captionAuto": true
       },
@@ -6069,32 +6223,15 @@
     }
   ],
   "automation": {
-    "applied_at": "2027-01-01T07:34:51+09:00",
-    "products_count": 1097,
-    "history_entries": 433245,
-    "added": [
-      "r9e5e0d285",
-      "r4a1673064"
-    ],
-    "expired": [
-      "r4a1673064"
-    ],
+    "applied_at": "2027-01-01T11:34:42+09:00",
+    "products_count": 1100,
+    "history_entries": 433251,
+    "added": [],
+    "expired": [],
     "point_added": [
-      "rfd7b158d3",
-      "r7dfa6596d",
-      "rcdb27da90",
-      "rbb23ea817",
-      "r0182f8ae9",
-      "r9325496d1",
-      "r54ef45a99",
-      "raff6a955f"
-    ],
-    "point_expired": [
-      "r396d1bb7a",
-      "rea38b4e0e",
-      "reebc66fef",
       "rdba04890e"
     ],
+    "point_expired": [],
     "forced": false
   }
 }
