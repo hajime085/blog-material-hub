@@ -609,9 +609,14 @@ def event_notice_posts(site, reply_link=False, now=None):
     （events.json の note。裏取り済みの事実だけ）を日替わりキーで
     候補に足し、告知の材料を確保する。
 
-    長い催しで同じ文面を毎日出さないよう、出すのは開始48時間前〜
-    開始後3日と、終了48時間前〜終了まで。締切（deadline）は
-    特集のカウントダウン側で扱うので入れない。
+    窓は開始48時間前〜終了までの全期間。開始後3日で切ると、長い
+    催しの中盤（初売りなら1/5〜1/12）に告知材料が空になり、19時
+    振替が再び空振りする（2027-01-02 実測で判明）。
+
+    note の鮮度で切る：エントリー受付（entryEnd）を過ぎたら、note
+    には終了済みの企画（新春ポイントアップ祭など）が現在形で残る
+    ため出さず、残り日数の短い文面に差し替える。締切（deadline）
+    は特集のカウントダウン側で扱うので入れない。
     """
     if now is None:
         now = datetime.now(JST).replace(tzinfo=None)
@@ -619,9 +624,7 @@ def event_notice_posts(site, reply_link=False, now=None):
     for a, b, ev in _confirmed_events():
         if ev.get("kind") == "deadline":
             continue
-        near_start = a - timedelta(hours=48) <= now <= a + timedelta(days=3)
-        near_end = b - timedelta(hours=48) <= now <= b
-        if not (near_start or near_end):
+        if not (a - timedelta(hours=48) <= now <= b):
             continue
         name = ev.get("name") or ""
         note = (ev.get("note") or "").strip()
@@ -630,11 +633,19 @@ def event_notice_posts(site, reply_link=False, now=None):
         if now < a:
             title = "%sは、%d月%d日 %02d:%02dからです。" % (
                 name, a.month, a.day, a.hour, a.minute)
+            lead = note
         else:
             title = "%s、開催中です（%d月%d日 %02d:%02dまで）。" % (
                 name, b.month, b.day, b.hour, b.minute)
+            entry_end = _ev_dt(ev.get("entryEnd"), end=True)
+            if entry_end and now > entry_end:
+                days = (b.date() - now.date()).days
+                lead = "終了まであと%d日です。" % days if days > 0 \
+                    else "今日が最終日です。"
+            else:
+                lead = note
         x = {"key": "notice:%s:%s" % (name, now.strftime("%Y-%m-%d")),
-             "title": title, "lead": note,
+             "title": title, "lead": lead,
              "path": schedule_link([(a, b, ev)])}
         out.append((x["key"], compose_page(x, site, "", reply_link)))
     return out
