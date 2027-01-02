@@ -1282,24 +1282,10 @@
     "product:re147f94f0",
     "notice:楽天初売り:2027-01-02",
     "flash:hatsuuri-coupon-20270102",
-    "schedule:2027-W00-6"
+    "schedule:2027-W00-6",
+    "product:r914b16f10"
   ],
   "log": [
-    {
-      "key": "product:rdaba5f8cd",
-      "id": "17917995258547616",
-      "at": "2026-11-14 09:20",
-      "kind": "product",
-      "slot": 9,
-      "catchup": false,
-      "cap": true,
-      "hook_type": "price",
-      "ask_type": null,
-      "category": "pc",
-      "logic_version": "pattern_v4",
-      "link": "reply",
-      "link_arm": "site"
-    },
     {
       "key": "schedule:2026-W45-6",
       "id": "18104041571560440",
@@ -7741,6 +7727,23 @@
       "link": "reply",
       "link_arm": null,
       "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "product:r914b16f10",
+      "id": "18433705885158958",
+      "at": "2027-01-02 20:00",
+      "kind": "product",
+      "slot": 20,
+      "catchup": false,
+      "cap": true,
+      "hook_type": "price",
+      "ask_type": null,
+      "category": "kitchen",
+      "logic_version": "pattern_v4",
+      "link": "reply",
+      "link_arm": "site",
+      "form": "tree",
       "burst": false
     }
   ],
