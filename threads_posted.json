@@ -1281,24 +1281,10 @@
     "product:r580c2a732",
     "product:re147f94f0",
     "notice:楽天初売り:2027-01-02",
-    "flash:hatsuuri-coupon-20270102"
+    "flash:hatsuuri-coupon-20270102",
+    "schedule:2027-W00-6"
   ],
   "log": [
-    {
-      "key": "tip:08",
-      "id": "17970003210208441",
-      "at": "2026-11-14 07:20",
-      "kind": "tip",
-      "slot": 7,
-      "catchup": false,
-      "cap": null,
-      "hook_type": null,
-      "ask_type": null,
-      "category": null,
-      "logic_version": null,
-      "link": "reply",
-      "link_arm": null
-    },
     {
       "key": "product:rdaba5f8cd",
       "id": "17917995258547616",
@@ -7729,6 +7715,23 @@
       "at": "2027-01-02 17:20",
       "kind": "page",
       "slot": 17,
+      "catchup": false,
+      "cap": null,
+      "hook_type": null,
+      "ask_type": null,
+      "category": null,
+      "logic_version": null,
+      "link": "reply",
+      "link_arm": null,
+      "form": "flat",
+      "burst": false
+    },
+    {
+      "key": "schedule:2027-W00-6",
+      "id": "18138128206758450",
+      "at": "2027-01-02 19:20",
+      "kind": "schedule",
+      "slot": 19,
       "catchup": false,
       "cap": null,
       "hook_type": null,
